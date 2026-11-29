@@ -1,0 +1,33 @@
+{
+  "type": "carousel",
+  "publish_at": "2026-11-30T11:00:00+00:00",
+  "platforms": ["instagram", "facebook"],
+  "accent": "#C94B8F",
+  "design": {
+    "series": "Wiki-Wort",
+    "topic": "Entwicklung",
+    "title": "Autonomiephase: Warum sagt mein Kind ständig Nein?",
+    "badge": "4 Dinge, die helfen",
+    "sub": "Meist etwa mit 2 bis 3 Jahren.",
+    "items": [
+      ["Das steckt dahinter", "Kinder merken: Ich bin eine eigene Person mit eigenem Willen. Das Nein ist ein wichtiger Entwicklungsschritt."],
+      ["Nicht persönlich nehmen", "Das Nein richtet sich nicht gegen dich. Dein Kind übt, selbst zu entscheiden."],
+      ["Gefühle benennen", "Ruhig bleiben und sagen, was du siehst: „Du bist gerade richtig wütend.“"],
+      ["Kleine Wahl lassen", "„Rote oder blaue Mütze?“ Zwei Möglichkeiten, die beide für dich passen."],
+      ["Zeit einplanen", "„Ich will selbst!“ dauert länger. Fünf Minuten Puffer am Morgen sparen viel Streit."]
+    ],
+    "cta": "Wo hörst du das „Nein!“ am häufigsten?",
+    "share": "Schick das an Eltern, die das gerade brauchen."
+  },
+  "alts": [
+    "Titelbild: Wiki-Wort Autonomiephase. Warum sagt mein Kind ständig Nein? 4 Dinge, die helfen.",
+    "Das steckt dahinter: Kinder merken, dass sie eine eigene Person mit eigenem Willen sind. Das Nein ist ein wichtiger Entwicklungsschritt.",
+    "Nicht persönlich nehmen: Das Nein richtet sich nicht gegen dich. Dein Kind übt, selbst zu entscheiden.",
+    "Gefühle benennen: Ruhig bleiben und sagen, was du siehst, zum Beispiel: Du bist gerade richtig wütend.",
+    "Kleine Wahl lassen: Rote oder blaue Mütze? Zwei Möglichkeiten, die beide passen.",
+    "Zeit einplanen: Selbermachen dauert länger. Fünf Minuten Puffer am Morgen sparen viel Streit.",
+    "Abschluss: Wo hörst du das Nein am häufigsten? Speichern und teilen. Folge dem Pädagogen-Wiki."
+  ],
+  "caption": "Autonomiephase: Warum sagt mein Kind ständig Nein? 👇\n\nMeist etwa mit 2 bis 3 Jahren entdecken Kinder ihren eigenen Willen. Das ist anstrengend, aber ein gutes Zeichen. Hier sind 4 Dinge, die im Alltag wirklich helfen.\n\n💬 Antworte mit einem Emoji: 🧥 Anziehen, 🍽️ Essen oder 🛁 Baden – wo kommt bei euch das meiste „Nein“?\n📌 Speichern für den nächsten anstrengenden Morgen.\n➡️ Schick es an Eltern, die das gerade brauchen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#autonomiephase #trotzphase #kita #kleinkind #elternsein",
+  "first_comment": "Unser Lieblingstipp: Die kleine Wahl. „Rote oder blaue Mütze?“ wirkt oft schneller als jede Diskussion. Welcher Tipp hilft euch am meisten? 👇"
+}

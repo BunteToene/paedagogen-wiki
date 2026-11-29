@@ -188,7 +188,7 @@ def fb_publish(post: dict, post_id: str) -> dict:
         check(requests.post(f"{GRAPH}/{page}/video_reels", data={
             "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
             "description": caption, "access_token": token}, timeout=TIMEOUT), "FB Reel Finish")
-        return {"video_id": vid}
+        return {"video_id": vid, **fb_first_comment(vid, post.get("first_comment"))}
 
     photo_ids = []
     for img in post["images"]:
@@ -200,7 +200,20 @@ def fb_publish(post: dict, post_id: str) -> dict:
     for i, pid in enumerate(photo_ids):
         data[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
     r = check(requests.post(f"{GRAPH}/{page}/feed", data=data, timeout=TIMEOUT), "FB Beitrag")
-    return {"post_id": r["id"]}
+    return {"post_id": r["id"], **fb_first_comment(r["id"], post.get("first_comment"))}
+
+
+def fb_first_comment(object_id: str, message) -> dict:
+    """Erster Kommentar der Seite unter dem eigenen Beitrag. Braucht die Berechtigung
+    pages_manage_engagement im Seiten-Token. Genau ein Versuch, ein Fehler bricht nichts ab."""
+    if not message:
+        return {}
+    try:
+        c = check(requests.post(f"{GRAPH}/{object_id}/comments", params={
+            "message": message, "access_token": env("META_PAGE_TOKEN")}, timeout=TIMEOUT), "FB Kommentar")
+        return {"first_comment_id": c.get("id")}
+    except (PublishError, requests.RequestException) as e:
+        return {"first_comment_error": scrub(str(e))[:200]}
 
 
 # ---------------------------------------------------------------- YouTube
