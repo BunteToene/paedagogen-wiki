@@ -12,12 +12,17 @@
   "first_comment": "Kurze Frage an euch: Wie viele Sprachen hört ihr im Alltag? Antwortet einfach mit einer Zahl 👇",
   "status": {
     "instagram": {
-      "state": "posting",
-      "since": "2026-11-29T11:00:05.236551+00:00"
+      "state": "done",
+      "at": "2026-11-29T11:00:05.001220+00:00",
+      "media_id": "17971800240227075",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-11-29T11:00:05.236566+00:00"
+      "state": "done",
+      "at": "2026-11-29T11:00:05.001220+00:00",
+      "video_id": "1664849961679988",
+      "first_comment_error": "FB Kommentar: HTTP 403 (#200) Permissions error"
     }
   }
 }
