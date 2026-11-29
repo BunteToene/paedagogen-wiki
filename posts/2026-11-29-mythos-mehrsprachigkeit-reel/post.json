@@ -9,5 +9,15 @@
   "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg",
-  "first_comment": "Kurze Frage an euch: Wie viele Sprachen hört ihr im Alltag? Antwortet einfach mit einer Zahl 👇"
+  "first_comment": "Kurze Frage an euch: Wie viele Sprachen hört ihr im Alltag? Antwortet einfach mit einer Zahl 👇",
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-11-29T11:00:05.236551+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-11-29T11:00:05.236566+00:00"
+    }
+  }
 }
