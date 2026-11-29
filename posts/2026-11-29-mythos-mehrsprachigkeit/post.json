@@ -37,5 +37,15 @@
       "file": "slide-07.jpg",
       "alt": "Abschluss: Wie viele Sprachen hörst du in deinem Alltag? Folge dem Pädagogen-Wiki."
     }
-  ]
+  ],
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-11-29T18:30:05.372450+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-11-29T18:30:05.372467+00:00"
+    }
+  }
 }
