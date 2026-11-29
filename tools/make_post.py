@@ -10,11 +10,16 @@ import pathlib
 import subprocess
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from lesezeit import lesezeit  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
-def make_video(d: pathlib.Path, n: int, first=2.2, mid=3.4, last=2.6, fade=0.3) -> None:
-    durs = [first] + [mid] * (n - 2) + [last] if n > 1 else [first]
+def make_video(d: pathlib.Path, scenes: list, fade=0.3) -> None:
+    # Jede Szene bleibt so lange stehen, dass man sie entspannt lesen kann (tools/lesezeit.py)
+    durs = [lesezeit(*s) + fade for s in scenes]
+    n = len(scenes)
     args = ["ffmpeg", "-y", "-loglevel", "error"]
     for i, t in enumerate(durs):
         args += ["-loop", "1", "-t", str(t), "-i", str(d / f"scene-{i + 1}.png")]
@@ -40,7 +45,7 @@ def main(rel: str) -> None:
     post["approved"] = False
     if spec["type"] == "reel":
         n = len(spec["design"]["scenes"])
-        make_video(d, n)
+        make_video(d, spec["design"]["scenes"])
         for i in range(n):
             (d / f"scene-{i + 1}.png").unlink()
         post["video"], post["cover"] = "video.mp4", "cover.jpg"

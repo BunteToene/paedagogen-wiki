@@ -2,15 +2,25 @@
 """Macht aus den Karussell-Bildern eines Posts ein YouTube-Short (1080x1920, stumm).
 Aufruf: python3 tools/short_from_slides.py posts/<id> <ausgabe.mp4>
 """
+import json
 import pathlib
 import subprocess
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from lesezeit import carousel_durations  # noqa: E402
+
 d = pathlib.Path(sys.argv[1])
 out = sys.argv[2]
 slides = sorted(d.glob("slide-*.jpg"))
-durs = [2.4] + [3.6] * (len(slides) - 2) + [2.8]
 fade = 0.3
+spec = d / "spec.json"
+design = json.loads(spec.read_text(encoding="utf-8")).get("design", {}) if spec.exists() else {}
+durs = carousel_durations(design) if design.get("items") else []
+if len(durs) != len(slides):  # ohne passende spec.json: feste, großzügige Zeiten
+    durs = [4.0] + [7.0] * (len(slides) - 2) + [4.5]
+durs = [t + fade for t in durs]
+print("Dauer pro Bild:", durs, "gesamt", round(sum(durs) - fade * (len(slides) - 1), 1), "s")
 args = ["ffmpeg", "-y", "-loglevel", "error"]
 for s, t in zip(slides, durs):
     args += ["-loop", "1", "-t", str(t), "-i", str(s)]
