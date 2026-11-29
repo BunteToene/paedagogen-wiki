@@ -2,6 +2,10 @@ name: Zahlen abrufen
 
 on:
   workflow_dispatch:
+    inputs:
+      hashtags:
+        description: "Optional: Hashtags für die Nischen-Suche, z. B. kita,erzieherin (max. 30 pro Woche)"
+        default: ""
   push:
     paths:
       - ".github/stats-request"
@@ -25,3 +29,10 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/stats.py
+      - name: Nischen-Beiträge (Hashtag-Suche)
+        if: ${{ inputs.hashtags != '' }}
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          HASHTAGS: ${{ inputs.hashtags }}
+        run: python scripts/hashtags.py
