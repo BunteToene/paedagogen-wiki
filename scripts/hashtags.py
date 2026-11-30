@@ -31,7 +31,7 @@ def main():
             continue
         hid = d["data"][0]["id"]
         for edge in ("top_media",):
-            m, e = get(f"{hid}/{edge}", user_id=IG, limit=25,
+            m, e = get(f"{hid}/{edge}", user_id=IG, limit=12,
                        fields="media_type,media_product_type,like_count,comments_count,permalink,caption,timestamp")
             if e:
                 print(f"#{tag} {edge}: nicht lesbar ({e})")
