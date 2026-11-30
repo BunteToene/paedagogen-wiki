@@ -37,5 +37,15 @@
       "file": "slide-07.jpg",
       "alt": "Abschluss: Wo hörst du das Nein am häufigsten? Speichern und teilen. Folge dem Pädagogen-Wiki."
     }
-  ]
+  ],
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-11-30T11:08:26.893477+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-11-30T11:08:26.893493+00:00"
+    }
+  }
 }
