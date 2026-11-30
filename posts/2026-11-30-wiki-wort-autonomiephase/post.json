@@ -26,12 +26,17 @@
   "cover": "cover.jpg",
   "status": {
     "instagram": {
-      "state": "posting",
-      "since": "2026-11-30T17:00:05.322386+00:00"
+      "state": "done",
+      "at": "2026-11-30T17:00:05.001658+00:00",
+      "media_id": "18152727070543115",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-11-30T17:00:05.322400+00:00"
+      "state": "done",
+      "at": "2026-11-30T17:00:05.001658+00:00",
+      "video_id": "1715834406783390",
+      "first_comment_error": "FB Kommentar: HTTP 403 (#200) Permissions error"
     }
   }
 }
