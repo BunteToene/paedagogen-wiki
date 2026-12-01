@@ -95,7 +95,7 @@ def make_video(d: pathlib.Path, scenes: list, fade=0.3, voice=True) -> None:
     music = sorted(MUSIC_DIR.glob("*.mp3")) if MUSIC_DIR.exists() else []
     if music:
         args += ["-stream_loop", "-1", "-i", str(music[0])]
-        vol = 0.08 if vl else 0.25  # mit Stimme sehr leise darunter
+        vol = 0.10 if vl else 0.25  # mit Stimme sehr leise darunter
         audio.append(f"[{k}:a]aresample=44100,volume={vol},afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m]")
         mix.append("[m]")
     audio.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,atrim=0:{total:.2f},alimiter=limit=0.89[aout]")
