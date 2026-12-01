@@ -16,9 +16,43 @@ from lesezeit import lesezeit  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
-def make_video(d: pathlib.Path, scenes: list, fade=0.3) -> None:
+VOICE_DIR = pathlib.Path("/mnt/project-files/paedagogen-wiki/stimme")
+MUSIC_DIR = pathlib.Path("/mnt/project-files/paedagogen-wiki/musik")
+
+
+def speak(d: pathlib.Path, scenes: list) -> list:
+    """Spricht jede Szene mit der freien Piper-Stimme ein (Modell liegt in VOICE_DIR, nicht im Repo).
+    Gibt die Dauer je Szene in Sekunden zurück, oder [] wenn keine Stimme verfügbar ist."""
+    models = sorted(VOICE_DIR.glob("*.onnx"))
+    if not models:
+        return []
+    import re
+    import wave
+    from piper import PiperVoice
+    from piper.config import SynthesisConfig
+    voice = PiperVoice.load(str(models[0]))
+    cfg = SynthesisConfig(length_scale=1.05)
+    out = d / "voice"
+    out.mkdir(exist_ok=True)
+    lens = []
+    for i, scene in enumerate(scenes, 1):
+        parts = []
+        for t in scene:
+            t = re.sub(r"<[^>]+>", " ", t.replace("&shy;", "")).replace("„", "").replace("“", "").strip()
+            if t:
+                parts.append(t if t[-1] in ".!?:" else t + ".")
+        with wave.open(str(out / f"scene-{i:02d}.wav"), "wb") as wf:
+            voice.synthesize_wav(" ".join(parts), wf, syn_config=cfg)
+        with wave.open(str(out / f"scene-{i:02d}.wav"), "rb") as wf:
+            lens.append(wf.getnframes() / wf.getframerate())
+    return lens
+
+
+def make_video(d: pathlib.Path, scenes: list, fade=0.3, voice=True) -> None:
     # Jede Szene bleibt so lange stehen, dass man sie entspannt lesen kann (tools/lesezeit.py)
-    durs = [lesezeit(*s) + fade for s in scenes]
+    # und, mit Stimme, bis der Text fertig vorgelesen ist.
+    vl = speak(d, scenes) if voice else []
+    durs = [max(lesezeit(*s), (vl[i] + 0.8) if vl else 0) + fade for i, s in enumerate(scenes)]
     n = len(scenes)
     args = ["ffmpeg", "-y", "-loglevel", "error"]
     for i, t in enumerate(durs):
@@ -26,13 +60,33 @@ def make_video(d: pathlib.Path, scenes: list, fade=0.3) -> None:
     total = sum(durs) - fade * (n - 1)
     args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
     fc, prev, off = [], "[0:v]", 0.0
+    starts = [0.0]
     for i in range(1, n):
         off += durs[i - 1] - fade
+        starts.append(off)
         fc.append(f"{prev}[{i}:v]xfade=transition=fade:duration={fade}:offset={off:.2f}[v{i}]")
         prev = f"[v{i}]"
     fc.append(f"{prev}format=yuv420p,fps=30[out]")
-    args += ["-filter_complex", ";".join(fc), "-map", "[out]", "-map", f"{n}:a", "-c:v", "libx264",
-             "-preset", "medium", "-crf", "20", "-c:a", "aac", "-shortest", "-movflags", "+faststart",
+    audio = [f"[{n}:a]anull[a0]"]
+    mix = ["[a0]"]
+    k = n + 1
+    if vl:
+        for i in range(n):
+            args += ["-i", str(d / "voice" / f"scene-{i + 1:02d}.wav")]
+            ms = int((starts[i] + 0.15) * 1000)
+            audio.append(f"[{k}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,adelay={ms}|{ms}[s{i}]")
+            mix.append(f"[s{i}]")
+            k += 1
+    music = sorted(MUSIC_DIR.glob("*.mp3")) if MUSIC_DIR.exists() else []
+    if music:
+        args += ["-stream_loop", "-1", "-i", str(music[0])]
+        vol = 0.08 if vl else 0.25  # mit Stimme sehr leise darunter
+        audio.append(f"[{k}:a]aresample=44100,volume={vol},afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m]")
+        mix.append("[m]")
+    audio.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,atrim=0:{total:.2f},alimiter=limit=0.89[aout]")
+    fc += audio
+    args += ["-filter_complex", ";".join(fc), "-map", "[out]", "-map", "[aout]", "-c:v", "libx264",
+             "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
              str(d / "video.mp4")]
     subprocess.run(args, check=True)
 
