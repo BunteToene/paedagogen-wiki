@@ -300,6 +300,29 @@ def check_connection() -> int:
         except (PublishError, requests.RequestException) as e:
             ok = False
             log(f"{what}: FEHLER {e}")
+    try:  # Schlüssel-Infos (ohne den Schlüssel selbst auszugeben)
+        info = check(requests.get(f"{GRAPH}/debug_token", params={"input_token": token, "access_token": token},
+                                  timeout=TIMEOUT), "Schlüssel-Info").get("data", {})
+        def when(ts):
+            return "nie" if not ts else dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%d.%m.%Y")
+        log(f"Schlüssel: Typ {info.get('type')}, gültig {info.get('is_valid')}, läuft ab {when(info.get('expires_at'))}, "
+            f"Datenzugriff bis {when(info.get('data_access_expires_at'))}")
+        log(f"Berechtigungen: {', '.join(sorted(info.get('scopes', [])))}")
+    except (PublishError, requests.RequestException) as e:
+        log(f"Schlüssel-Info: FEHLER {e}")
+    # Fehlende erste FB-Kommentare der letzten 2 Tage anzeigen (nur lesen)
+    for pj, post in pending_posts():
+        fb = post.get("status", {}).get("facebook", {})
+        oid = fb.get("post_id") or fb.get("video_id")
+        if not oid or "first_comment_error" not in fb or pj.parent.name < (dt.date.today() - dt.timedelta(days=1)).isoformat():
+            continue
+        try:
+            cs = check(requests.get(f"{GRAPH}/{oid}/comments", params={"fields": "from,message", "access_token": token},
+                                    timeout=TIMEOUT), "FB Kommentare").get("data", [])
+            own = [c for c in cs if (c.get("from") or {}).get("id") == page]
+            log(f"FB {pj.parent.name}: {len(cs)} Kommentare, davon {len(own)} von der Seite")
+        except (PublishError, requests.RequestException) as e:
+            log(f"FB {pj.parent.name}: Kommentare nicht lesbar {e}")
     yt = all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
     log(f"YouTube-Zugang: {'eingetragen' if yt else 'noch nicht eingetragen'}")
     return 0 if ok else 1
