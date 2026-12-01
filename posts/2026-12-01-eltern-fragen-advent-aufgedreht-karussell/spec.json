@@ -1,0 +1,52 @@
+{
+  "type": "carousel",
+  "publish_at": "2026-12-01T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "accent": "#E07A1F",
+  "design": {
+    "series": "Eltern fragen",
+    "topic": "Advent",
+    "title": "Ruhiger Advent: Warum ist mein Kind so aufgedreht?",
+    "badge": "5 Dinge, die helfen",
+    "sub": "Checkliste zum Speichern.",
+    "items": [
+      [
+        "Feste Abläufe",
+        "Essen, Schlafen, Kita: Gleiche Zeiten geben Kindern Halt, gerade im Trubel."
+      ],
+      [
+        "Weniger Termine",
+        "Nicht jede Feier mitnehmen. Ein freier Nachmittag pro Woche wirkt Wunder."
+      ],
+      [
+        "Ruhige Inseln",
+        "Kerze an, vorlesen, kuscheln: zehn Minuten Ruhe ohne Bildschirm."
+      ],
+      [
+        "Raus an die Luft",
+        "Toben und Laufen bauen Spannung ab, auch bei Schmuddelwetter."
+      ],
+      [
+        "Trösten statt schimpfen",
+        "Tränen am Abend sind oft einfach Müdigkeit. Nähe hilft mehr als Worte."
+      ]
+    ],
+    "cta": "Welcher Tipp klappt bei euch am besten?",
+    "share": "Schick das an Eltern im Advents-Trubel."
+  },
+  "alts": [
+    "Titelbild: Eltern fragen. Ruhiger Advent: Warum ist mein Kind so aufgedreht? 5 Dinge, die helfen. Checkliste zum Speichern.",
+    "Feste Abläufe: Gleiche Zeiten für Essen, Schlafen und Kita geben Kindern Halt, gerade im Trubel.",
+    "Weniger Termine: Nicht jede Feier mitnehmen. Ein freier Nachmittag pro Woche wirkt Wunder.",
+    "Ruhige Inseln: Kerze an, vorlesen, kuscheln. Zehn Minuten Ruhe ohne Bildschirm.",
+    "Raus an die Luft: Toben und Laufen bauen Spannung ab, auch bei Schmuddelwetter.",
+    "Trösten statt schimpfen: Tränen am Abend sind oft einfach Müdigkeit. Nähe hilft mehr als Worte.",
+    "Abschluss: Welcher Tipp klappt bei euch am besten? Speichern und teilen. Folge dem Pädagogen-Wiki."
+  ],
+  "caption": "Ruhiger Advent: Warum ist mein Kind gerade so aufgedreht? 👇\n\nDer Dezember ist für Kinder voller Reize: Lichter, Musik, Feiern, Vorfreude. Das ist schön, aber oft zu viel auf einmal. Diese 5 Dinge bringen wieder etwas Ruhe in den Alltag.\n\n💬 Welcher Tipp klappt bei euch am besten? Antworte mit der Zahl 1 bis 5!\n📌 Speichern als Checkliste für die Adventszeit.\n➡️ Schick es an Eltern, die gerade im Advents-Trubel stecken.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#advent #kleinkind #kita #elternsein #weihnachtszeit",
+  "first_comment": "Bei uns ist Nummer 3 der Favorit: Kerze an, Buch auf, zehn Minuten nur zu zweit. Und bei euch? 🕯️👇"
+}
