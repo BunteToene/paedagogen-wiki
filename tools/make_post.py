@@ -86,7 +86,7 @@ def make_video(d: pathlib.Path, scenes: list, fade=0.3, voice=True) -> None:
         for i in range(n):
             args += ["-i", str(d / "voice" / f"scene-{i + 1:02d}.wav")]
             ms = int((starts[i] + 0.15) * 1000)
-            audio.append(f"[{k}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,adelay={ms}|{ms}[s{i}]")
+            audio.append(f"[{k}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,afade=t=in:d=0.06,lowpass=f=6500,acompressor=threshold=0.1:ratio=2:attack=25:release=250,aecho=0.8:0.5:40|70:0.10|0.06,adelay={ms}|{ms}[s{i}]")
             mix.append(f"[s{i}]")
             k += 1
     music = sorted(MUSIC_DIR.glob("*.mp3")) if MUSIC_DIR.exists() else []
