@@ -27,6 +27,9 @@ def speak(d: pathlib.Path, scenes: list) -> list:
     # Stimme wählen: PW_VOICE (Teil des Dateinamens), sonst Datei "standard.txt" in VOICE_DIR, sonst die erste
     want = os.environ.get("PW_VOICE") or ((VOICE_DIR / "standard.txt").read_text().strip() if (VOICE_DIR / "standard.txt").exists() else "")
     models = [m for m in sorted(VOICE_DIR.glob("*.onnx")) if want in m.name] or sorted(VOICE_DIR.glob("*.onnx"))
+    # Stimme nur, wenn die Person eine ausgewählt hat (Datei aktiv.txt in VOICE_DIR) oder PW_VOICE gesetzt ist
+    if not (os.environ.get("PW_VOICE") or (VOICE_DIR / "aktiv.txt").exists()):
+        return []
     if not models:
         return []
     import re
