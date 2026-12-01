@@ -23,7 +23,10 @@ MUSIC_DIR = pathlib.Path("/mnt/project-files/paedagogen-wiki/musik")
 def speak(d: pathlib.Path, scenes: list) -> list:
     """Spricht jede Szene mit der freien Piper-Stimme ein (Modell liegt in VOICE_DIR, nicht im Repo).
     Gibt die Dauer je Szene in Sekunden zurück, oder [] wenn keine Stimme verfügbar ist."""
-    models = sorted(VOICE_DIR.glob("*.onnx"))
+    import os
+    # Stimme wählen: PW_VOICE (Teil des Dateinamens), sonst Datei "standard.txt" in VOICE_DIR, sonst die erste
+    want = os.environ.get("PW_VOICE") or ((VOICE_DIR / "standard.txt").read_text().strip() if (VOICE_DIR / "standard.txt").exists() else "")
+    models = [m for m in sorted(VOICE_DIR.glob("*.onnx")) if want in m.name] or sorted(VOICE_DIR.glob("*.onnx"))
     if not models:
         return []
     import re
