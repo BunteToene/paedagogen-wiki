@@ -31,20 +31,29 @@ def speak(d: pathlib.Path, scenes: list) -> list:
     from piper import PiperVoice
     from piper.config import SynthesisConfig
     voice = PiperVoice.load(str(models[0]))
-    cfg = SynthesisConfig(length_scale=1.05)
+    # ruhig und entspannt: langsamer, etwas mehr Melodie, Pause zwischen Überschrift und Erklärung
+    cfg = SynthesisConfig(length_scale=1.22, noise_scale=0.6, noise_w_scale=0.9)
     out = d / "voice"
     out.mkdir(exist_ok=True)
     lens = []
     for i, scene in enumerate(scenes, 1):
-        parts = []
-        for t in scene:
+        rate, frames = None, b""
+        for j, t in enumerate(scene):
             t = re.sub(r"<[^>]+>", " ", t.replace("&shy;", "")).replace("„", "").replace("“", "").strip()
-            if t:
-                parts.append(t if t[-1] in ".!?:" else t + ".")
+            if not t:
+                continue
+            t = t if t[-1] in ".!?" else t.rstrip(":") + "."
+            tmp = out / "tmp.wav"
+            with wave.open(str(tmp), "wb") as wf:
+                voice.synthesize_wav(t, wf, syn_config=cfg)
+            with wave.open(str(tmp), "rb") as wf:
+                rate, width = wf.getframerate(), wf.getsampwidth()
+                if frames:
+                    frames += b"\x00" * int(rate * 0.55) * width  # Atempause
+                frames += wf.readframes(wf.getnframes())
         with wave.open(str(out / f"scene-{i:02d}.wav"), "wb") as wf:
-            voice.synthesize_wav(" ".join(parts), wf, syn_config=cfg)
-        with wave.open(str(out / f"scene-{i:02d}.wav"), "rb") as wf:
-            lens.append(wf.getnframes() / wf.getframerate())
+            wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(rate); wf.writeframes(frames)
+        lens.append(len(frames) / 2 / rate)
     return lens
 
 
