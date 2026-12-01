@@ -8,6 +8,7 @@
   ],
   "accent": "#E07A1F",
   "hook_varianten": [
+    "Aufgedreht im Advent? Zu viele Reize. Das hilft:",
     "Im Advent total aufgedreht? Das ist kein Zufall.",
     "Warum ist dein Kind im Dezember so wild?",
     "3 Dinge gegen Advents-Chaos bei Kindern",
@@ -18,28 +19,24 @@
     "series": "Eltern fragen",
     "scenes": [
       [
-        "Im Advent total aufgedreht?",
-        "Das ist kein Zufall."
-      ],
-      [
-        "Kennst du das?",
-        "Lichter, Plätzchen, Feiern und abends nur noch Tränen."
+        "Aufgedreht im Advent?",
+        "Zu viele Reize. Das hilft:"
       ],
       [
         "Feste Abläufe",
-        "Gleiche Zeiten für Essen und Schlafen geben Halt."
+        "Gleiche Zeiten geben Halt."
       ],
       [
         "Ruhige Inseln",
-        "Kerze an, vorlesen: zehn Minuten nur zu zweit."
+        "Kerze an, vorlesen, kuscheln."
       ],
       [
         "Weniger Termine",
-        "Lieber eine Feier weniger als ein müdes Kind."
+        "Ein Fest weniger, ein entspannteres Kind."
       ],
       [
         "Wie aufgedreht ist dein Kind?",
-        "Antworte von 1 bis 10! Schick das an gestresste Eltern."
+        "Antworte von 1 bis 10!"
       ]
     ]
   },
@@ -58,5 +55,6 @@
       "Eltern fragen",
       "Elternsein"
     ]
-  }
+  },
+  "version_notiz": "01.12. 12:05 überarbeitet: Kernaussage in Sekunde 1, ohne Kennst-du-das-Szene, ca. 22 s statt 33 s (IG Ø 1,9 s am 30.11.)"
 }
