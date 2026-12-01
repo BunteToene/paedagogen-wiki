@@ -40,12 +40,17 @@
   ],
   "status": {
     "instagram": {
-      "state": "posting",
-      "since": "2026-12-01T11:02:47.860629+00:00"
+      "state": "done",
+      "at": "2026-12-01T11:02:47.691003+00:00",
+      "media_id": "18128398129936284",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-12-01T11:02:47.860660+00:00"
+      "state": "done",
+      "at": "2026-12-01T11:02:47.691003+00:00",
+      "post_id": "1497201993480110_122096959725571407",
+      "first_comment_error": "FB Kommentar: HTTP 403 (#200) You do not have sufficient permissions to perform this action"
     }
   }
 }
