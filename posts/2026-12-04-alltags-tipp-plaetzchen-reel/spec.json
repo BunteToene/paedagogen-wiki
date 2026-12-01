@@ -53,5 +53,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Plätzchen backen mit Kleinen?",
+      "So bleibt es entspannt."
+    ],
+    "bar": [
+      "Backen mit Kleinkind",
+      "3 Tipps gegen Chaos:"
+    ],
+    "promise": [
+      "Mitmachen ist<br>wichtiger als perfekt.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Den Teig vorher fertig machen.",
+        "Vorbereiten"
+      ],
+      [
+        "Jedes Kind bekommt eigenen Teig.",
+        "Eigene Portion"
+      ],
+      [
+        "Krumme Sterne feiern.",
+        "Schief ist schön"
+      ]
+    ],
+    "why": "Dabei üben Kinder Geduld, Feinmotorik und Zählen.",
+    "end": [
+      "Backt ihr dieses Jahr?",
+      "Antworte mit Ja oder Nein!"
+    ],
+    "say": [
+      "Plätzchen backen mit Kleinen?",
+      "So bleibt es entspannt.",
+      "Mitmachen ist wichtiger als perfekt. So geht's:",
+      "Eins. Den Teig machst du vorher fertig.",
+      "Zwei. Jedes Kind bekommt sein eigenes Stück Teig.",
+      "Drei. Krumme Sterne feiern, nicht verbessern.",
+      "Dabei üben Kinder Geduld, Feinmotorik und Zählen.",
+      "Backt ihr dieses Jahr? Antworte mit Ja oder Nein!"
+    ]
+  }
 }

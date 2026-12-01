@@ -61,5 +61,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Das Goldene Buch",
+      "Harmloser Brauch oder unangenehm für Kinder?"
+    ],
+    "bar": [
+      "Nikolaus: Mythos oder Fakt?",
+      "Wir haben geprüft:"
+    ],
+    "promise": [
+      "Was stimmt,<br>was nicht?",
+      "Der Check:"
+    ],
+    "items": [
+      [
+        "Drohen hilft beim Bravsein.",
+        "Mythos"
+      ],
+      [
+        "Ermutigen wirkt nachhaltiger.",
+        "Fakt"
+      ],
+      [
+        "Ohne Rute keine Tradition.",
+        "Mythos"
+      ]
+    ],
+    "why": "Vor allen vorlesen, was schiefging, kann Kinder beschämen.",
+    "end": [
+      "Wie feiert ihr Nikolaus?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Das Goldene Buch.",
+      "Harmloser Brauch oder unangenehm für Kinder?",
+      "Was stimmt, was nicht? Der Check:",
+      "Drohen hilft beim Bravsein? Mythos.",
+      "Ermutigen wirkt nachhaltiger? Fakt.",
+      "Ohne Rute keine Tradition? Mythos.",
+      "Vor allen vorlesen, was schiefging, kann Kinder beschämen.",
+      "Wie feiert ihr Nikolaus? Schreib es in die Kommentare!"
+    ]
+  }
 }

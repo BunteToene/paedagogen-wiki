@@ -53,5 +53,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Morgen ist Nikolaus!",
+      "Singt ihr schon das Nikolaus-Lied?"
+    ],
+    "bar": [
+      "Lasst uns froh und munter sein",
+      "Mit Bewegungen:"
+    ],
+    "promise": [
+      "Auch die Kleinsten<br>können mitmachen.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Hände hoch, Finger wackeln.",
+        "„froh und munter“"
+      ],
+      [
+        "Hände aufs Herz, dann weit öffnen.",
+        "„von Herzen freun“"
+      ],
+      [
+        "Im Takt auf die Beine patschen.",
+        "„lustig, lustig“"
+      ]
+    ],
+    "why": "Bewegung hilft Kindern, sich den Text zu merken.",
+    "end": [
+      "Singt ihr es auch?",
+      "Schreib dein Lieblingslied!"
+    ],
+    "say": [
+      "Morgen ist Nikolaus!",
+      "Singt ihr schon das Nikolauslied?",
+      "Auch die Kleinsten können mitmachen. So geht's:",
+      "Eins. Bei froh und munter: Hände hoch und Finger wackeln.",
+      "Zwei. Bei von Herzen freun: Hände aufs Herz.",
+      "Drei. Bei lustig, lustig: auf die Beine patschen.",
+      "Bewegung hilft Kindern, sich den Text zu merken.",
+      "Singt ihr es auch? Schreib dein Lieblingslied!"
+    ]
+  }
 }

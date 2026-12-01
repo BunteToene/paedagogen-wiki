@@ -53,5 +53,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "„Sonst bringt der Nikolaus nichts!“",
+      "Hilft dieser Satz wirklich?"
+    ],
+    "bar": [
+      "Mit dem Nikolaus drohen?",
+      "Lieber nicht. Darum:"
+    ],
+    "promise": [
+      "Angst erklärt<br>Kindern nichts.",
+      "Besser so:"
+    ],
+    "items": [
+      [
+        "Sagen, was gut geklappt hat.",
+        "Ermutigen"
+      ],
+      [
+        "Der Nikolaus darf ein Freund sein.",
+        "Freude statt Prüfung"
+      ],
+      [
+        "Rute und Strafen weglassen.",
+        "Ohne Drohung"
+      ]
+    ],
+    "why": "So bleibt der Nikolaustag voller Vorfreude.",
+    "end": [
+      "Kommt bei euch der Nikolaus mit Rute?",
+      "Antworte mit Ja oder Nein!"
+    ],
+    "say": [
+      "Sonst bringt der Nikolaus nichts!",
+      "Hilft dieser Satz wirklich?",
+      "Angst erklärt Kindern nichts. Besser so:",
+      "Eins. Sagen, was gut geklappt hat.",
+      "Zwei. Der Nikolaus darf ein Freund sein.",
+      "Drei. Rute und Strafen einfach weglassen.",
+      "So bleibt der Nikolaustag voller Vorfreude.",
+      "Kommt bei euch der Nikolaus mit Rute?"
+    ]
+  }
 }

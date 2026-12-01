@@ -61,5 +61,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Lasst uns froh und munter sein",
+      "Die Bewegungen zum Mitmachen."
+    ],
+    "bar": [
+      "Nikolaus-Lied",
+      "Zeile für Zeile:"
+    ],
+    "promise": [
+      "Erst langsam,<br>dann schneller.",
+      "Los geht's:"
+    ],
+    "items": [
+      [
+        "Auf die eigenen Füße zeigen.",
+        "„Nikolausabend“"
+      ],
+      [
+        "Hände hoch, Finger wackeln.",
+        "„froh und munter“"
+      ],
+      [
+        "Zum Schluss ganz leise flüstern.",
+        "Steigern"
+      ]
+    ],
+    "why": "Wiederholen macht Kindern Spaß und gibt Sicherheit.",
+    "end": [
+      "Welches Nikolauslied singt ihr?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Lasst uns froh und munter sein.",
+      "Hier sind die Bewegungen zum Mitmachen.",
+      "Erst langsam, dann schneller. Los geht's:",
+      "Bei Nikolausabend: auf die Füße zeigen.",
+      "Bei froh und munter: Hände hoch, Finger wackeln.",
+      "Zum Schluss das Lied ganz leise flüstern.",
+      "Wiederholen macht Kindern Spaß und gibt Sicherheit.",
+      "Welches Nikolauslied singt ihr am liebsten?"
+    ]
+  }
 }

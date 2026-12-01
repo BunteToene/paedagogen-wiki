@@ -53,5 +53,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Adventskalender ohne Süßes?",
+      "Kinder lieben ihn trotzdem."
+    ],
+    "bar": [
+      "Adventskalender ohne Süßes",
+      "3 Ideen für jedes Türchen:"
+    ],
+    "promise": [
+      "Gemeinsame Zeit<br>statt Schokolade.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Hüpf wie ein Rentier!",
+        "Bewegungs-Karte"
+      ],
+      [
+        "Ein Winterlied ziehen und singen.",
+        "Lied des Tages"
+      ],
+      [
+        "Hilf heute jemandem.",
+        "Kleiner Auftrag"
+      ]
+    ],
+    "why": "Jedes Türchen wird ein kleiner gemeinsamer Moment.",
+    "end": [
+      "Welche Idee probierst du?",
+      "Antworte mit 1, 2 oder 3!"
+    ],
+    "say": [
+      "Adventskalender ohne Süßes?",
+      "Kinder lieben ihn trotzdem.",
+      "Gemeinsame Zeit statt Schokolade. So geht's:",
+      "Eins. Eine Bewegungskarte: Hüpf wie ein Rentier!",
+      "Zwei. Jeden Tag ein Winterlied ziehen und singen.",
+      "Drei. Ein kleiner Auftrag: Hilf heute jemandem.",
+      "So wird jedes Türchen ein gemeinsamer Moment.",
+      "Welche Idee probierst du? Antworte mit eins, zwei oder drei!"
+    ]
+  }
 }

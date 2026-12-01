@@ -1,0 +1,121 @@
+// Rendert ein Reel v2 Bild für Bild (30 fps). Aufruf: node anim.js <workdir> [nur_sekunden]
+// liest <workdir>/timeline.json und <workdir>/data.json (Texte aus spec.json), schreibt <workdir>/frames/
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path');
+const WD = process.argv[2];
+const tl = JSON.parse(fs.readFileSync(path.join(WD, 'timeline.json'), 'utf8'));
+const D = JSON.parse(fs.readFileSync(path.join(WD, 'data.json'), 'utf8'));
+const out = path.join(WD, 'frames'); fs.mkdirSync(out, { recursive: true });
+const only = process.argv[3] !== undefined ? process.argv[3].split(',').map(Number) : null;
+const font = fs.readFileSync(path.join(__dirname, '..', 'outfit.woff2')).toString('base64');
+const C = { cream: '#FBF7EF', navy: '#1B2550', muted: '#5A6282', orange: '#F6A620', green: '#72B52B', blue: '#00A3C4', pink: '#C94B8F', red: '#D81F4C' };
+const P = [C.orange, C.green, C.blue, C.pink, C.red];
+const dots = `<span style="display:inline-flex;gap:8px">${P.map(c => `<span style="width:14px;height:14px;border-radius:50%;background:${c}"></span>`).join('')}</span>`;
+const IC = [D.accent || C.orange];
+const items = D.items.map((it, i) => [it[0], it[1], IC[0]]);
+const fit = (t, a, b, c) => { const n = t.replace(/<[^>]+>/g, '').length; return n <= 18 ? a : n <= 32 ? b : c; };
+const ACC = D.accent || C.orange;
+const HOOKTXT = ['#F6A620', '#D99100', '#E07A1F', '#F2A900'].includes(ACC.toUpperCase()) ? C.navy : '#fff';
+const html = `<html><head><style>
+@font-face{font-family:O;src:url(data:font/woff2;base64,${font}) format('woff2');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;position:relative;background:${C.cream}}
+.abs{position:absolute}
+#hookbg{left:0;top:0;width:1080px;height:1920px;background:${C.cream}}
+#h1 .acc{color:${ACC}}
+#hookline{left:390px;width:300px;height:14px;border-radius:7px;top:395px;background:${ACC}}
+#brand{left:0;right:0;top:150px;display:flex;justify-content:center;align-items:center;gap:16px;font-size:36px;font-weight:500}
+#hook{left:70px;right:70px;top:430px;text-align:center;transform-origin:50% 40%}
+#h1{font-size:${fit(D.hook[0],150,118,92)}px;line-height:1;letter-spacing:-4px;font-weight:700}
+#h2{font-size:80px;line-height:1.1;font-weight:600;margin-top:50px;letter-spacing:-1px}
+#bar{left:50px;right:50px;top:225px;background:${C.navy};color:${C.cream};border-radius:30px;padding:30px 36px;text-align:center}
+#bar b{display:block;font-size:60px;line-height:1.08;letter-spacing:-1px;font-weight:700;color:${C.cream}}
+#bar span{display:block;font-size:44px;margin-top:10px;font-weight:500}
+#mid{left:80px;right:80px;top:620px;height:600px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#m1{font-size:92px;line-height:1.08;letter-spacing:-2px;font-weight:600}
+#m2{margin-top:50px;font-size:70px;font-weight:700;color:#fff;background:${ACC};padding:16px 44px;border-radius:999px}
+.card{left:70px;right:70px;background:#fff;border-radius:28px;padding:26px 30px;display:flex;gap:28px;align-items:center;box-shadow:0 8px 30px rgba(27,37,80,.10)}
+.num{flex:0 0 100px;height:100px;border-radius:50%;font-size:56px;font-weight:700;display:flex;align-items:center;justify-content:center;color:#fff}
+.card small{display:block;font-size:34px;color:${C.muted};font-weight:500}
+.card div.t{font-size:58px;line-height:1.12;font-weight:600;letter-spacing:-.5px}
+#why{left:70px;right:70px;top:1230px;background:#fff;color:${C.navy};border-left:14px solid ${ACC};box-shadow:0 8px 30px rgba(27,37,80,.10);border-radius:28px;padding:30px 36px;font-size:54px;line-height:1.2;font-weight:600;text-align:center}
+#endbg{left:0;top:0;width:1080px;height:1920px;background:${C.cream}}
+#end{left:80px;right:80px;top:560px;text-align:center;color:${C.navy}}
+#e1{font-size:${fit(D.end[0],118,100,84)}px;line-height:1.04;letter-spacing:-3px;font-weight:700}
+#e2{font-size:56px;margin-top:60px;font-weight:600;color:#fff;background:${ACC};display:inline-block;padding:16px 40px;border-radius:999px}
+#sub{left:0;right:0;top:1440px;display:flex;justify-content:center}
+#sub span{background:${C.navy};color:#fff;font-size:66px;font-weight:700;padding:14px 34px;border-radius:20px;letter-spacing:-.5px}
+</style></head><body>
+<div id="hookbg" class="abs"></div><div id="hookline" class="abs"></div><div id="endbg" class="abs"></div>
+<div id="brand" class="abs">${dots}<span>Pädagogen-Wiki</span></div>
+<div id="hook" class="abs"><div id="h1">${D.hook[0]}</div><div id="h2">${D.hook[1]}</div></div>
+<div id="bar" class="abs"><b>${D.bar[0]}</b><span>${D.bar[1]}</span></div>
+<div id="mid" class="abs"><div id="m1">${D.promise[0]}</div><div id="m2">${D.promise[1]}</div></div>
+${items.map((it, i) => `<div class="card abs" id="c${i}" style="top:${510 + i * 230}px"><div class="num" style="background:${it[2]}">${i + 1}</div><div><small>${it[1]}</small><div class="t">${it[0]}</div></div></div>`).join('')}
+<div id="why" class="abs">${D.why}</div>
+<div id="end" class="abs"><div id="e1">${D.end[0]}</div><div id="e2">${D.end[1]}</div></div>
+<div id="sub" class="abs"><span id="subt"></span></div>
+</body></html>`;
+
+const S = tl.starts;
+// Hilfsfunktionen
+const clamp = x => Math.max(0, Math.min(1, x));
+const ease = x => 1 - Math.pow(1 - clamp(x), 3);
+const pop = (t, t0, d = 0.28) => { const x = clamp((t - t0) / d); return x <= 0 ? 0 : 1 + 0.10 * Math.sin(Math.PI * x) * (1 - x) ; };
+
+function state(t) {
+  const st = {};
+  const inHook = t < S[1] - 0.15, inEnd = t >= S[6] - 0.15;
+  const tr = ease((t - (S[1] - 0.15)) / 0.3);         // Übergang Hook -> Inhalt
+  const te = ease((t - (S[6] - 0.15)) / 0.3);         // Übergang -> Schluss
+  st.hookbg = { opacity: 1 - tr };
+  st.hookline = { opacity: 1 - tr, transform: `scaleX(${ease(t / 0.4)})` };
+  st.endbg = { opacity: te };
+  st.brand = { color: C.navy };
+  // Hook: ab Bild 1 sichtbar, leichter Zoom; Zeile 2 erscheint zur gesprochenen Stelle
+  const z = 0.94 + 0.06 * ease(t / 0.35) + 0.03 * clamp(t / 4);
+  st.hook = { opacity: 1 - tr, transform: `scale(${z})` };
+  st.h2 = { opacity: ease((t - tl.hook2 + 0.05) / 0.25), transform: `translateY(${30 * (1 - ease((t - tl.hook2 + 0.05) / 0.25))}px)` };
+  // feste Überschrift oben ab Inhaltsteil
+  st.bar = { opacity: tr * (1 - te), transform: `translateY(${-40 * (1 - tr)}px)` };
+  // Mitte: "Sag lieber" + "So geht's" (Pille poppt)
+  const midOut = ease((t - (S[2] - 0.2)) / 0.25);
+  st.mid = { opacity: tr * (1 - midOut) };
+  const sg = tl.promise_pop;
+  st.m2 = { opacity: clamp((t - sg + 0.05) / 0.12), transform: `scale(${pop(t, sg - 0.05) || 0.001})` };
+  // Karten nacheinander von rechts
+  for (let i = 0; i < 3; i++) {
+    const a = ease((t - (S[2 + i] - 0.1)) / 0.35);
+    const dim = i < 2 ? 0 : 0;
+    st['c' + i] = { opacity: a * (1 - te), transform: `translateX(${(1 - a) * 300}px) scale(${1 + 0.03 * Math.sin(Math.PI * clamp((t - S[2 + i] + 0.1) / 0.5))})` };
+  }
+  const w = ease((t - (S[5] - 0.1)) / 0.3);
+  st.why = { opacity: w * (1 - te), transform: `translateY(${(1 - w) * 60}px)` };
+  st.end = { opacity: te, transform: `scale(${0.94 + 0.06 * te + 0.02 * clamp((t - S[6]) / 4)})` };
+  const e2 = ease((t - (S[6] + tl.lens[6] + 0.1)) / 0.3);
+  st.e2 = { opacity: e2 };
+  const s = tl.subs.find(s => t >= s.a - 0.04 && t < s.e);
+  st.sub = { opacity: s ? 1 : 0, top: inEnd ? '1300px' : '1480px' };
+  st.subt = { background: C.navy, color: '#fff' };
+  st.subtText = s ? s.t : '';
+  return st;
+}
+
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  await p.setContent(html); await p.evaluate(() => document.fonts.ready);
+  const N = Math.round(tl.total * 30);
+  const frames = only ? only.map(s => Math.round(s * 30)) : [...Array(N).keys()];
+  for (const f of frames) {
+    const st = state(f / 30);
+    await p.evaluate((st) => {
+      for (const [id, css] of Object.entries(st)) {
+        if (id === 'subtText') { document.getElementById('subt').textContent = css; continue; }
+        Object.assign(document.getElementById(id).style, Object.fromEntries(Object.entries(css).map(([k, v]) => [k, String(v)])));
+      }
+    }, st);
+    await p.screenshot({ path: path.join(out, `f${String(f).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 90 });
+  }
+  await b.close();
+})();

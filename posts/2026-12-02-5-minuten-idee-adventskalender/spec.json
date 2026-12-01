@@ -60,5 +60,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "5 Minuten pro Türchen",
+      "Mehr braucht ein guter Adventskalender nicht."
+    ],
+    "bar": [
+      "Adventskalender ohne Süßes",
+      "Noch mehr Ideen:"
+    ],
+    "promise": [
+      "Wenig Material,<br>viel Freude.",
+      "Probier das:"
+    ],
+    "items": [
+      [
+        "Jeden Tag ein Stück vorlesen.",
+        "Vorlese-Minute"
+      ],
+      [
+        "Glöckchen oder Zimtstange ertasten.",
+        "Fühl-Rätsel"
+      ],
+      [
+        "Ein Winterlied ziehen und singen.",
+        "Lied des Tages"
+      ]
+    ],
+    "why": "Kleine Rituale machen das Warten leichter.",
+    "end": [
+      "Was kommt in euren Kalender?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Fünf Minuten pro Türchen.",
+      "Mehr braucht ein guter Adventskalender nicht.",
+      "Wenig Material, viel Freude. Probier das:",
+      "Eins. Jeden Tag ein Stück vorlesen.",
+      "Zwei. Ein Fühlrätsel: Glöckchen oder Zimtstange ertasten.",
+      "Drei. Ein Winterlied ziehen und zusammen singen.",
+      "Kleine Rituale machen das Warten leichter.",
+      "Was kommt in euren Kalender? Schreib es in die Kommentare!"
+    ]
+  }
 }

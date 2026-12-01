@@ -29,5 +29,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Wer bringt die Geschenke?",
+      "Unsere Freitagsfrage an dich."
+    ],
+    "bar": [
+      "Freitagsfrage",
+      "Wer bringt bei euch die Geschenke?"
+    ],
+    "promise": [
+      "Jede Familie<br>macht es anders.",
+      "Was passt zu euch?"
+    ],
+    "items": [
+      [
+        "Mit Schlitten und Rentieren.",
+        "Der Weihnachtsmann"
+      ],
+      [
+        "In vielen Familien seit Generationen.",
+        "Das Christkind"
+      ],
+      [
+        "Die Geschenke sind einfach von uns.",
+        "Ohne Geschichte"
+      ]
+    ],
+    "why": "Es gibt kein Richtig oder Falsch. Hauptsache, es passt zu euch.",
+    "end": [
+      "Und bei dir?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Wer bringt bei euch die Geschenke?",
+      "Das ist unsere Freitagsfrage an dich.",
+      "Jede Familie macht es anders. Was passt zu euch?",
+      "Eins. Der Weihnachtsmann, mit Schlitten und Rentieren.",
+      "Zwei. Das Christkind, in vielen Familien seit Generationen.",
+      "Drei. Ohne Geschichte: Die Geschenke sind von uns.",
+      "Es gibt kein Richtig oder Falsch.",
+      "Und bei dir? Schreib es in die Kommentare!"
+    ]
+  }
 }

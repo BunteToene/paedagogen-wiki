@@ -61,5 +61,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "„Beruhig dich!“",
+      "Dieser Satz hilft kleinen Kindern selten."
+    ],
+    "bar": [
+      "„Beruhig dich!“ hilft selten.",
+      "Das hilft mehr:"
+    ],
+    "promise": [
+      "Kinder leihen sich<br>deine Ruhe aus.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Erst selbst tief ausatmen.",
+        "Selbst ruhig werden"
+      ],
+      [
+        "In die Hocke gehen, nah sein.",
+        "Auf Augenhöhe"
+      ],
+      [
+        "„Du bist gerade richtig traurig.“",
+        "Gefühl benennen"
+      ]
+    ],
+    "why": "Erklären klappt erst, wenn das Kind wieder ruhig ist.",
+    "end": [
+      "Was hilft dir, ruhig zu bleiben?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Beruhig dich!",
+      "Dieser Satz hilft kleinen Kindern selten.",
+      "Kinder leihen sich deine Ruhe aus. So geht's:",
+      "Eins. Erst selbst tief ausatmen.",
+      "Zwei. In die Hocke gehen und nah sein.",
+      "Drei. Das Gefühl benennen: Du bist gerade richtig traurig.",
+      "Erklären klappt erst, wenn das Kind wieder ruhig ist.",
+      "Was hilft dir, ruhig zu bleiben?"
+    ]
+  }
 }

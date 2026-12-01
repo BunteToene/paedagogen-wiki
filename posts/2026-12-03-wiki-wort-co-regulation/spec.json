@@ -53,5 +53,48 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "v2": {
+    "hook": [
+      "Co-Regulation",
+      "Kinder beruhigen sich an deiner Ruhe."
+    ],
+    "bar": [
+      "Wiki-Wort: Co-Regulation",
+      "Was steckt dahinter?"
+    ],
+    "promise": [
+      "Gefühle steuern<br>lernen Kinder mit dir.",
+      "Das hilft:"
+    ],
+    "items": [
+      [
+        "Leise und langsam sprechen.",
+        "Ruhige Stimme"
+      ],
+      [
+        "Da sein, statt viel zu reden.",
+        "Nähe"
+      ],
+      [
+        "Gleiche Abläufe geben Sicherheit.",
+        "Rituale"
+      ]
+    ],
+    "why": "Sich selbst beruhigen lernen Kinder über Jahre, mit deiner Hilfe.",
+    "end": [
+      "Kanntest du das Wort?",
+      "Antworte mit Ja oder Nein!"
+    ],
+    "say": [
+      "Ko-Regulation.",
+      "Kinder beruhigen sich an deiner Ruhe.",
+      "Gefühle steuern lernen Kinder mit dir. Das hilft:",
+      "Eins. Leise und langsam sprechen.",
+      "Zwei. Da sein, statt viel zu reden.",
+      "Drei. Feste Rituale geben Sicherheit.",
+      "Sich selbst beruhigen lernen Kinder über Jahre, mit deiner Hilfe.",
+      "Kanntest du das Wort? Antworte mit Ja oder Nein!"
+    ]
+  }
 }
