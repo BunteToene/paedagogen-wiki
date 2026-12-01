@@ -43,18 +43,20 @@ body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;po
 #end{left:80px;right:80px;top:560px;text-align:center;color:${C.navy}}
 #e1{font-size:${fit(D.end[0],118,100,84)}px;line-height:1.04;letter-spacing:-3px;font-weight:700}
 #e2{font-size:56px;margin-top:60px;font-weight:600;color:#fff;background:${ACC};display:inline-block;padding:16px 40px;border-radius:999px}
+#stage{left:0;top:0;width:1080px;height:1920px;transform-origin:50% 45%}
+#sub #subt .hl{color:${ACC};padding:0;background:none;border-radius:0;font-size:inherit}
 #sub{left:0;right:0;top:1440px;display:flex;justify-content:center}
 #sub span{background:${C.navy};color:#fff;font-size:66px;font-weight:700;padding:14px 34px;border-radius:20px;letter-spacing:-.5px}
 </style></head><body>
-<div id="hookbg" class="abs"></div><div id="hookline" class="abs"></div><div id="endbg" class="abs"></div>
+<div id="hookbg" class="abs"></div><div id="endbg" class="abs"></div><div id="stage" class="abs"><div id="hookline" class="abs"></div>
 <div id="brand" class="abs">${dots}<span>Pädagogen-Wiki</span></div>
 <div id="hook" class="abs"><div id="h1">${D.hook[0]}</div><div id="h2">${D.hook[1]}</div></div>
-<div id="bar" class="abs"><b>${D.bar[0]}</b><span>${D.bar[1]}</span></div>
+<div id="bar" class="abs"><b id="bart">${D.bar[0]}</b><span>${D.bar[1]}</span></div>
 <div id="mid" class="abs"><div id="m1">${D.promise[0]}</div><div id="m2">${D.promise[1]}</div></div>
 ${items.map((it, i) => `<div class="card abs" id="c${i}" style="top:${510 + i * 230}px"><div class="num" style="background:${it[2]}">${i + 1}</div><div><small>${it[1]}</small><div class="t">${it[0]}</div></div></div>`).join('')}
 <div id="why" class="abs">${D.why}</div>
 <div id="end" class="abs"><div id="e1">${D.end[0]}</div><div id="e2">${D.end[1]}</div></div>
-<div id="sub" class="abs"><span id="subt"></span></div>
+</div><div id="sub" class="abs"><span id="subt"></span></div>
 </body></html>`;
 
 const S = tl.starts;
@@ -98,6 +100,15 @@ function state(t) {
   st.sub = { opacity: s ? 1 : 0, top: inEnd ? '1300px' : '1480px' };
   st.subt = { background: C.navy, color: '#fff' };
   st.subtText = s ? s.t : '';
+  st.subtHl = s && s.hl ? s.hl : '';
+  // Überschrift oben tippt sich beim ersten Erscheinen Buchstabe für Buchstabe ein
+  const full = D.bar[0], tw = clamp((t - (S[1] - 0.1)) / Math.min(0.9, 0.035 * full.length));
+  st.barText = full.slice(0, Math.max(1, Math.round(full.length * tw)));
+  // sanfter Dauer-Zoom je Abschnitt + kleiner Ruck beim Abschnittswechsel (nicht im Hook/Schluss)
+  let k = 0; for (let i = 1; i < 6; i++) if (t >= S[i] - 0.1) k = i;
+  const since = t - (S[k] - 0.1);
+  const zoom = (inHook || inEnd) ? 1 : 1 + 0.012 * clamp(since / 3) + 0.012 * Math.sin(Math.PI * clamp(since / 0.35)) * (k > 1 ? 1 : 0);
+  st.stage = { transform: `scale(${zoom.toFixed(4)})` };
   return st;
 }
 
@@ -111,7 +122,12 @@ function state(t) {
     const st = state(f / 30);
     await p.evaluate((st) => {
       for (const [id, css] of Object.entries(st)) {
-        if (id === 'subtText') { document.getElementById('subt').textContent = css; continue; }
+        if (id === 'subtHl') continue;
+        if (id === 'subtText') {
+          const el = document.getElementById('subt'); el.textContent = css;
+          if (st.subtHl) el.innerHTML = el.innerHTML.replace(st.subtHl, '<span class="hl">' + st.subtHl + '</span>');
+          continue; }
+        if (id === 'barText') { document.getElementById('bart').textContent = css; continue; }
         Object.assign(document.getElementById(id).style, Object.fromEntries(Object.entries(css).map(([k, v]) => [k, String(v)])));
       }
     }, st);

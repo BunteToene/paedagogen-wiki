@@ -19,11 +19,23 @@ for i, l in enumerate(T):
         txt = " ".join(c[0] for c in chunk)
         if len(chunk) == 3 or txt[-1] in ",.!?:" or len(txt) >= 13 or k == len(ws) - 1:
             subs.append({"t": txt.rstrip(",.:"), "a": chunk[0][1], "e": chunk[-1][2], "line": i}); chunk = []
+# Schlüsselwort je Satz farbig markieren (aus spec v2 "keys" oder automatisch das längste Wort ab 7 Buchstaben)
+KEYS = json.load(open(W / "keys.json")) if (W / "keys.json").exists() else [None] * len(T)
+for i in range(len(T)):
+    if i in (0, len(T) - 1): continue  # Hook und Schluss ohne Markierung
+    cand = [w for s in subs if s["line"] == i for w in re.findall(r"[\wäöüÄÖÜß\-]+", s["t"])]
+    key = KEYS[i] if i < len(KEYS) and KEYS[i] else max(cand, key=len, default="")
+    if len(key) < 7 and not (i < len(KEYS) and KEYS[i]): continue
+    for s in subs:
+        if s["line"] == i and re.search(r"(?<![\wäöüß])" + re.escape(key) + r"(?![\wäöüß])", s["t"]):
+            s["hl"] = key; break
 for k in range(len(subs) - 1):
     subs[k]["e"] = min(subs[k]["e"] + 0.12, subs[k + 1]["a"])
 subs[-1]["e"] += 0.3
 L = [l["len"] for l in T]
 promise_last = [s for s in subs if s["line"] == 2][-1]["a"]
-tl = {"total": total, "starts": [starts[0]] + starts[2:], "lens": [L[0]] + L[2:], "subs": subs, "hook2": starts[1], "promise_pop": promise_last}
+tl = {"total": total, "starts": [starts[0]] + starts[2:], "lens": [L[0]] + L[2:], "subs": subs, "hook2": starts[1], "promise_pop": promise_last,
+      # leise Klick-Töne: Versprechen-Pille, 3 Karten, Schluss-Pille
+      "sfx": [round(promise_last, 3)] + [round(starts[3 + i] - 0.05, 3) for i in range(3)] + [round(starts[7] + L[7] + 0.1, 3)]}
 json.dump(tl, open(W / "timeline.json", "w"), ensure_ascii=False, indent=1)
 print("Länge", total, "s")

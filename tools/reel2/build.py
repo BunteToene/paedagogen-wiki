@@ -16,6 +16,7 @@ COVER = OUT.with_suffix(".jpg") if len(sys.argv) > 2 else d / "cover.jpg"
 assert len(v2["say"]) == 8 and len(v2["items"]) == 3
 W = pathlib.Path("/tmp") / ("reel2_" + d.name); shutil.rmtree(W, ignore_errors=True); W.mkdir()
 (W / "say.json").write_text(json.dumps(v2["say"], ensure_ascii=False))
+(W / "keys.json").write_text(json.dumps(v2.get("keys", [None] * 8), ensure_ascii=False))
 (W / "data.json").write_text(json.dumps({**v2, "accent": spec.get("accent")}, ensure_ascii=False))
 subprocess.run([sys.executable, str(HERE / "tts.py"), str(W / "say.json"), str(W / "voice"), str(MODEL)], check=True)
 subprocess.run([sys.executable, str(HERE / "timeline.py"), str(W)], check=True)
@@ -29,8 +30,22 @@ for i, s in enumerate(starts):
     args += ["-i", str(W / f"voice/line-{i:02d}.wav")]; ms = int(s * 1000)
     fc.append(f"[{i+1}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,highpass=f=70,treble=g=-2:f=7000,"
               f"acompressor=threshold=0.12:ratio=2:attack=30:release=300,adelay={ms}|{ms}[s{i}]"); mix.append(f"[s{i}]")
+# leiser, weicher Klick als Erkennungs-Ton (selbst erzeugt, keine Lizenz nötig)
+sfx = tl.get("sfx", [])
+if sfx and os.environ.get("SFX", "1") == "1":
+    click = W / "click.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
+                    "aevalsrc='0.6*sin(2*PI*(520+500*exp(-t*40))*t)*exp(-t*28)':s=44100:d=0.25",
+                    "-af", "lowpass=f=3500", str(click)], check=True)
+    for j, s in enumerate(sfx):
+        if s >= T: continue
+        args += ["-i", str(click)]; ms = int(s * 1000); idx = len(starts) + 1 + j
+        fc.append(f"[{idx}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,volume=0.22,adelay={ms}|{ms}[x{j}]"); mix.append(f"[x{j}]")
+    nsfx = len([s for s in sfx if s < T])
+else:
+    nsfx = 0
 if MUSIC.exists():
-    k = len(starts) + 1
+    k = len(starts) + 1 + nsfx
     args += ["-stream_loop", "-1", "-i", str(MUSIC)]
     fc.append(f"[{k}:a]aresample=44100,volume=0.1,afade=t=in:d=0.2,afade=t=out:st={T-1.5:.2f}:d=1.5[m]"); mix.append("[m]")
 fc.append("".join(mix) + f"amix=inputs={len(mix)}:duration=longest:normalize=0,apad,atrim=0:{T},alimiter=limit=0.89[a]")
