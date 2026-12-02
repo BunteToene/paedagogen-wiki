@@ -48,5 +48,15 @@
       "file": "slide-07.jpg",
       "alt": "Abschluss: Welche Idee kommt in euren Kalender? Speichern und teilen. Folge dem Pädagogen-Wiki."
     }
-  ]
+  ],
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-02T20:05:26.547058+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-02T20:05:26.547074+00:00"
+    }
+  }
 }
