@@ -4,7 +4,8 @@ import json, os, re, sys, pathlib
 W = pathlib.Path(sys.argv[1])
 T = json.load(open(W / "voice/timing.json")); say = json.load(open(W / "say.json"))
 GF = float(os.environ.get("GAPF", "1"))
-GAP = [g * GF for g in [0.3, 0.35, 0.45, 0.3, 0.3, 0.55, 0.45]]
+# Pausen nach jedem Satz (02.12.: etwas mehr Luft, damit Inhalte ankommen; vor der Schlussfrage am längsten)
+GAP = [g * GF for g in [0.35, 0.45, 0.6, 0.5, 0.5, 0.65, 0.7]]
 starts, t = [], 0.0
 for i, l in enumerate(T):
     starts.append(round(t, 3)); t += l["len"] + (GAP[i] if i < len(GAP) else 0)
