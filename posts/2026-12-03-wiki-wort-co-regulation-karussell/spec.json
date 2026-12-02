@@ -103,6 +103,16 @@
       "Drei. Das Gefühl benennen: Du bist gerade richtig traurig.",
       "Erklären klappt erst, wenn das Kind wieder ruhig ist.",
       "Was hilft dir, ruhig zu bleiben?"
+    ],
+    "keys": [
+      null,
+      "selten",
+      "Ruhe",
+      "ausatmen",
+      "Hocke",
+      "benennen",
+      "ruhig",
+      null
     ]
   }
 }

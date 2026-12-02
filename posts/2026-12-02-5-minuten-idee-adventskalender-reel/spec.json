@@ -95,6 +95,16 @@
       "Drei. Ein kleiner Auftrag: Hilf heute jemandem.",
       "So wird jedes Türchen ein gemeinsamer Moment.",
       "Welche Idee probierst du? Antworte mit eins, zwei oder drei!"
+    ],
+    "keys": [
+      null,
+      "trotzdem",
+      "Zeit",
+      "Bewegungskarte",
+      "Winterlied",
+      "Auftrag",
+      "Moment",
+      null
     ]
   }
 }

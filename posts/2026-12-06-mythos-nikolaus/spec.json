@@ -103,6 +103,16 @@
       "Ohne Rute keine Tradition? Mythos.",
       "Vor allen vorlesen, was schiefging, kann Kinder beschämen.",
       "Wie feiert ihr Nikolaus? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "unangenehm",
+      "stimmt",
+      "Mythos",
+      "Fakt",
+      "Mythos",
+      "beschämen",
+      null
     ]
   }
 }

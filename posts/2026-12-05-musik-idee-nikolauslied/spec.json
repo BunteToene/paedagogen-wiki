@@ -103,6 +103,16 @@
       "Zum Schluss das Lied ganz leise flüstern.",
       "Wiederholen macht Kindern Spaß und gibt Sicherheit.",
       "Welches Nikolauslied singt ihr am liebsten?"
+    ],
+    "keys": [
+      null,
+      "Bewegungen",
+      "langsam",
+      "Füße",
+      "Hände",
+      "flüstern",
+      "Wiederholen",
+      null
     ]
   }
 }
