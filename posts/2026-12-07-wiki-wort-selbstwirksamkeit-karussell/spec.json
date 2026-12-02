@@ -1,0 +1,118 @@
+{
+  "type": "carousel",
+  "publish_at": "2026-12-07T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#72B52B",
+  "design": {
+    "series": "Wiki-Wort",
+    "topic": "Selbstständigkeit",
+    "title": "„Ich kann das allein!“",
+    "badge": "5 Aufgaben für kleine Hände",
+    "sub": "Selbst machen stärkt Kinder. Gerade im Advent gibt es viele Gelegenheiten.",
+    "items": [
+      [
+        "Jacke anziehen",
+        "Der Jackentrick: Jacke auf den Boden, Kapuze zu den Füßen, Arme rein, über den Kopf schwingen."
+      ],
+      [
+        "Tisch decken",
+        "Teller und Becher für alle verteilen. Nebenbei wird gezählt."
+      ],
+      [
+        "Wasser einschenken",
+        "Kleine Kanne, nur halb voll. Verschütten gehört dazu."
+      ],
+      [
+        "Plätzchen verzieren",
+        "Zuckerguss und Streusel selbst verteilen. Jedes Plätzchen ist ein Unikat."
+      ],
+      [
+        "Geschenk einpacken",
+        "Zeitungspapier und Klebeband reichen. Schief ist erlaubt."
+      ]
+    ],
+    "cta": "Was macht dein Kind schon allein?",
+    "share": "Schick das an Eltern oder dein Team."
+  },
+  "alts": [
+    "Titelbild: Wiki-Wort. Ich kann das allein! 5 Aufgaben für kleine Hände. Selbst machen stärkt Kinder, gerade im Advent.",
+    "Jacke anziehen mit dem Jackentrick: Jacke auf den Boden, Kapuze zu den Füßen, Arme rein, über den Kopf schwingen.",
+    "Tisch decken: Teller und Becher für alle verteilen, nebenbei wird gezählt.",
+    "Wasser einschenken: kleine Kanne, nur halb voll, Verschütten gehört dazu.",
+    "Plätzchen verzieren: Zuckerguss und Streusel selbst verteilen.",
+    "Geschenk einpacken: Zeitungspapier und Klebeband reichen, schief ist erlaubt.",
+    "Abschluss: Was macht dein Kind schon allein? Speichern und teilen. Folge dem Pädagogen-Wiki."
+  ],
+  "caption": "Selbstständigkeit bei Kleinkindern: 5 Aufgaben für kleine Hände 👇\n\n„Ich kann das allein!“ Wenn Kinder etwas selbst schaffen, erleben sie: Ich kann etwas bewirken. Fachleute nennen das Selbstwirksamkeit. Diese 5 Aufgaben klappen schon mit Kleinen.\n\n💬 Was macht dein Kind schon allein? Schreib es in die Kommentare!\n📌 Speichern als Ideen-Liste für die Adventszeit.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#selbstständigkeit #kita #kleinkind #elternsein #kitaalltag",
+  "first_comment": "Unser Liebling ist der Jackentrick. Kennt ihr ihn schon? Antwortet mit 🧥 für Ja oder 🤔 für Nein! 👇",
+  "youtube": {
+    "title": "Ich kann das allein! 3 Aufgaben für Kleinkinder im Advent #shorts",
+    "description": "Ich kann das allein! 3 Aufgaben für kleine Hände im Advent.\n\nJacke mit dem Jackentrick anziehen, den Tisch für alle decken und ein Geschenk selbst einpacken. Schief oder langsam ist okay: Der Stolz zählt.\n\nWas macht dein Kind schon allein? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#selbstständigkeit #kleinkind #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Selbstständigkeit Kleinkind",
+      "Kinder selbstständig machen",
+      "Jackentrick",
+      "Advent mit Kindern",
+      "Wiki-Wort",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Ich kann das allein! 🧥 3 Aufgaben für kleine Hände im Advent. Was macht dein Kind schon allein? #selbstständigkeit #kleinkind #kita #elternsein",
+  "v2": {
+    "hook": [
+      "„Ich kann das allein!“",
+      "3 Aufgaben für kleine Hände im Advent."
+    ],
+    "bar": [
+      "Selbst machen im Advent",
+      "3 Aufgaben, die klappen:"
+    ],
+    "promise": [
+      "Selbst machen<br>macht stark.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Jacke mit dem Jackentrick anziehen.",
+        "Jackentrick"
+      ],
+      [
+        "Den Tisch für alle decken.",
+        "Tisch decken"
+      ],
+      [
+        "Ein Geschenk selbst einpacken.",
+        "Einpacken"
+      ]
+    ],
+    "why": "Schief oder langsam ist okay. Der Stolz zählt.",
+    "end": [
+      "Was macht dein Kind schon allein?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Ich kann das allein!",
+      "Drei Aufgaben für kleine Hände im Advent.",
+      "Selbst machen macht stark. So geht's:",
+      "Eins. Die Jacke mit dem Jackentrick anziehen.",
+      "Zwei. Den Tisch für alle decken.",
+      "Drei. Ein Geschenk selbst einpacken.",
+      "Schief oder langsam ist okay. Der Stolz zählt.",
+      "Was macht dein Kind schon allein? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "Hände",
+      "stark",
+      "Jackentrick",
+      "Tisch",
+      "Geschenk",
+      "Stolz",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

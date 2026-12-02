@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-07T18:30:00+00:00",
+  "uhrzeit": "19:30",
+  "accent": "#72B52B",
+  "hook_varianten": [
+    "„Ich mach das!“ Das nennt man Selbstwirksamkeit.",
+    "Warum du nicht helfen solltest",
+    "3 Wege, wie Kinder sich mehr zutrauen",
+    "Nicht abnehmen, sondern zutrauen",
+    "Dieser Satz macht Kinder stark"
+  ],
+  "design": {
+    "series": "Wiki-Wort",
+    "scenes": [
+      [
+        "„Ich mach das!“",
+        "Das nennt man Selbstwirksamkeit."
+      ],
+      [
+        "Zeit geben",
+        "Zeit lassen, auch wenn es länger dauert."
+      ],
+      [
+        "Passende Aufgaben",
+        "Kleine Aufgaben, die wirklich klappen."
+      ],
+      [
+        "Mühe sehen",
+        "Die Mühe loben, nicht nur das Ergebnis."
+      ],
+      [
+        "Kanntest du das Wort?",
+        "Antworte mit Ja oder Nein!"
+      ]
+    ]
+  },
+  "caption": "Selbstwirksamkeit: Warum „Ich mach das!“ so wichtig ist 👇\n\nSelbstwirksamkeit heißt: Ich kann etwas bewirken. Kinder, die das oft erleben, trauen sich mehr zu und geben nicht so schnell auf. Wir Erwachsenen können das jeden Tag stärken.\n\n💬 Kanntest du das Wort schon? Antworte mit Ja oder Nein!\n📌 Speichern als Erinnerung für hektische Morgen.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#selbstständigkeit #kita #kleinkind #elternsein #kitaalltag",
+  "first_comment": "Ehrlich gesagt: Wem fällt es auch schwer, nicht schnell selbst die Jacke zuzumachen? 🙋 👇",
+  "youtube": {
+    "title": "Selbstwirksamkeit einfach erklärt: So trauen sich Kinder mehr zu #shorts",
+    "description": "Selbstwirksamkeit: Warum „Ich mach das!“ so wichtig ist.\n\nKinder, die oft erleben, dass sie etwas schaffen, trauen sich mehr zu. So stärkst du das: Zeit lassen, kleine Aufgaben geben, die wirklich klappen, und die Mühe loben, nicht nur das Ergebnis.\n\nKanntest du das Wort schon? Schreib Ja oder Nein in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#selbstwirksamkeit #kleinkind #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Selbstwirksamkeit",
+      "Selbstvertrauen Kinder",
+      "Kinder stärken",
+      "Selbstständigkeit Kleinkind",
+      "Wiki-Wort",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "„Ich mach das!“ 💪 Das nennt man Selbstwirksamkeit. Kanntest du das Wort? #selbstwirksamkeit #kleinkind #kita #elternsein",
+  "v2": {
+    "hook": [
+      "„Ich mach das!“",
+      "Das nennt man Selbstwirksamkeit."
+    ],
+    "bar": [
+      "Wiki-Wort: Selbstwirksamkeit",
+      "Was steckt dahinter?"
+    ],
+    "promise": [
+      "Kinder merken:<br>Ich kann etwas bewirken.",
+      "So stärkst du das:"
+    ],
+    "items": [
+      [
+        "Zeit lassen, auch wenn es länger dauert.",
+        "Zeit geben"
+      ],
+      [
+        "Kleine Aufgaben, die wirklich klappen.",
+        "Passende Aufgaben"
+      ],
+      [
+        "Die Mühe loben, nicht nur das Ergebnis.",
+        "Mühe sehen"
+      ]
+    ],
+    "why": "Wer oft erlebt: „Ich schaff das“, traut sich mehr zu.",
+    "end": [
+      "Kanntest du das Wort?",
+      "Antworte mit Ja oder Nein!"
+    ],
+    "say": [
+      "Ich mach das!",
+      "Das nennt man Selbstwirksamkeit.",
+      "Kinder merken: Ich kann etwas bewirken. So stärkst du das:",
+      "Eins. Zeit lassen, auch wenn es länger dauert.",
+      "Zwei. Kleine Aufgaben geben, die wirklich klappen.",
+      "Drei. Die Mühe loben, nicht nur das Ergebnis.",
+      "Wer oft erlebt, dass er etwas schafft, traut sich mehr zu.",
+      "Kanntest du das Wort? Antworte mit Ja oder Nein!"
+    ],
+    "keys": [
+      null,
+      "Selbstwirksamkeit",
+      "bewirken",
+      "Zeit",
+      "klappen",
+      "Mühe",
+      "mehr",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}
