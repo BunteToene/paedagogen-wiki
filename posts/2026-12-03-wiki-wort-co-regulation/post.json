@@ -21,5 +21,15 @@
   },
   "approved": true,
   "video": "video.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-03T17:12:12.244802+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-03T17:12:12.244817+00:00"
+    }
+  }
 }
