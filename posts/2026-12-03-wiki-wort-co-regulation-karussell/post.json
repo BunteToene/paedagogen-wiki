@@ -49,5 +49,15 @@
       "file": "slide-07.jpg",
       "alt": "Abschluss: Was hilft dir selbst, ruhig zu bleiben? Speichern und teilen. Folge dem Pädagogen-Wiki."
     }
-  ]
+  ],
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-03T11:00:05.338993+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-03T11:00:05.339008+00:00"
+    }
+  }
 }
