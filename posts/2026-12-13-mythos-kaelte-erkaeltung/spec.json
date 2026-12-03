@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-13T18:30:00+00:00",
+  "uhrzeit": "19:30",
+  "accent": "#72B52B",
+  "hook_varianten": [
+    "Von Kälte bekommt man Erkältung?",
+    "Warum Kinder im Winter trotzdem raus sollten",
+    "Nicht die Kälte, sondern die Viren",
+    "Mythos oder Fakt: Kälte macht krank",
+    "Was Oma über Erkältung falsch glaubt"
+  ],
+  "design": {
+    "series": "Mythos oder Fakt",
+    "scenes": [
+      [
+        "Von Kälte bekommt man Erkältung?",
+        "Mythos oder Fakt?"
+      ],
+      [
+        "Mythos",
+        "Kälte allein macht krank? Erkältungen kommen von Viren."
+      ],
+      [
+        "Fakt",
+        "Viren verbreiten sich drinnen leichter."
+      ],
+      [
+        "Tipp",
+        "Nasse Kleidung trotzdem schnell wechseln."
+      ],
+      [
+        "Geht ihr bei jedem Wetter raus?",
+        "Antworte mit Ja oder Nein!"
+      ]
+    ]
+  },
+  "caption": "Erkältung bei Kindern: Macht Kälte krank? Mythos oder Fakt 👇\n\nErkältungen kommen von Viren, nicht von der Kälte allein. Viren verbreiten sich vor allem drinnen, wo viele Menschen eng zusammen sind. Draußen spielen ist deshalb auch im Winter gesund, warm angezogen und mit trockener Kleidung.\n\n💬 Geht ihr bei jedem Wetter raus? Antworte mit Ja oder Nein!\n📌 Speichern für die nächste Diskussion mit Oma.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#erkältung #mythosoderfakt #kita #kleinkind #elternsein",
+  "first_comment": "Kein schlechtes Wetter, nur falsche Kleidung: Was ist euer Lieblingsteil für den Kita-Winter? 🧤👇",
+  "youtube": {
+    "title": "Macht Kälte Kinder krank? Erkältung: Mythos oder Fakt #shorts",
+    "description": "Erkältung bei Kindern: Macht Kälte krank?\n\nErkältungen kommen von Viren, nicht von der Kälte allein. Viren verbreiten sich drinnen leichter. Draußen spielen ist auch im Winter gesund, warm angezogen. Nasse Kleidung trotzdem schnell wechseln.\n\nGeht ihr bei jedem Wetter raus? Schreib Ja oder Nein in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#erkältung #mythosoderfakt #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Erkältung Kinder",
+      "Kälte krank Mythos",
+      "Draußen spielen Winter",
+      "Kita Winter",
+      "Mythos oder Fakt",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Von Kälte bekommt man Erkältung? 🧤 Mythos oder Fakt? Geht ihr bei jedem Wetter raus? #erkältung #mythosoderfakt #kita #elternsein",
+  "v2": {
+    "hook": [
+      "Von Kälte bekommt man Erkältung?",
+      "Mythos oder Fakt?"
+    ],
+    "bar": [
+      "Erkältung bei Kindern",
+      "Mythos oder Fakt?"
+    ],
+    "promise": [
+      "Raus bei Kälte:<br>ja oder nein?",
+      "Der Check:"
+    ],
+    "items": [
+      [
+        "Kälte allein macht krank? Erkältungen kommen von Viren.",
+        "Mythos"
+      ],
+      [
+        "Viren verbreiten sich drinnen leichter.",
+        "Fakt"
+      ],
+      [
+        "Nasse Kleidung trotzdem schnell wechseln.",
+        "Tipp"
+      ]
+    ],
+    "why": "Draußen spielen ist auch im Winter gesund, warm angezogen.",
+    "end": [
+      "Geht ihr bei jedem Wetter raus?",
+      "Antworte mit Ja oder Nein!"
+    ],
+    "say": [
+      "Von Kälte bekommt man eine Erkältung?",
+      "Mythos oder Fakt?",
+      "Raus bei Kälte, ja oder nein? Der Check:",
+      "Eins. Kälte allein macht krank? Erkältungen kommen von Viren.",
+      "Zwei. Viren verbreiten sich drinnen leichter. Fakt.",
+      "Drei. Nasse Kleidung trotzdem schnell wechseln.",
+      "Draußen spielen ist auch im Winter gesund, warm angezogen.",
+      "Geht ihr bei jedem Wetter raus? Antworte mit Ja oder Nein!"
+    ],
+    "keys": [
+      null,
+      "Mythos",
+      "Kälte",
+      "Viren",
+      "drinnen",
+      "Kleidung",
+      "gesund",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

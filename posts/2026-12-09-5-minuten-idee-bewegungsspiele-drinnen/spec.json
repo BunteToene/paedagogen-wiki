@@ -1,0 +1,118 @@
+{
+  "type": "carousel",
+  "publish_at": "2026-12-09T17:00:00+00:00",
+  "uhrzeit": "18:00",
+  "accent": "#72B52B",
+  "design": {
+    "series": "5-Minuten-Idee",
+    "topic": "Bewegung",
+    "title": "Bewegungsspiele drinnen: 5 Winter-Ideen",
+    "badge": "Je 5 Minuten · kaum Material",
+    "sub": "Für nasse, kalte Tage in Kita und Wohnzimmer.",
+    "items": [
+      [
+        "Papier-Schneeballschlacht",
+        "Altpapier zu Kugeln knüllen und werfen. Danach gemeinsam einsammeln."
+      ],
+      [
+        "Eisschollen-Hüpfen",
+        "Zeitungsblätter auf den Boden legen. Nur auf den Schollen hüpfen."
+      ],
+      [
+        "Pinguin-Watscheln",
+        "Ein Kissen zwischen die Knie klemmen und durch den Raum watscheln."
+      ],
+      [
+        "Schneemann-Stopp",
+        "Zur Musik tanzen. Musik aus: Alle frieren als Schneemann ein."
+      ],
+      [
+        "Decken-Schlitten",
+        "Ein Kind sitzt auf einer Decke, ein anderes zieht. Dann tauschen."
+      ]
+    ],
+    "cta": "Welches Spiel probiert ihr zuerst?",
+    "share": "Und schick es deiner Kollegin."
+  },
+  "alts": [
+    "Titelbild: 5-Minuten-Idee. Bewegungsspiele drinnen: 5 Winter-Ideen. Je 5 Minuten, kaum Material.",
+    "Papier-Schneeballschlacht: Altpapier zu Kugeln knüllen und werfen, danach gemeinsam einsammeln.",
+    "Eisschollen-Hüpfen: Zeitungsblätter auf den Boden legen, nur auf den Schollen hüpfen.",
+    "Pinguin-Watscheln: ein Kissen zwischen die Knie klemmen und durch den Raum watscheln.",
+    "Schneemann-Stopp: zur Musik tanzen, bei Musik aus als Schneemann einfrieren.",
+    "Decken-Schlitten: ein Kind sitzt auf einer Decke, ein anderes zieht, dann tauschen.",
+    "Abschluss: Welches Spiel probiert ihr zuerst? Speichern und teilen. Folge dem Pädagogen-Wiki."
+  ],
+  "caption": "Bewegungsspiele drinnen: 5 Winter-Ideen für Kinder 👇\n\nDraußen nass und kalt, drinnen wird es wild? Diese 5 Spiele brauchen kaum Material und dauern nur 5 Minuten. Für die Kita-Gruppe und fürs Wohnzimmer.\n\n💬 Welches Spiel probiert ihr zuerst? Antworte mit der Zahl 1 bis 5!\n📌 Speichern für den nächsten Regentag.\n➡️ Schick es deiner Kollegin.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#bewegungsspiele #kita #kitaalltag #kleinkind #elternsein",
+  "first_comment": "Unser Favorit ist der Schneemann-Stopp. Wer friert bei euch am längsten ein? ⛄👇",
+  "youtube": {
+    "title": "Bewegungsspiele drinnen: 3 Winter-Ideen für Kinder #shorts",
+    "description": "Bewegungsspiele drinnen: 3 Winter-Ideen für Kinder.\n\nPapier-Schneeballschlacht, Eisschollen aus Zeitung und Schneemann-Stopp. Toben, ohne rauszugehen. Für Kita und Zuhause.\n\nWelches Spiel probiert ihr zuerst? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#bewegungsspiele #kita #kitaalltag #pädagogik #erzieher #shorts",
+    "tags": [
+      "Bewegungsspiele drinnen",
+      "Bewegungsspiele Kita",
+      "Spiele Regentag Kinder",
+      "Winter Kita",
+      "5-Minuten-Idee",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Bewegungsspiele drinnen: 3 Winter-Ideen ⛄ Speicher dir das und schick es deiner Kollegin! #bewegungsspiele #kita #kitaalltag #elternsein",
+  "v2": {
+    "hook": [
+      "Bewegungsspiele drinnen",
+      "Für nasse, kalte Wintertage."
+    ],
+    "bar": [
+      "Bewegungsspiele drinnen",
+      "3 Winter-Ideen:"
+    ],
+    "promise": [
+      "Toben, ohne<br>rauszugehen.",
+      "Probier das:"
+    ],
+    "items": [
+      [
+        "Papier knüllen: Schneeballschlacht!",
+        "Schneeballschlacht"
+      ],
+      [
+        "Nur auf Eisschollen aus Zeitung hüpfen.",
+        "Eisschollen"
+      ],
+      [
+        "Musik aus: Alle frieren als Schneemann ein.",
+        "Schneemann-Stopp"
+      ]
+    ],
+    "why": "Bewegung macht Kinder ausgeglichener, auch drinnen.",
+    "end": [
+      "Speicher dir das!",
+      "Und schick's deiner Kollegin."
+    ],
+    "say": [
+      "Bewegungsspiele für drinnen!",
+      "Für nasse, kalte Wintertage.",
+      "Toben, ohne rauszugehen. Probier das:",
+      "Eins. Papier knüllen und eine Schneeballschlacht machen.",
+      "Zwei. Nur auf Eisschollen aus Zeitung hüpfen.",
+      "Drei. Musik aus, und alle frieren als Schneemann ein.",
+      "Bewegung macht Kinder ausgeglichener, auch drinnen.",
+      "Speicher dir das und schick es deiner Kollegin!"
+    ],
+    "keys": [
+      null,
+      "Wintertage",
+      "Toben",
+      "Schneeballschlacht",
+      "Eisschollen",
+      "Schneemann",
+      "ausgeglichener",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

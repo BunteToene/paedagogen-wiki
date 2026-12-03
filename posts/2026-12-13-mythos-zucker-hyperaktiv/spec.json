@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-13T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#E07A1F",
+  "hook_varianten": [
+    "Macht Zucker Kinder hyperaktiv?",
+    "Dieser Zucker-Mythos hält sich hartnäckig",
+    "Nicht der Zucker, sondern der Trubel",
+    "Was Studien über Zucker und Kinder sagen",
+    "Mythos oder Fakt: Zucker macht zappelig"
+  ],
+  "design": {
+    "series": "Mythos oder Fakt",
+    "scenes": [
+      [
+        "Macht Zucker Kinder hyperaktiv?",
+        "Mythos oder Fakt?"
+      ],
+      [
+        "Mythos",
+        "Zucker macht zappelig? Studien zeigen das nicht."
+      ],
+      [
+        "Eher so",
+        "Oft liegt es am Trubel beim Feiern."
+      ],
+      [
+        "Fakt",
+        "Zucker schadet den Zähnen."
+      ],
+      [
+        "Hättest du das gedacht?",
+        "Antworte mit Ja oder Nein!"
+      ]
+    ]
+  },
+  "caption": "Macht Zucker Kinder hyperaktiv? Mythos oder Fakt 👇\n\nViele glauben es, aber Studien zeigen keinen direkten Zusammenhang zwischen Zucker und Zappeligkeit. Oft liegt es eher an der aufregenden Situation, etwa beim Kindergeburtstag. Für die Zähne bleibt Zucker trotzdem schlecht.\n\n💬 Hättest du das gedacht? Antworte mit Ja oder Nein!\n📌 Speichern für die nächste Diskussion.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#zucker #mythosoderfakt #kleinkind #kita #elternsein",
+  "first_comment": "Spannend: In einer Studie hielten Eltern ihre Kinder für zappeliger, wenn sie glaubten, das Kind habe Zucker bekommen, auch wenn es keinen bekommen hatte. 🍬👇",
+  "youtube": {
+    "title": "Macht Zucker Kinder hyperaktiv? Mythos oder Fakt #shorts",
+    "description": "Macht Zucker Kinder hyperaktiv? Mythos oder Fakt.\n\nStudien zeigen keinen direkten Zusammenhang zwischen Zucker und Zappeligkeit. Oft liegt es eher am Trubel beim Feiern. Für die Zähne ist Zucker trotzdem schlecht: Süßes in Maßen, danach Zähne putzen.\n\nHättest du das gedacht? Schreib Ja oder Nein in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#zucker #mythosoderfakt #kleinkind #pädagogik #erzieher #shorts",
+    "tags": [
+      "Zucker hyperaktiv",
+      "Zucker Kinder",
+      "Süßigkeiten Kinder",
+      "Mythos oder Fakt",
+      "Kindergeburtstag",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Macht Zucker Kinder hyperaktiv? 🍬 Mythos oder Fakt? Hättest du das gedacht? #zucker #mythosoderfakt #kleinkind #elternsein",
+  "v2": {
+    "hook": [
+      "Macht Zucker Kinder hyperaktiv?",
+      "Mythos oder Fakt?"
+    ],
+    "bar": [
+      "Zucker und Kinder",
+      "Mythos oder Fakt?"
+    ],
+    "promise": [
+      "Was sagt<br>die Forschung?",
+      "Der Check:"
+    ],
+    "items": [
+      [
+        "Zucker macht zappelig? Studien zeigen das nicht.",
+        "Mythos"
+      ],
+      [
+        "Oft liegt es am Trubel beim Feiern.",
+        "Eher so"
+      ],
+      [
+        "Zucker schadet den Zähnen.",
+        "Fakt"
+      ]
+    ],
+    "why": "Also: Süßes in Maßen, und danach Zähne putzen.",
+    "end": [
+      "Hättest du das gedacht?",
+      "Antworte mit Ja oder Nein!"
+    ],
+    "say": [
+      "Macht Zucker Kinder hyperaktiv?",
+      "Mythos oder Fakt?",
+      "Was sagt die Forschung? Der Check:",
+      "Eins. Zucker macht zappelig? Studien zeigen das nicht.",
+      "Zwei. Oft liegt es eher am Trubel beim Feiern.",
+      "Drei. Zucker schadet den Zähnen. Das stimmt.",
+      "Also: Süßes in Maßen, und danach Zähne putzen.",
+      "Hättest du das gedacht? Antworte mit Ja oder Nein!"
+    ],
+    "keys": [
+      null,
+      "Mythos",
+      "Forschung",
+      "Studien",
+      "Trubel",
+      "Zähnen",
+      "Maßen",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

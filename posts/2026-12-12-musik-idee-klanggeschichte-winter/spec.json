@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-12T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#00A3C4",
+  "hook_varianten": [
+    "Klanggeschichte für Kinder: Winterspaziergang",
+    "3 Geräusche, ganz ohne Instrumente",
+    "Hände reiben klingt wie Schnee",
+    "Nicht vorspielen, sondern mitmachen",
+    "Die Geschichte, die Kinder selbst vertonen"
+  ],
+  "design": {
+    "series": "Musik-Idee",
+    "scenes": [
+      [
+        "Klanggeschichte für Kinder",
+        "Ein Winterspaziergang zum Mitmachen."
+      ],
+      [
+        "Schritte",
+        "Schritte im Schnee: Hände aneinander reiben."
+      ],
+      [
+        "Wind",
+        "Der Wind pfeift: ganz leise pusten."
+      ],
+      [
+        "Glöckchen",
+        "Glöckchen am Schlitten: mit Schlüsseln klimpern."
+      ],
+      [
+        "Welches Geräusch fehlt noch?",
+        "Schreib's in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Klanggeschichte für Kinder: Winterspaziergang ohne Instrumente 👇\n\nEine Geschichte erzählen und die Kinder machen die Geräusche: Schritte im Schnee, pfeifender Wind, klingende Schlittenglöckchen. Ganz ohne Instrumente, für Morgenkreis und Zuhause.\n\n💬 Welches Geräusch fehlt noch? Schreib es in die Kommentare!\n📌 Speichern für den Morgenkreis.\n➡️ Schick es deiner Kollegin.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#klanggeschichte #musikkita #kita #kinderlieder #kitaalltag",
+  "first_comment": "Weitere Geräusche: Zähneklappern vor Kälte, Schneeball-Plumps (in die Hände klatschen), heißer Kakao (schlürfen). ☕👇",
+  "youtube": {
+    "title": "Klanggeschichte für Kinder: Winterspaziergang ohne Instrumente #shorts",
+    "description": "Klanggeschichte für Kinder: ein Winterspaziergang zum Mitmachen.\n\nSchritte im Schnee (Hände reiben), der Wind pfeift (leise pusten), Glöckchen am Schlitten (mit Schlüsseln klimpern). Dabei üben Kinder Zuhören und Konzentration.\n\nWelches Geräusch fehlt noch? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#klanggeschichte #musikkita #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Klanggeschichte Kinder",
+      "Klanggeschichte Winter",
+      "Musik Kita",
+      "Morgenkreis Ideen",
+      "Musik-Idee",
+      "Kinderlieder"
+    ]
+  },
+  "tiktok": "Klanggeschichte für Kinder: Winterspaziergang zum Mitmachen ❄️🔔 Welches Geräusch fehlt noch? #klanggeschichte #musikkita #kita #kitaalltag",
+  "v2": {
+    "hook": [
+      "Klanggeschichte für Kinder",
+      "Ein Winterspaziergang zum Mitmachen."
+    ],
+    "bar": [
+      "Klanggeschichte Winter",
+      "Ohne Instrumente:"
+    ],
+    "promise": [
+      "Hören, nachmachen,<br>mitspielen.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Schritte im Schnee: Hände aneinander reiben.",
+        "Schritte"
+      ],
+      [
+        "Der Wind pfeift: ganz leise pusten.",
+        "Wind"
+      ],
+      [
+        "Glöckchen am Schlitten: mit Schlüsseln klimpern.",
+        "Glöckchen"
+      ]
+    ],
+    "why": "Dabei üben Kinder Zuhören und Konzentration.",
+    "end": [
+      "Welches Geräusch fehlt noch?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Eine Klanggeschichte für Kinder.",
+      "Ein Winterspaziergang zum Mitmachen.",
+      "Hören, nachmachen, mitspielen. So geht's:",
+      "Eins. Schritte im Schnee: Hände aneinander reiben.",
+      "Zwei. Der Wind pfeift: ganz leise pusten.",
+      "Drei. Glöckchen am Schlitten: mit Schlüsseln klimpern.",
+      "Dabei üben Kinder Zuhören und Konzentration.",
+      "Welches Geräusch fehlt noch? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "Winterspaziergang",
+      "mitspielen",
+      "Schnee",
+      "Wind",
+      "Glöckchen",
+      "Zuhören",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

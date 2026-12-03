@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-08T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#E07A1F",
+  "hook_varianten": [
+    "Kita-Abschied: Dein Kind weint?",
+    "Warum heimlich gehen alles schlimmer macht",
+    "3 Dinge für einen leichteren Kita-Abschied",
+    "Nicht rausschleichen, sondern Tschüss sagen",
+    "Tränen beim Bringen sind normal"
+  ],
+  "design": {
+    "series": "Eltern fragen",
+    "scenes": [
+      [
+        "Kita-Abschied: Dein Kind weint?",
+        "Das hilft beim Loslassen."
+      ],
+      [
+        "Ritual",
+        "Ein festes Abschiedsritual, jeden Tag gleich."
+      ],
+      [
+        "Kurz halten",
+        "Kurz verabschieden, dann wirklich gehen."
+      ],
+      [
+        "Ehrlich sein",
+        "Nie heimlich rausschleichen."
+      ],
+      [
+        "Wie ist euer Abschiedsritual?",
+        "Schreib's in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Kita-Abschied: Was hilft, wenn dein Kind weint 👇\n\nWeinen beim Abschied ist normal und zeigt eine gute Bindung. Ein festes Ritual, ein kurzer Abschied und Ehrlichkeit machen es für alle leichter.\n\n💬 Wie ist euer Abschiedsritual? Schreib es in die Kommentare!\n📌 Speichern für den nächsten schweren Morgen.\n➡️ Schick es an Eltern, die gerade eingewöhnen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kitaabschied #eingewöhnung #kita #kleinkind #elternsein",
+  "first_comment": "Unser Lieblingsritual: dreimal winken am Fenster, dann geht es los. Wie macht ihr das? 👋👇",
+  "youtube": {
+    "title": "Kita-Abschied: Was hilft, wenn dein Kind weint? #shorts",
+    "description": "Kita-Abschied: Was hilft, wenn dein Kind beim Bringen weint?\n\nEin festes Abschiedsritual, kurz verabschieden und dann wirklich gehen, nie heimlich rausschleichen. Tränen beim Abschied sind normal und hören meist bald auf.\n\nWie ist euer Abschiedsritual? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#kitaabschied #eingewöhnung #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Kita Abschied",
+      "Kind weint beim Abschied",
+      "Kita bringen",
+      "Eingewöhnung Kita",
+      "Eltern fragen",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Kita-Abschied: Dein Kind weint? 🥺 3 Dinge, die helfen. Wie ist euer Abschiedsritual? #kitaabschied #eingewöhnung #kita #elternsein",
+  "v2": {
+    "hook": [
+      "Kita-Abschied: Dein Kind weint?",
+      "Das hilft beim Loslassen."
+    ],
+    "bar": [
+      "Kita-Abschied ohne Drama",
+      "3 Dinge, die helfen:"
+    ],
+    "promise": [
+      "Ein klarer Abschied<br>gibt Sicherheit.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Ein festes Abschiedsritual, jeden Tag gleich.",
+        "Ritual"
+      ],
+      [
+        "Kurz verabschieden, dann wirklich gehen.",
+        "Kurz halten"
+      ],
+      [
+        "Nie heimlich rausschleichen.",
+        "Ehrlich sein"
+      ]
+    ],
+    "why": "Tränen beim Abschied sind normal und hören meist bald auf.",
+    "end": [
+      "Wie ist euer Abschiedsritual?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Abschied in der Kita, und dein Kind weint?",
+      "Das hilft beim Loslassen.",
+      "Ein klarer Abschied gibt Sicherheit. So geht's:",
+      "Eins. Ein festes Abschiedsritual, jeden Tag gleich.",
+      "Zwei. Kurz verabschieden, dann wirklich gehen.",
+      "Drei. Nie heimlich rausschleichen.",
+      "Tränen beim Abschied sind normal und hören meist bald auf.",
+      "Wie ist euer Abschiedsritual? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "Loslassen",
+      "Sicherheit",
+      "Abschiedsritual",
+      "gehen",
+      "heimlich",
+      "normal",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

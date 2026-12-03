@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-10T18:30:00+00:00",
+  "uhrzeit": "19:30",
+  "accent": "#C94B8F",
+  "hook_varianten": [
+    "Das Kuscheltier muss immer mit?",
+    "Warum du das Kuscheltier nie wegnehmen solltest",
+    "Übergangsobjekt: ein Stück Zuhause",
+    "Nicht abgewöhnen, sondern erlauben",
+    "Das Schmusetuch hat einen Fachbegriff"
+  ],
+  "design": {
+    "series": "Wiki-Wort",
+    "scenes": [
+      [
+        "Das Kuscheltier muss immer mit?",
+        "Das nennt man Übergangsobjekt."
+      ],
+      [
+        "Erlauben",
+        "Mitnehmen erlauben, auch in die Kita."
+      ],
+      [
+        "Nicht wegnehmen",
+        "Nie als Strafe wegnehmen."
+      ],
+      [
+        "Kind entscheidet",
+        "Das Kind entscheidet, wann es nicht mehr nötig ist."
+      ],
+      [
+        "Wie heißt das Kuscheltier bei euch?",
+        "Schreib's in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Kuscheltier muss immer mit? Das nennt man Übergangsobjekt 👇\n\nKuscheltier, Schmusetuch oder Schnuffeltuch: Ein vertrauter Gegenstand ist ein Stück Zuhause. Er hilft Kindern bei Trennungen und beim Einschlafen.\n\n💬 Wie heißt das Kuscheltier bei euch? Schreib es in die Kommentare!\n📌 Speichern für die Kita-Tasche.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kuscheltier #übergangsobjekt #kita #kleinkind #elternsein",
+  "first_comment": "Profi-Tipp: Ein zweites, gleiches Kuscheltier als Ersatz kaufen. Dann gibt es kein Drama, wenn eins verloren geht oder gewaschen wird. 🧸👇",
+  "youtube": {
+    "title": "Kuscheltier und Übergangsobjekt einfach erklärt #shorts",
+    "description": "Das Kuscheltier muss immer mit? Das nennt man Übergangsobjekt.\n\nEin Stück Zuhause gibt Halt: Mitnehmen erlauben, auch in die Kita, nie als Strafe wegnehmen, und das Kind entscheidet, wann es nicht mehr nötig ist.\n\nWie heißt das Kuscheltier bei euch? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#kuscheltier #übergangsobjekt #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Kuscheltier",
+      "Übergangsobjekt",
+      "Schmusetuch",
+      "Kuscheltier Kita",
+      "Wiki-Wort",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Das Kuscheltier muss immer mit? 🧸 Das nennt man Übergangsobjekt. Wie heißt es bei euch? #kuscheltier #übergangsobjekt #kita #elternsein",
+  "v2": {
+    "hook": [
+      "Das Kuscheltier muss immer mit?",
+      "Das nennt man Übergangsobjekt."
+    ],
+    "bar": [
+      "Wiki-Wort: Übergangsobjekt",
+      "Was steckt dahinter?"
+    ],
+    "promise": [
+      "Ein Stück Zuhause<br>gibt Halt.",
+      "So gehst du damit um:"
+    ],
+    "items": [
+      [
+        "Mitnehmen erlauben, auch in die Kita.",
+        "Erlauben"
+      ],
+      [
+        "Nie als Strafe wegnehmen.",
+        "Nicht wegnehmen"
+      ],
+      [
+        "Das Kind entscheidet, wann es nicht mehr nötig ist.",
+        "Kind entscheidet"
+      ]
+    ],
+    "why": "Kuscheltier oder Schmusetuch helfen bei Trennung und beim Einschlafen.",
+    "end": [
+      "Wie heißt das Kuscheltier bei euch?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Das Kuscheltier muss immer mit?",
+      "Das nennt man Übergangsobjekt.",
+      "Ein Stück Zuhause gibt Halt. So gehst du damit um:",
+      "Eins. Mitnehmen erlauben, auch in die Kita.",
+      "Zwei. Nie als Strafe wegnehmen.",
+      "Drei. Das Kind entscheidet, wann es nicht mehr nötig ist.",
+      "Kuscheltier oder Schmusetuch helfen bei Trennung und beim Einschlafen.",
+      "Wie heißt das Kuscheltier bei euch? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "Übergangsobjekt",
+      "Halt",
+      "Kita",
+      "Strafe",
+      "entscheidet",
+      "Einschlafen",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-10T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#D99100",
+  "hook_varianten": [
+    "Eingewöhnung in der Kita: Warum sie Zeit braucht",
+    "2 bis 4 Wochen: So lange dauert Eingewöhnung oft",
+    "Erst Vertrauen, dann Abschied",
+    "Nicht schnell, sondern sicher",
+    "3 Dinge, die bei der Eingewöhnung helfen"
+  ],
+  "design": {
+    "series": "Wiki-Wort",
+    "scenes": [
+      [
+        "Eingewöhnung in der Kita",
+        "Warum sie Zeit braucht."
+      ],
+      [
+        "Bezugsperson",
+        "Eine feste Bezugsperson in der Kita."
+      ],
+      [
+        "Schritt für Schritt",
+        "Kurze Zeiten, die langsam länger werden."
+      ],
+      [
+        "Sicherer Hafen",
+        "Eine vertraute Person bleibt anfangs in der Nähe."
+      ],
+      [
+        "Wie lange hat es bei euch gedauert?",
+        "Schreib's in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Eingewöhnung in der Kita: Warum sie Zeit braucht 👇\n\nBevor ein Kind sich gut verabschieden kann, braucht es Vertrauen zu einer neuen Bezugsperson. Kurze Zeiten, die langsam länger werden, und eine vertraute Person in der Nähe helfen dabei.\n\n💬 Wie lange hat die Eingewöhnung bei euch gedauert? Schreib es in die Kommentare!\n📌 Speichern für die Kita-Anmeldung.\n➡️ Schick es an Eltern, bei denen die Kita bald losgeht.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#eingewöhnung #kita #krippe #kleinkind #elternsein",
+  "first_comment": "Für Fachkräfte: Welches Eingewöhnungsmodell nutzt ihr, Berliner oder Münchner Modell? 👇",
+  "youtube": {
+    "title": "Eingewöhnung Kita einfach erklärt: Warum sie Zeit braucht #shorts",
+    "description": "Eingewöhnung in der Kita: Warum sie Zeit braucht.\n\nErst Vertrauen, dann Abschied: eine feste Bezugsperson, kurze Zeiten, die langsam länger werden, und eine vertraute Person anfangs in der Nähe. Oft dauert das zwei bis vier Wochen.\n\nWie lange hat es bei euch gedauert? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#eingewöhnung #kita #krippe #pädagogik #erzieher #shorts",
+    "tags": [
+      "Eingewöhnung Kita",
+      "Eingewöhnung Krippe",
+      "Berliner Modell",
+      "Kita Start",
+      "Wiki-Wort",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Eingewöhnung in der Kita: Warum sie Zeit braucht 🧸 Wie lange hat es bei euch gedauert? #eingewöhnung #kita #krippe #elternsein",
+  "v2": {
+    "hook": [
+      "Eingewöhnung in der Kita",
+      "Warum sie Zeit braucht."
+    ],
+    "bar": [
+      "Wiki-Wort: Eingewöhnung",
+      "Was steckt dahinter?"
+    ],
+    "promise": [
+      "Erst Vertrauen,<br>dann Abschied.",
+      "Das hilft:"
+    ],
+    "items": [
+      [
+        "Eine feste Bezugsperson in der Kita.",
+        "Bezugsperson"
+      ],
+      [
+        "Kurze Zeiten, die langsam länger werden.",
+        "Schritt für Schritt"
+      ],
+      [
+        "Eine vertraute Person bleibt anfangs in der Nähe.",
+        "Sicherer Hafen"
+      ]
+    ],
+    "why": "Eine gute Eingewöhnung dauert oft zwei bis vier Wochen.",
+    "end": [
+      "Wie lange hat es bei euch gedauert?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Eingewöhnung in der Kita.",
+      "Warum sie Zeit braucht.",
+      "Erst kommt Vertrauen, dann der Abschied. Das hilft:",
+      "Eins. Eine feste Bezugsperson in der Kita.",
+      "Zwei. Kurze Zeiten, die langsam länger werden.",
+      "Drei. Eine vertraute Person bleibt anfangs in der Nähe.",
+      "Eine gute Eingewöhnung dauert oft zwei bis vier Wochen.",
+      "Wie lange hat es bei euch gedauert? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "Zeit",
+      "Vertrauen",
+      "Bezugsperson",
+      "langsam",
+      "Nähe",
+      "Wochen",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

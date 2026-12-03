@@ -1,0 +1,110 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-08T20:00:00+00:00",
+  "uhrzeit": "21:00",
+  "accent": "#00A3C4",
+  "hook_varianten": [
+    "Bildschirmzeit beim Kleinkind: Wie viel ist okay?",
+    "30 Minuten am Tag: Diese Regel kennen viele nicht",
+    "Unter 3 Jahren gar kein Bildschirm?",
+    "Nicht verbieten, sondern zusammen schauen",
+    "Die Empfehlung, die viele Eltern überrascht"
+  ],
+  "design": {
+    "series": "Eltern fragen",
+    "scenes": [
+      [
+        "Bildschirmzeit beim Kleinkind:",
+        "Wie viel ist okay?"
+      ],
+      [
+        "Unter 3",
+        "Unter 3 Jahren möglichst gar nicht."
+      ],
+      [
+        "3 bis 6",
+        "3 bis 6 Jahre: höchstens 30 Minuten am Tag."
+      ],
+      [
+        "Gemeinsam",
+        "Zusammen schauen und darüber reden."
+      ],
+      [
+        "Wie macht ihr das zu Hause?",
+        "Schreib's in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Bildschirmzeit beim Kleinkind: Wie viel ist okay? 👇\n\nFachstellen wie die BZgA empfehlen: unter 3 Jahren möglichst keine Bildschirmzeit, von 3 bis 6 Jahren höchstens 30 Minuten am Tag. Am besten zusammen schauen und darüber reden.\n\n💬 Wie macht ihr das zu Hause? Schreib es in die Kommentare!\n📌 Speichern als Erinnerung.\n➡️ Schick es an Eltern mit kleinen Kindern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#bildschirmzeit #medienerziehung #kleinkind #kita #elternsein",
+  "first_comment": "Ehrlich gesagt: Gar nicht ist im Alltag manchmal schwer. Was hilft euch, die Zeit klein zu halten? 📱👇",
+  "youtube": {
+    "title": "Bildschirmzeit Kleinkind: Wie viel ist okay? #shorts",
+    "description": "Bildschirmzeit beim Kleinkind: Wie viel ist okay?\n\nFachstellen wie die BZgA empfehlen: unter 3 Jahren möglichst gar nicht, von 3 bis 6 Jahren höchstens 30 Minuten am Tag. Am besten zusammen schauen und darüber reden.\n\nWie macht ihr das zu Hause? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#bildschirmzeit #medienerziehung #kleinkind #pädagogik #erzieher #shorts",
+    "tags": [
+      "Bildschirmzeit Kleinkind",
+      "Medienzeit Kinder",
+      "Fernsehen Kleinkind",
+      "Handy Kinder",
+      "Eltern fragen",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Bildschirmzeit beim Kleinkind: Wie viel ist okay? 📱 Die Empfehlung in 30 Sekunden. #bildschirmzeit #medienerziehung #kleinkind #elternsein",
+  "v2": {
+    "hook": [
+      "Bildschirmzeit beim Kleinkind:",
+      "Wie viel ist okay?"
+    ],
+    "bar": [
+      "Bildschirmzeit Kleinkind",
+      "Die Empfehlung:"
+    ],
+    "promise": [
+      "Weniger ist mehr,<br>vor allem bei Kleinen.",
+      "Die Empfehlung:"
+    ],
+    "items": [
+      [
+        "Unter 3 Jahren möglichst gar nicht.",
+        "Unter 3"
+      ],
+      [
+        "3 bis 6 Jahre: höchstens 30 Minuten am Tag.",
+        "3 bis 6"
+      ],
+      [
+        "Zusammen schauen und darüber reden.",
+        "Gemeinsam"
+      ]
+    ],
+    "why": "Spielen, Bewegen und Reden sind für das Gehirn wichtiger.",
+    "end": [
+      "Wie macht ihr das zu Hause?",
+      "Schreib's in die Kommentare!"
+    ],
+    "say": [
+      "Bildschirmzeit beim Kleinkind.",
+      "Wie viel ist eigentlich okay?",
+      "Weniger ist mehr, vor allem bei den Kleinen. Die Empfehlung:",
+      "Eins. Unter drei Jahren möglichst gar nicht.",
+      "Zwei. Von drei bis sechs Jahren höchstens dreißig Minuten am Tag.",
+      "Drei. Zusammen schauen und darüber reden.",
+      "Spielen, Bewegen und Reden sind für das Gehirn wichtiger.",
+      "Wie macht ihr das zu Hause? Schreib es in die Kommentare!"
+    ],
+    "keys": [
+      null,
+      "okay",
+      "Weniger",
+      "gar",
+      "dreißig",
+      "Zusammen",
+      "Gehirn",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}
