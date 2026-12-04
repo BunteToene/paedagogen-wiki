@@ -1,0 +1,9 @@
+{"accent": "#D9622B", "v2": {"hookstyle": "punch",
+ "hook": ["Advent: Alle Kinder aufgedreht?", "Das hilft wirklich:"],
+ "bar": ["Aufgedreht im Advent", "3 Dinge, die helfen:"],
+ "promise": ["Zu viele Reize<br>machen unruhig.", "Reizüberflutung"],
+ "items": [["Feste Rituale beibehalten.", "Halt geben"], ["Ruhige Inseln einplanen.", "Pausen"], ["Weniger Termine, mehr Zeit.", "Weniger ist mehr"]],
+ "why": "Kinder brauchen gerade jetzt Ruhe und Vorhersehbarkeit.",
+ "end": ["Wie bringst du Ruhe in den Advent?", "Schreib's in die Kommentare!"],
+ "say": ["Im Advent sind viele Kinder total aufgedreht.", "Das hilft wirklich.", "Lichter, Lieder, Süßes, Termine. Zu viele Reize machen unruhig.", "Eins. Feste Rituale beibehalten.", "Zwei. Ruhige Inseln einplanen.", "Drei. Weniger Termine, mehr Zeit.", "Gerade jetzt brauchen Kinder Ruhe.", "Wie bringst du Ruhe in den Advent?"],
+ "keys": [null, "wirklich", "Reize", "Rituale", "Inseln", "Termine", "Ruhe", null]}}

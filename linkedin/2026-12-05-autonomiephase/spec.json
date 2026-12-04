@@ -1,0 +1,57 @@
+{
+ "accent": "#2E8B7A",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Trotzphase? Gibt es nicht.",
+   "Das steckt wirklich dahinter:"
+  ],
+  "bar": [
+   "Autonomiephase",
+   "3 Dinge, die helfen:"
+  ],
+  "promise": [
+   "Kinder wollen<br>selbst bestimmen.",
+   "Autonomiephase"
+  ],
+  "items": [
+   [
+    "Zwei Dinge zur Wahl geben.",
+    "Wahl lassen"
+   ],
+   [
+    "Übergänge vorher ankündigen.",
+    "Vorwarnen"
+   ],
+   [
+    "Die Wut begleiten, nicht bestrafen.",
+    "Dabeibleiben"
+   ]
+  ],
+  "why": "Das Nein ist ein Entwicklungsschritt, kein Machtkampf.",
+  "end": [
+   "Was hilft dir in der Autonomiephase?",
+   "Schreib's in die Kommentare!"
+  ],
+  "say": [
+   "Trotzphase? Heute sagt man Autonomiephase.",
+   "Das steckt wirklich dahinter.",
+   "Kinder wollen selbst bestimmen. Ein wichtiger Entwicklungsschritt.",
+   "Eins. Zwei Dinge zur Wahl geben.",
+   "Zwei. Übergänge vorher ankündigen.",
+   "Drei. Die Wut begleiten, nicht bestrafen.",
+   "Das Nein ist kein Machtkampf.",
+   "Was hilft dir in der Autonomiephase?"
+  ],
+  "keys": [
+   null,
+   "wirklich",
+   "bestimmen",
+   "Wahl",
+   "ankündigen",
+   "begleiten",
+   "Machtkampf",
+   null
+  ]
+ }
+}
