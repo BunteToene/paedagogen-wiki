@@ -1,0 +1,57 @@
+{
+ "accent": "#C94B8F",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "„Beruhig dich!“ hilft nicht.",
+   "Das hilft wirklich:"
+  ],
+  "bar": [
+   "Co-Regulation",
+   "3 Dinge, die helfen:"
+  ],
+  "promise": [
+   "Kinder leihen sich<br>deine Ruhe aus.",
+   "Co-Regulation"
+  ],
+  "items": [
+   [
+    "Selbst tief ausatmen.",
+    "Ruhig werden"
+   ],
+   [
+    "In die Hocke gehen, nah sein.",
+    "Augenhöhe"
+   ],
+   [
+    "Das Gefühl benennen.",
+    "„Du bist wütend.“"
+   ]
+  ],
+  "why": "Erklären klappt erst, wenn das Kind ruhig ist.",
+  "end": [
+   "Was hilft dir, ruhig zu bleiben?",
+   "Schreib's in die Kommentare!"
+  ],
+  "say": [
+   "Der Satz Beruhig dich hilft kleinen Kindern kaum.",
+   "Das hilft wirklich.",
+   "Kinder leihen sich deine Ruhe aus. Das heißt Ko-Regulation.",
+   "Eins. Selbst tief ausatmen.",
+   "Zwei. In die Hocke gehen und nah sein.",
+   "Drei. Das Gefühl benennen.",
+   "Erklären klappt erst, wenn das Kind ruhig ist.",
+   "Was hilft dir, ruhig zu bleiben?"
+  ],
+  "keys": [
+   null,
+   "wirklich",
+   "Ruhe",
+   "ausatmen",
+   "Hocke",
+   "benennen",
+   "Erklären",
+   null
+  ]
+ }
+}

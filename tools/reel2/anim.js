@@ -15,13 +15,17 @@ const IC = [D.accent || C.orange];
 const items = D.items.map((it, i) => [it[0], it[1], IC[0]]);
 const fit = (t, a, b, c) => { const n = t.replace(/<[^>]+>/g, '').length; return n <= 18 ? a : n <= 32 ? b : c; };
 const ACC = D.accent || C.orange;
+const PUNCH = D.hookstyle === 'punch' || process.env.HOOK === 'punch';
+const HW = D.hook[0].split(/\s+/);
 const HOOKTXT = ['#F6A620', '#D99100', '#E07A1F', '#F2A900'].includes(ACC.toUpperCase()) ? C.navy : '#fff';
 const html = `<html><head><style>
 @font-face{font-family:O;src:url(data:font/woff2;base64,${font}) format('woff2');font-weight:100 900}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;position:relative;background:${C.cream}}
 .abs{position:absolute}
-#hookbg{left:0;top:0;width:1080px;height:1920px;background:${C.cream}}
+#hookbg{left:0;top:0;width:1080px;height:1920px;background:${PUNCH ? ACC : C.cream}}
+#hook.p #h1,#hook.p #h2{color:${HOOKTXT}}
+#hook.p .w{display:inline-block;margin:0 .12em}
 #h1 .acc{color:${ACC}}
 #hookline{left:390px;width:300px;height:14px;border-radius:7px;top:395px;background:${ACC}}
 #brand{left:0;right:0;top:150px;display:flex;justify-content:center;align-items:center;gap:16px;font-size:36px;font-weight:500}
@@ -50,7 +54,7 @@ body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;po
 </style></head><body>
 <div id="hookbg" class="abs"></div><div id="endbg" class="abs"></div><div id="stage" class="abs"><div id="hookline" class="abs"></div>
 <div id="brand" class="abs">${dots}<span>Pädagogen-Wiki</span></div>
-<div id="hook" class="abs"><div id="h1">${D.hook[0]}</div><div id="h2">${D.hook[1]}</div></div>
+<div id="hook" class="abs${PUNCH ? ' p' : ''}"><div id="h1">${PUNCH ? HW.map((w, i) => `<span class="w" id="w${i}">${w}</span>`).join('') : D.hook[0]}</div><div id="h2">${D.hook[1]}</div></div>
 <div id="bar" class="abs"><b id="bart">${D.bar[0]}</b><span>${D.bar[1]}</span></div>
 <div id="mid" class="abs"><div id="m1">${D.promise[0]}</div><div id="m2">${D.promise[1]}</div></div>
 ${items.map((it, i) => `<div class="card abs" id="c${i}" style="top:${510 + i * 230}px"><div class="num" style="background:${it[2]}">${i + 1}</div><div><small>${it[1]}</small><div class="t">${it[0]}</div></div></div>`).join('')}
@@ -75,8 +79,17 @@ function state(t) {
   st.endbg = { opacity: te };
   st.brand = { color: C.navy };
   // Hook: ab Bild 1 sichtbar, leichter Zoom; Zeile 2 erscheint zur gesprochenen Stelle
-  const z = 0.94 + 0.06 * ease(t / 0.35) + 0.03 * clamp(t / 4);
-  st.hook = { opacity: 1 - tr, transform: `scale(${z})` };
+  const z = PUNCH ? 1.14 - 0.14 * ease(t / 0.22) + 0.04 * clamp(t / 3) : 0.94 + 0.06 * ease(t / 0.35) + 0.03 * clamp(t / 4);
+  if (PUNCH) {
+    // Hook-Wörter knallen nacheinander rein (erstes Wort schon im ersten Bild), leichter Wackler
+    HW.forEach((w, i) => { const t0 = i * 0.1; const a = i === 0 ? 1 : clamp((t - t0) / 0.08);
+      st['w' + i] = { opacity: a, transform: `scale(${i === 0 ? 1 : (pop(t, t0, 0.3) || 0.6)}) translateY(${(1 - a) * 40}px)` }; });
+    const sh = t < 0.5 ? Math.sin(t * 60) * 6 * (1 - t / 0.5) : 0;
+    st.hookline = { opacity: 0 };
+    st.brand = { color: HOOKTXT === '#fff' && t < S[1] - 0.15 ? '#fff' : C.navy };
+    st.hook = { opacity: 1 - tr, transform: `translateX(${sh.toFixed(1)}px) scale(${z})` };
+  }
+  if (!PUNCH) st.hook = { opacity: 1 - tr, transform: `scale(${z})` };
   st.h2 = { opacity: ease((t - tl.hook2 + 0.05) / 0.25), transform: `translateY(${30 * (1 - ease((t - tl.hook2 + 0.05) / 0.25))}px)` };
   // feste Überschrift oben ab Inhaltsteil
   st.bar = { opacity: tr * (1 - te), transform: `translateY(${-40 * (1 - tr)}px)` };
