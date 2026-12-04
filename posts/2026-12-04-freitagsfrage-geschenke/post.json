@@ -24,5 +24,15 @@
       "file": "slide-01.jpg",
       "alt": "Grafik mit der Freitagsfrage: Wer bringt bei euch die Geschenke? Weihnachtsmann, Christkind oder ganz ohne Geschichte? Schreib's in die Kommentare!"
     }
-  ]
+  ],
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-04T18:30:05.236027+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-04T18:30:05.236041+00:00"
+    }
+  }
 }
