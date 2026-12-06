@@ -52,12 +52,17 @@
   ],
   "status": {
     "instagram": {
-      "state": "posting",
-      "since": "2026-12-06T17:00:05.313059+00:00"
+      "state": "done",
+      "at": "2026-12-06T17:00:05.002649+00:00",
+      "media_id": "17908568931607816",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-12-06T17:00:05.313074+00:00"
+      "state": "done",
+      "at": "2026-12-06T17:00:05.002649+00:00",
+      "post_id": "1497201993480110_122101210611571407",
+      "first_comment_id": "122101210611571407_2389687408467916"
     }
   }
 }
