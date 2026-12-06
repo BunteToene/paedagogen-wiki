@@ -49,5 +49,15 @@
       "file": "slide-07.jpg",
       "alt": "Abschluss: Kommt bei euch der Nikolaus mit Rute? Speichern und teilen. Folge dem Pädagogen-Wiki."
     }
-  ]
+  ],
+  "status": {
+    "instagram": {
+      "state": "posting",
+      "since": "2026-12-06T17:00:05.313059+00:00"
+    },
+    "facebook": {
+      "state": "posting",
+      "since": "2026-12-06T17:00:05.313074+00:00"
+    }
+  }
 }
