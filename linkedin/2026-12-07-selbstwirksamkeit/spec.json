@@ -1,0 +1,57 @@
+{
+ "accent": "#72B52B",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "„Lass, ich mach das!“ bremst Kinder.",
+   "Das stärkt sie wirklich:"
+  ],
+  "bar": [
+   "Selbstwirksamkeit",
+   "3 Aufgaben, die stärken:"
+  ],
+  "promise": [
+   "Selbst machen<br>macht stark.",
+   "Selbstwirksamkeit"
+  ],
+  "items": [
+   [
+    "Die Jacke allein anziehen.",
+    "Jacke"
+   ],
+   [
+    "Den Tisch für alle decken.",
+    "Tisch decken"
+   ],
+   [
+    "Ein Geschenk selbst einpacken.",
+    "Einpacken"
+   ]
+  ],
+  "why": "Schief oder langsam ist okay. Der Stolz zählt.",
+  "end": [
+   "Was macht dein Kind schon allein?",
+   "Schreib's in die Kommentare!"
+  ],
+  "say": [
+   "Lass, ich mach das. Dieser Satz bremst Kinder.",
+   "Das stärkt sie wirklich.",
+   "Selbst machen macht stark. Das heißt Selbstwirksamkeit.",
+   "Eins. Die Jacke allein anziehen.",
+   "Zwei. Den Tisch für alle decken.",
+   "Drei. Ein Geschenk selbst einpacken.",
+   "Schief oder langsam ist okay. Der Stolz zählt.",
+   "Was macht dein Kind schon allein?"
+  ],
+  "keys": [
+   null,
+   "wirklich",
+   "Selbstwirksamkeit",
+   "Jacke",
+   "Tisch",
+   "Geschenk",
+   "Stolz",
+   null
+  ]
+ }
+}

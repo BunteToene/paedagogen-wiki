@@ -1,0 +1,57 @@
+{
+ "accent": "#D81F4C",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Kann nicht schreiben? Egal!",
+   "So klappt der Wunschzettel:"
+  ],
+  "bar": [
+   "Wunschzettel mit Kleinkind",
+   "3 einfache Ideen:"
+  ],
+  "promise": [
+   "Malen, kleben,<br>auswählen.",
+   "Wunschzettel"
+  ],
+  "items": [
+   [
+    "Wünsche malen statt schreiben.",
+    "Malen"
+   ],
+   [
+    "Bilder aus Prospekten aufkleben.",
+    "Kleben"
+   ],
+   [
+    "Drei Wünsche statt langer Liste.",
+    "Auswählen"
+   ]
+  ],
+  "why": "So lernen Kinder, sich zu entscheiden.",
+  "end": [
+   "Was steht auf eurem Wunschzettel?",
+   "Schreib's in die Kommentare!"
+  ],
+  "say": [
+   "Dein Kind kann noch nicht schreiben? Egal!",
+   "So klappt der Wunschzettel.",
+   "Malen, kleben, auswählen. So geht's.",
+   "Eins. Wünsche malen statt schreiben.",
+   "Zwei. Bilder aus Prospekten aufkleben.",
+   "Drei. Drei Wünsche statt langer Liste.",
+   "So lernen Kinder, sich zu entscheiden.",
+   "Was steht auf eurem Wunschzettel?"
+  ],
+  "keys": [
+   null,
+   "Wunschzettel",
+   "auswählen",
+   "malen",
+   "Prospekten",
+   "Wünsche",
+   "entscheiden",
+   null
+  ]
+ }
+}

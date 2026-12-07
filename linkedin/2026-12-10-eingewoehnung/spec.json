@@ -1,0 +1,57 @@
+{
+ "accent": "#D99100",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Eingewöhnung in 3 Tagen? Zu schnell.",
+   "Das braucht ein Kind:"
+  ],
+  "bar": [
+   "Eingewöhnung",
+   "3 Dinge, die helfen:"
+  ],
+  "promise": [
+   "Erst Vertrauen,<br>dann Abschied.",
+   "Eingewöhnung"
+  ],
+  "items": [
+   [
+    "Eine feste Bezugsperson.",
+    "Bezugsperson"
+   ],
+   [
+    "Kurze Zeiten, langsam länger.",
+    "Schritt für Schritt"
+   ],
+   [
+    "Eine vertraute Person bleibt nah.",
+    "Sicherer Hafen"
+   ]
+  ],
+  "why": "Oft dauert sie zwei bis vier Wochen.",
+  "end": [
+   "Wie lange hat es bei euch gedauert?",
+   "Folge uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Eingewöhnung in drei Tagen? Das ist zu schnell.",
+   "Das braucht ein Kind wirklich.",
+   "Erst kommt Vertrauen, dann der Abschied.",
+   "Eins. Eine feste Bezugsperson.",
+   "Zwei. Kurze Zeiten, die langsam länger werden.",
+   "Drei. Eine vertraute Person bleibt nah.",
+   "Oft dauert sie zwei bis vier Wochen.",
+   "Wie lange hat es bei euch gedauert? Folge uns für mehr."
+  ],
+  "keys": [
+   null,
+   "wirklich",
+   "Vertrauen",
+   "Bezugsperson",
+   "langsam",
+   "vertraute",
+   "Wochen",
+   null
+  ]
+ }
+}

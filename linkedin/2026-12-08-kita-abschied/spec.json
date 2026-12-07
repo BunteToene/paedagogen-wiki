@@ -1,0 +1,57 @@
+{
+ "accent": "#E07A1F",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Heimlich rausschleichen? Bitte nicht!",
+   "Das hilft wirklich:"
+  ],
+  "bar": [
+   "Kita-Abschied",
+   "3 Dinge, die helfen:"
+  ],
+  "promise": [
+   "Ein klarer Abschied<br>gibt Sicherheit.",
+   "Abschiedsritual"
+  ],
+  "items": [
+   [
+    "Ein festes Abschiedsritual.",
+    "Jeden Tag gleich"
+   ],
+   [
+    "Kurz verabschieden, dann gehen.",
+    "Kurz halten"
+   ],
+   [
+    "Sagen, wann du wiederkommst.",
+    "„Nach dem Mittagessen“"
+   ]
+  ],
+  "why": "Tränen beim Abschied sind normal und hören meist bald auf.",
+  "end": [
+   "Wie ist euer Abschiedsritual?",
+   "Folge uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Heimlich aus der Kita rausschleichen? Bitte nicht.",
+   "Das hilft wirklich.",
+   "Ein klarer Abschied gibt Sicherheit.",
+   "Eins. Ein festes Abschiedsritual.",
+   "Zwei. Kurz verabschieden, dann gehen.",
+   "Drei. Sagen, wann du wiederkommst.",
+   "Tränen beim Abschied sind normal.",
+   "Wie ist euer Abschiedsritual? Folge uns für mehr."
+  ],
+  "keys": [
+   null,
+   "wirklich",
+   "Sicherheit",
+   "Abschiedsritual",
+   "verabschieden",
+   "wiederkommst",
+   "Tränen",
+   null
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "accent": "#00A3C4",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Musik ohne ein Instrument?",
+   "So geht's mit Klängen:"
+  ],
+  "bar": [
+   "Klanggeschichte Winter",
+   "Ohne Instrumente:"
+  ],
+  "promise": [
+   "Ein Winterspaziergang<br>zum Mitmachen.",
+   "Klanggeschichte"
+  ],
+  "items": [
+   [
+    "Schritte im Schnee: Hände reiben.",
+    "Schritte"
+   ],
+   [
+    "Der Wind: ganz leise pusten.",
+    "Wind"
+   ],
+   [
+    "Glöckchen: mit Schlüsseln klimpern.",
+    "Glöckchen"
+   ]
+  ],
+  "why": "So üben Kinder Zuhören und Konzentration.",
+  "end": [
+   "Welches Geräusch fehlt noch?",
+   "Folge uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Musik machen, ganz ohne Instrument?",
+   "So geht's mit einer Klanggeschichte.",
+   "Ein Winterspaziergang zum Mitmachen.",
+   "Eins. Schritte im Schnee: Hände reiben.",
+   "Zwei. Der Wind: ganz leise pusten.",
+   "Drei. Glöckchen: mit Schlüsseln klimpern.",
+   "So üben Kinder Zuhören und Konzentration.",
+   "Welches Geräusch fehlt noch? Folge uns für mehr."
+  ],
+  "keys": [
+   null,
+   "Klanggeschichte",
+   "Winterspaziergang",
+   "Schritte",
+   "Wind",
+   "Glöckchen",
+   "Zuhören",
+   null
+  ]
+ }
+}

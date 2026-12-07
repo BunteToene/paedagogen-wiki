@@ -1,0 +1,57 @@
+{
+ "accent": "#E07A1F",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Zucker macht hyperaktiv? Falsch!",
+   "Das sagt die Forschung:"
+  ],
+  "bar": [
+   "Zucker und Kinder",
+   "Mythos oder Fakt?"
+  ],
+  "promise": [
+   "Ein Mythos<br>im Check.",
+   "Zucker und Kinder"
+  ],
+  "items": [
+   [
+    "Studien zeigen keine Zappelei.",
+    "Mythos"
+   ],
+   [
+    "Oft liegt es am Trubel beim Feiern.",
+    "Eher so"
+   ],
+   [
+    "Aber: Zucker schadet den Zähnen.",
+    "Fakt"
+   ]
+  ],
+  "why": "Also: Süßes in Maßen, dann Zähne putzen.",
+  "end": [
+   "Hättest du das gedacht?",
+   "Folge uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Zucker macht Kinder hyperaktiv? Falsch!",
+   "Das sagt die Forschung.",
+   "Ein bekannter Mythos im Check.",
+   "Eins. Studien zeigen keine Zappelei durch Zucker.",
+   "Zwei. Oft liegt es am Trubel beim Feiern.",
+   "Drei. Aber Zucker schadet den Zähnen.",
+   "Also: Süßes in Maßen, dann Zähne putzen.",
+   "Hättest du das gedacht? Folge uns für mehr."
+  ],
+  "keys": [
+   null,
+   "Forschung",
+   "Mythos",
+   "Studien",
+   "Trubel",
+   "Zähnen",
+   "Maßen",
+   null
+  ]
+ }
+}

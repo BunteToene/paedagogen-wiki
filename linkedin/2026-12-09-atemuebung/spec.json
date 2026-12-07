@@ -1,0 +1,57 @@
+{
+ "accent": "#C94B8F",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Unruhige Gruppe? 5 Minuten reichen.",
+   "Diese Atemübung hilft:"
+  ],
+  "bar": [
+   "Atemübung für Kinder",
+   "Schneeflocken pusten:"
+  ],
+  "promise": [
+   "Schneeflocken<br>pusten.",
+   "Atemübung"
+  ],
+  "items": [
+   [
+    "Wattebausch über den Tisch pusten.",
+    "Schneeflocke"
+   ],
+   [
+    "Ganz leise pusten, langsam landen.",
+    "Leise"
+   ],
+   [
+    "Zum Schluss tief durchatmen.",
+    "Durchatmen"
+   ]
+  ],
+  "why": "Langes Ausatmen hilft Kindern, zur Ruhe zu kommen.",
+  "end": [
+   "Probierst du es aus?",
+   "Schreib's in die Kommentare!"
+  ],
+  "say": [
+   "Unruhige Gruppe? Fünf Minuten reichen.",
+   "Diese Atemübung hilft.",
+   "Wir pusten Schneeflocken. Eine Atemübung für Kinder.",
+   "Eins. Einen Wattebausch über den Tisch pusten.",
+   "Zwei. Ganz leise pusten, damit er langsam landet.",
+   "Drei. Zum Schluss tief durchatmen.",
+   "Langes Ausatmen bringt Ruhe.",
+   "Probierst du es aus?"
+  ],
+  "keys": [
+   null,
+   "Atemübung",
+   "Schneeflocken",
+   "Wattebausch",
+   "leise",
+   "durchatmen",
+   "Ausatmen",
+   null
+  ]
+ }
+}
