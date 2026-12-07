@@ -1,7 +1,7 @@
 {
-  "type": "carousel",
+  "type": "reel",
   "publish_at": "2026-12-09T17:00:00+00:00",
-  "caption": "Bewegungsspiele drinnen: 5 Winter-Ideen für Kinder 👇\n\nDraußen nass und kalt, drinnen wird es wild? Diese 5 Spiele brauchen kaum Material und dauern nur 5 Minuten. Für die Kita-Gruppe und fürs Wohnzimmer.\n\n💬 Welches Spiel probiert ihr zuerst? Antworte mit der Zahl 1 bis 5!\n📌 Speichern für den nächsten Regentag.\n➡️ Schick es deiner Kollegin.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#bewegungsspiele #kita #kitaalltag #kleinkind #elternsein",
+  "caption": "Bewegungsspiele drinnen: 3 Winter-Ideen für Kinder 👇\n\nDraußen nass und kalt, drinnen wird es wild? Diese 3 Spiele brauchen kaum Material und dauern nur 5 Minuten. Für die Kita-Gruppe und fürs Wohnzimmer.\n\n💬 Welches Spiel probiert ihr zuerst? Antworte mit der Zahl 1 bis 3!\n📌 Speichern für den nächsten Regentag.\n➡️ Schick es deiner Kollegin.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#bewegungsspiele #kita #kitaalltag #kleinkind #elternsein",
   "first_comment": "Unser Favorit ist der Schneemann-Stopp. Wer friert bei euch am längsten ein? ⛄👇",
   "platforms": [
     "instagram",
@@ -20,34 +20,6 @@
     ]
   },
   "approved": true,
-  "images": [
-    {
-      "file": "slide-01.jpg",
-      "alt": "Titelbild: 5-Minuten-Idee. Bewegungsspiele drinnen: 5 Winter-Ideen. Je 5 Minuten, kaum Material."
-    },
-    {
-      "file": "slide-02.jpg",
-      "alt": "Papier-Schneeballschlacht: Altpapier zu Kugeln knüllen und werfen, danach gemeinsam einsammeln."
-    },
-    {
-      "file": "slide-03.jpg",
-      "alt": "Eisschollen-Hüpfen: Zeitungsblätter auf den Boden legen, nur auf den Schollen hüpfen."
-    },
-    {
-      "file": "slide-04.jpg",
-      "alt": "Pinguin-Watscheln: ein Kissen zwischen die Knie klemmen und durch den Raum watscheln."
-    },
-    {
-      "file": "slide-05.jpg",
-      "alt": "Schneemann-Stopp: zur Musik tanzen, bei Musik aus als Schneemann einfrieren."
-    },
-    {
-      "file": "slide-06.jpg",
-      "alt": "Decken-Schlitten: ein Kind sitzt auf einer Decke, ein anderes zieht, dann tauschen."
-    },
-    {
-      "file": "slide-07.jpg",
-      "alt": "Abschluss: Welches Spiel probiert ihr zuerst? Speichern und teilen. Folge dem Pädagogen-Wiki."
-    }
-  ]
+  "video": "video.mp4",
+  "cover": "cover.jpg"
 }
