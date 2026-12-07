@@ -129,6 +129,21 @@ function state(t) {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   await p.setContent(html); await p.evaluate(() => document.fonts.ready);
+  // Kästen 1–3 und Merksatz untereinander stapeln: nie überlappen (Person 07.12.), Untertitel ab 1440 px frei lassen
+  const lay = await p.evaluate(() => {
+    const cards = [...document.querySelectorAll('.card')], why = document.getElementById('why');
+    for (const fs of [58, 54, 50, 46]) {
+      cards.forEach(c => { c.querySelector('.t').style.fontSize = fs + 'px'; });
+      let y = 510; const tops = [];
+      cards.forEach(c => { c.style.top = y + 'px'; tops.push([y, c.offsetHeight]); y += c.offsetHeight + 26; });
+      why.style.top = (y + 14) + 'px'; const bottom = y + 14 + why.offsetHeight;
+      if (bottom <= 1425) return { fs, tops, why: [y + 14, why.offsetHeight], bottom };
+    }
+    return null;
+  });
+  if (!lay) throw new Error('Kästen passen nicht ohne Überlappung: Texte kürzen');
+  console.error('Layout Kästen', JSON.stringify(lay));
+  if (process.env.LAYOUT_ONLY) { console.log(JSON.stringify(lay)); await b.close(); return; }
   const N = Math.round(tl.total * 30);
   const frames = only ? only.map(s => Math.round(s * 30)) : [...Array(N).keys()];
   for (const f of frames) {
