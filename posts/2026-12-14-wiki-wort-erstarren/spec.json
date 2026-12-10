@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-14T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#00A3C4",
+  "hook_varianten": [
+    "Kind wird ganz still? Achtung!",
+    "Ruhig heißt nicht immer entspannt",
+    "Kampf, Flucht oder Erstarren",
+    "Nicht das brave Kind, sondern das gestresste",
+    "3 Dinge, wenn ein Kind erstarrt"
+  ],
+  "design": {
+    "series": "Wiki-Wort",
+    "scenes": [
+      [
+        "Kind wird ganz still? Achtung!",
+        "Ruhig heißt nicht immer entspannt."
+      ],
+      [
+        "Nähe",
+        "Nähe anbieten, ohne zu drängen."
+      ],
+      [
+        "Ruhige Stimme",
+        "Leise und langsam sprechen."
+      ],
+      [
+        "Zeit",
+        "Zeit geben, bis es sich löst."
+      ],
+      [
+        "Kennst du das aus dem Alltag?",
+        "Schreib Ja oder Nein!"
+      ]
+    ]
+  },
+  "caption": "Stress bei Kindern: Wenn ein Kind ganz still wird 👇\n\nBei Stress reagieren Menschen mit Kampf, Flucht oder Erstarren. Ein Kind, das plötzlich still und starr wird, ist darum nicht unbedingt entspannt. Nähe, eine ruhige Stimme und Zeit helfen ihm, sich wieder sicher zu fühlen.\n\n💬 Kennst du das aus dem Alltag? Antworte mit Ja oder Nein!\n📌 Speichern für den nächsten schwierigen Moment.\n➡️ Schick es an dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#stressbeikindern #bindung #kita #kleinkind #erzieherin",
+  "first_comment": "Wichtig: Ein stilles Kind fällt in einer lauten Gruppe leicht durch. Darum lohnt sich ein zweiter Blick auf die Leisen. 🤍👇",
+  "youtube": {
+    "title": "Stress bei Kindern: Wenn ein Kind ganz still wird #shorts",
+    "description": "Stress bei Kindern: Wenn ein Kind ganz still wird.\n\nBei Stress reagieren Kinder mit Kampf, Flucht oder Erstarren. Ruhig heißt also nicht immer entspannt. Das hilft: Nähe anbieten, ohne zu drängen, leise und langsam sprechen und Zeit geben, bis es sich löst.\n\nKennst du das aus dem Alltag? Schreib Ja oder Nein in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#stressbeikindern #bindung #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Stress bei Kindern",
+      "Kind erstarrt",
+      "Bindung Kita",
+      "Co-Regulation",
+      "Wiki-Wort",
+      "Erzieherin"
+    ]
+  },
+  "tiktok": "Dein Kind wird bei Stress ganz still? 🤍 Ruhig heißt nicht immer entspannt. Kennst du das? #stressbeikindern #bindung #kita #erzieherin",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Kind wird ganz still? Achtung!",
+      "Ruhig heißt nicht immer entspannt."
+    ],
+    "bar": [
+      "Stress bei Kindern",
+      "Wiki-Wort: Erstarren"
+    ],
+    "promise": [
+      "Kampf, Flucht<br>oder Erstarren.",
+      "Das hilft:"
+    ],
+    "items": [
+      [
+        "Nähe anbieten, ohne zu drängen.",
+        "Nähe"
+      ],
+      [
+        "Leise und langsam sprechen.",
+        "Ruhige Stimme"
+      ],
+      [
+        "Zeit geben, bis es sich löst.",
+        "Zeit"
+      ]
+    ],
+    "why": "Erst wenn das Kind sich sicher fühlt, kann es wieder reden.",
+    "end": [
+      "Kennst du das aus dem Alltag?",
+      "Schreib Ja oder Nein!"
+    ],
+    "say": [
+      "Dein Kind wird bei Stress ganz still? Achtung!",
+      "Ruhig heißt nicht immer entspannt.",
+      "Bei Stress kämpfen Kinder, flüchten oder erstarren. Das hilft:",
+      "Eins. Nähe anbieten, ohne zu drängen.",
+      "Zwei. Leise und langsam sprechen.",
+      "Drei. Zeit geben, bis es sich löst.",
+      "Erst wenn das Kind sich sicher fühlt, kann es wieder reden.",
+      "Kennst du das? Schreib Ja oder Nein!"
+    ],
+    "keys": [
+      null,
+      "entspannt",
+      "erstarren",
+      "Nähe",
+      "langsam",
+      "Zeit",
+      "sicher",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

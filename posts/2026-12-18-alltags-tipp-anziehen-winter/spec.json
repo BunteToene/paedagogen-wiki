@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-18T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#00A3C4",
+  "hook_varianten": [
+    "Anziehen im Winter? Ohne Stress!",
+    "Die richtige Reihenfolge beim Anziehen",
+    "Matschhose, Mütze, Handschuhe: puh",
+    "Nicht hetzen, sondern 5 Minuten mehr",
+    "3 Tricks für die Garderobe"
+  ],
+  "design": {
+    "series": "Alltags-Tipp",
+    "scenes": [
+      [
+        "Anziehen im Winter? Ohne Stress!",
+        "3 Tricks für die Garderobe."
+      ],
+      [
+        "Reihenfolge",
+        "Erst Matschhose, dann Stiefel, dann Jacke."
+      ],
+      [
+        "Band",
+        "Handschuhe mit Band an der Jacke."
+      ],
+      [
+        "Zeit",
+        "Fünf Minuten mehr einplanen."
+      ],
+      [
+        "Speicher dir das!",
+        "Und schick's deiner Kollegin."
+      ]
+    ]
+  },
+  "caption": "Anziehen im Winter mit Kleinkind: 3 Tricks ohne Stress 👇\n\nMatschhose, Stiefel, Jacke: Eine feste Reihenfolge, Handschuhe am Band und fünf Minuten mehr Zeit machen das Anziehen leichter. Und wer selbst mitmachen darf, macht lieber mit.\n\n💬 Was ist bei euch das schwierigste Teil? Schreib es in die Kommentare!\n📌 Speichern für den nächsten kalten Morgen.\n➡️ Schick es an Eltern mit kleinen Kindern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#anziehen #kleinkind #winter #kitaalltag #elternsein",
+  "first_comment": "Bonus-Tipp: Die Kleidung in der richtigen Reihenfolge auf den Boden legen. Dann sieht das Kind, was als Nächstes kommt. 🧤👇",
+  "youtube": {
+    "title": "Anziehen im Winter mit Kleinkind: 3 Tricks #shorts",
+    "description": "Anziehen im Winter mit Kleinkind: 3 Tricks ohne Stress.\n\nErst Matschhose, dann Stiefel, dann Jacke. Handschuhe mit einem Band an der Jacke. Und fünf Minuten mehr einplanen. Wer selbst mitmachen darf, zieht sich lieber an.\n\nWas ist bei euch das schwierigste Teil? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#anziehen #kleinkind #winter #pädagogik #erzieher #shorts",
+    "tags": [
+      "Anziehen Kleinkind",
+      "Kind anziehen Winter",
+      "Matschhose",
+      "Garderobe Kita",
+      "Alltags-Tipp",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Anziehen im Winter? 🧤 3 Tricks ohne Stress. Speicher dir das und schick es deiner Kollegin! #anziehen #kleinkind #winter #kitaalltag #elternsein",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Anziehen im Winter? Ohne Stress!",
+      "3 Tricks für die Garderobe."
+    ],
+    "bar": [
+      "Anziehen Kleinkind Winter",
+      "3 Tricks:"
+    ],
+    "promise": [
+      "Matschhose, Mütze,<br>Handschuhe: puh.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Erst Matschhose, dann Stiefel, dann Jacke.",
+        "Reihenfolge"
+      ],
+      [
+        "Handschuhe mit Band an der Jacke.",
+        "Band"
+      ],
+      [
+        "Fünf Minuten mehr einplanen.",
+        "Zeit"
+      ]
+    ],
+    "why": "Wer selbst mitmachen darf, zieht sich lieber an.",
+    "end": [
+      "Speicher dir das!",
+      "Und schick's deiner Kollegin."
+    ],
+    "say": [
+      "Anziehen im Winter? Ohne Stress!",
+      "Drei Tricks für die Garderobe.",
+      "So geht's:",
+      "Eins. Erst Matschhose, dann Stiefel, dann Jacke.",
+      "Zwei. Handschuhe mit einem Band an der Jacke.",
+      "Drei. Fünf Minuten mehr einplanen.",
+      "Wer selbst mitmachen darf, zieht sich lieber an.",
+      "Speicher dir das und schick es deiner Kollegin!"
+    ],
+    "keys": [
+      null,
+      "Garderobe",
+      null,
+      "Stiefel",
+      "Band",
+      "Minuten",
+      "mitmachen",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-15T18:30:00+00:00",
+  "uhrzeit": "19:30",
+  "accent": "#1B2550",
+  "hook_varianten": [
+    "Kind will nicht schlafen? Probier das!",
+    "Das Einschlafritual in 3 Schritten",
+    "Gleicher Ablauf, jeden Abend",
+    "Nicht länger wach halten, sondern Ritual",
+    "Warum deine Stimme beim Einschlafen hilft"
+  ],
+  "design": {
+    "series": "Eltern fragen",
+    "scenes": [
+      [
+        "Kind will nicht schlafen? Probier das!",
+        "Ein Einschlafritual hilft."
+      ],
+      [
+        "Gleich",
+        "Jeden Abend dieselbe Reihenfolge."
+      ],
+      [
+        "Ruhig",
+        "Licht dimmen, Bildschirme aus."
+      ],
+      [
+        "Deine Stimme",
+        "Ein Lied oder eine Geschichte."
+      ],
+      [
+        "Was gehört zu eurem Ritual?",
+        "Schreib es in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Einschlafritual fürs Kleinkind: 3 einfache Schritte 👇\n\nGerade im dunklen Winter hilft ein fester Ablauf am Abend: jeden Abend dieselbe Reihenfolge, gedimmtes Licht ohne Bildschirm und deine Stimme mit einem Lied oder einer Geschichte.\n\n💬 Was gehört zu eurem Einschlafritual? Schreib es in die Kommentare!\n📌 Speichern für den nächsten langen Abend.\n➡️ Schick es an müde Eltern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#einschlafritual #einschlafen #kleinkind #elternsein #schlaf",
+  "first_comment": "Eure Stimme reicht völlig: Ein Lied, das jeden Abend gleich ist, wird für viele Kinder zum Signal für Ruhe. 🌙👇",
+  "youtube": {
+    "title": "Einschlafritual Kleinkind: 3 einfache Schritte #shorts",
+    "description": "Einschlafritual fürs Kleinkind: 3 einfache Schritte.\n\nJeden Abend dieselbe Reihenfolge, Licht dimmen und Bildschirme aus, dazu ein Lied oder eine Geschichte. Wiederholung zeigt dem Körper: Jetzt ist Schlafenszeit.\n\nWas gehört zu eurem Ritual? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#einschlafritual #einschlafen #kleinkind #pädagogik #erzieher #shorts",
+    "tags": [
+      "Einschlafritual Kleinkind",
+      "Kind will nicht schlafen",
+      "Einschlafen Kinder",
+      "Abendritual",
+      "Eltern fragen",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Dein Kind will nicht schlafen? 🌙 Ein Einschlafritual in 3 Schritten. Was gehört zu eurem? #einschlafritual #einschlafen #kleinkind #elternsein",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Kind will nicht schlafen? Probier das!",
+      "Ein Einschlafritual hilft."
+    ],
+    "bar": [
+      "Einschlafritual Kleinkind",
+      "3 Schritte:"
+    ],
+    "promise": [
+      "Gleicher Ablauf,<br>jeden Abend.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Jeden Abend dieselbe Reihenfolge.",
+        "Gleich"
+      ],
+      [
+        "Licht dimmen, Bildschirme aus.",
+        "Ruhig"
+      ],
+      [
+        "Ein Lied oder eine Geschichte.",
+        "Deine Stimme"
+      ]
+    ],
+    "why": "Wiederholung zeigt dem Körper: Jetzt ist Schlafenszeit.",
+    "end": [
+      "Was gehört zu eurem Ritual?",
+      "Schreib es in die Kommentare!"
+    ],
+    "say": [
+      "Dein Kind will nicht schlafen? Probier das!",
+      "Ein Einschlafritual hilft.",
+      "So geht's:",
+      "Eins. Jeden Abend dieselbe Reihenfolge.",
+      "Zwei. Licht dimmen, Bildschirme aus.",
+      "Drei. Ein Lied oder eine Geschichte.",
+      "Wiederholung zeigt dem Körper: Jetzt ist Schlafenszeit.",
+      "Was gehört zu eurem Ritual?"
+    ],
+    "keys": [
+      null,
+      "Einschlafritual",
+      null,
+      "Reihenfolge",
+      "Licht",
+      "Lied",
+      "Schlafenszeit",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

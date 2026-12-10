@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-16T20:00:00+00:00",
+  "uhrzeit": "21:00",
+  "accent": "#C94B8F",
+  "hook_varianten": [
+    "Morgenkreis im Advent? 3 Ideen!",
+    "5 Minuten, die den Tag tragen",
+    "Ruhige Dezember-Morgen in der Kita",
+    "Nicht mehr Programm, sondern Ritual",
+    "So startet der Kita-Tag im Advent"
+  ],
+  "design": {
+    "series": "5-Minuten-Idee",
+    "scenes": [
+      [
+        "Morgenkreis im Advent? 3 Ideen!",
+        "Für ruhige Dezember-Morgen."
+      ],
+      [
+        "Licht",
+        "Licht anmachen und ein Begrüßungslied."
+      ],
+      [
+        "Wetter",
+        "Zusammen aus dem Fenster schauen."
+      ],
+      [
+        "Türchen",
+        "Ein Kind öffnet das Türchen."
+      ],
+      [
+        "Was darf in eurem Morgenkreis nie fehlen?",
+        "Folg uns für mehr Kita-Wissen!"
+      ]
+    ]
+  },
+  "caption": "Morgenkreis Ideen im Advent: 3 ruhige Rituale 👇\n\nEin Licht und ein Begrüßungslied, gemeinsam aus dem Fenster schauen und ein Kind öffnet das Türchen: So wird der Morgenkreis im Dezember zum ruhigen Start in den Tag. Das Licht kann eine LED-Kerze sein.\n\n💬 Was darf in eurem Morgenkreis nie fehlen? Schreib es in die Kommentare!\n📌 Speichern für morgen früh.\n➡️ Schick es deiner Kollegin.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#morgenkreis #kita #advent #kitaalltag #erzieherin",
+  "first_comment": "Praxis-Tipp: In der Kita lieber eine LED-Kerze nehmen. Sie sieht gemütlich aus und ist sicher. 🕯️👇",
+  "youtube": {
+    "title": "Morgenkreis Ideen im Advent: 3 ruhige Rituale #shorts",
+    "description": "Morgenkreis Ideen im Advent: 3 ruhige Rituale.\n\nLicht anmachen und ein Begrüßungslied, zusammen aus dem Fenster schauen und ein Kind öffnet das Türchen. Feste Abläufe geben Kindern Sicherheit im Trubel.\n\nWas darf in eurem Morgenkreis nie fehlen? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#morgenkreis #kita #advent #pädagogik #erzieher #shorts",
+    "tags": [
+      "Morgenkreis Ideen",
+      "Morgenkreis Kita",
+      "Advent Kita",
+      "Rituale Kita",
+      "5-Minuten-Idee",
+      "Erzieherin"
+    ]
+  },
+  "tiktok": "Morgenkreis im Advent? 🕯️ 3 ruhige Ideen. Folg uns für mehr Kita-Wissen! #morgenkreis #kita #advent #kitaalltag #erzieherin",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Morgenkreis im Advent? 3 Ideen!",
+      "Für ruhige Dezember-Morgen."
+    ],
+    "bar": [
+      "Morgenkreis Ideen",
+      "Im Advent:"
+    ],
+    "promise": [
+      "5 Minuten,<br>die den Tag tragen.",
+      "Probier das:"
+    ],
+    "items": [
+      [
+        "Licht anmachen und ein Begrüßungslied.",
+        "Licht"
+      ],
+      [
+        "Zusammen aus dem Fenster schauen.",
+        "Wetter"
+      ],
+      [
+        "Ein Kind öffnet das Türchen.",
+        "Türchen"
+      ]
+    ],
+    "why": "Feste Abläufe geben Kindern Sicherheit im Trubel.",
+    "end": [
+      "Was darf in eurem Morgenkreis nie fehlen?",
+      "Folg uns für mehr Kita-Wissen!"
+    ],
+    "say": [
+      "Morgenkreis im Advent? Drei Ideen!",
+      "Für ruhige Dezember-Morgen.",
+      "Probier das:",
+      "Eins. Licht anmachen und ein Begrüßungslied.",
+      "Zwei. Zusammen aus dem Fenster schauen.",
+      "Drei. Ein Kind öffnet das Türchen.",
+      "Feste Abläufe geben Kindern Sicherheit im Trubel.",
+      "Folg uns für mehr Kita-Wissen!"
+    ],
+    "keys": [
+      null,
+      "Dezember",
+      null,
+      "Begrüßungslied",
+      "Fenster",
+      "Türchen",
+      "Sicherheit",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-15T11:00:00+00:00",
+  "uhrzeit": "12:00",
+  "accent": "#D81F4C",
+  "hook_varianten": [
+    "Zu viele Geschenke? Weniger ist mehr!",
+    "Warum ein Geschenkeberg Kinder stresst",
+    "3 Tipps für entspanntes Auspacken",
+    "Nicht mehr Zeug, sondern mehr Zeit",
+    "Weihnachten mit Kleinkind ohne Überforderung"
+  ],
+  "design": {
+    "series": "Eltern fragen",
+    "scenes": [
+      [
+        "Zu viele Geschenke? Weniger ist mehr!",
+        "So wird Weihnachten entspannter."
+      ],
+      [
+        "Pausen",
+        "Nicht alles auf einmal auspacken."
+      ],
+      [
+        "Später",
+        "Ein paar Geschenke später geben."
+      ],
+      [
+        "Zeit",
+        "Zeit zusammen statt noch mehr Zeug."
+      ],
+      [
+        "Wie viele Geschenke gibt es bei euch?",
+        "Schreib es in die Kommentare!"
+      ]
+    ]
+  },
+  "caption": "Weihnachtsgeschenke fürs Kleinkind: Weniger ist mehr 👇\n\nEin Berg Geschenke überfordert kleine Kinder schnell. Pausen beim Auspacken, ein paar Geschenke für später und gemeinsame Zeit machen den Abend ruhiger.\n\n💬 Wie viele Geschenke gibt es bei euch? Schreib es in die Kommentare!\n📌 Speichern für Heiligabend.\n➡️ Schick es an Oma und Opa.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#weihnachtsgeschenke #kleinkind #weihnachten #elternsein #kita",
+  "first_comment": "Idee für Großeltern: einen Ausflug oder Zoobesuch schenken statt noch ein Spielzeug. 🎁👇",
+  "youtube": {
+    "title": "Weihnachtsgeschenke Kleinkind: Weniger ist mehr #shorts",
+    "description": "Weihnachtsgeschenke fürs Kleinkind: Weniger ist mehr.\n\nNicht alles auf einmal auspacken, ein paar Geschenke später geben und Zeit zusammen statt noch mehr Zeug. Kinder spielen oft am liebsten mit wenigen Sachen.\n\nWie viele Geschenke gibt es bei euch? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#weihnachtsgeschenke #kleinkind #weihnachten #pädagogik #erzieher #shorts",
+    "tags": [
+      "Weihnachtsgeschenke Kleinkind",
+      "Zu viele Geschenke",
+      "Weihnachten mit Kindern",
+      "Geschenke Kinder",
+      "Eltern fragen",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Zu viele Weihnachtsgeschenke? 🎁 Weniger ist mehr. Wie viele gibt es bei euch? #weihnachtsgeschenke #kleinkind #weihnachten #elternsein",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Zu viele Geschenke? Weniger ist mehr!",
+      "So wird Weihnachten entspannter."
+    ],
+    "bar": [
+      "Weihnachtsgeschenke Kleinkind",
+      "3 Tipps:"
+    ],
+    "promise": [
+      "Ein Berg Geschenke<br>überfordert schnell.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Nicht alles auf einmal auspacken.",
+        "Pausen"
+      ],
+      [
+        "Ein paar Geschenke später geben.",
+        "Später"
+      ],
+      [
+        "Zeit zusammen statt noch mehr Zeug.",
+        "Zeit"
+      ]
+    ],
+    "why": "Kinder spielen oft am liebsten mit wenigen Sachen.",
+    "end": [
+      "Wie viele Geschenke gibt es bei euch?",
+      "Schreib es in die Kommentare!"
+    ],
+    "say": [
+      "Zu viele Weihnachtsgeschenke? Weniger ist mehr!",
+      "So wird Weihnachten entspannter.",
+      "So geht's:",
+      "Eins. Nicht alles auf einmal auspacken.",
+      "Zwei. Ein paar Geschenke später geben.",
+      "Drei. Zeit zusammen statt noch mehr Zeug.",
+      "Kinder spielen oft am liebsten mit wenigen Sachen.",
+      "Wie viele Geschenke gibt es bei euch?"
+    ],
+    "keys": [
+      null,
+      "entspannter",
+      null,
+      "einmal",
+      "später",
+      "Zeit",
+      "wenigen",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

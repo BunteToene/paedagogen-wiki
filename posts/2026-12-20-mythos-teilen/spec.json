@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-20T17:00:00+00:00",
+  "uhrzeit": "18:00",
+  "accent": "#00A3C4",
+  "hook_varianten": [
+    "Kinder müssen teilen? Nicht sofort!",
+    "Warum Teilen erzwingen nicht klappt",
+    "Abwechseln statt teilen",
+    "Nicht erzwingen, sondern vormachen",
+    "Mythos oder Fakt: Teilen"
+  ],
+  "design": {
+    "series": "Mythos oder Fakt",
+    "scenes": [
+      [
+        "Kinder müssen teilen? Nicht sofort!",
+        "Mythos oder Fakt?"
+      ],
+      [
+        "Mythos",
+        "Teilen erzwingen klappt meist nicht."
+      ],
+      [
+        "Tipp",
+        "Abwechseln klappt oft besser."
+      ],
+      [
+        "Fakt",
+        "Kinder lernen Teilen durch Vorbilder."
+      ],
+      [
+        "Wie löst ihr Streit ums Spielzeug?",
+        "Folg uns für mehr Kita-Wissen!"
+      ]
+    ]
+  },
+  "caption": "Kind teilen lernen: Mythos oder Fakt? 👇\n\nTeilen erzwingen klappt meist nicht. Abwechseln („Du bist danach dran“) funktioniert oft besser, und Kinder lernen Teilen vor allem durch Vorbilder. Freiwillig teilen können viele Kinder erst später.\n\n💬 Wie löst ihr Streit ums Spielzeug? Schreib es in die Kommentare!\n📌 Speichern für den nächsten Spielzeugstreit.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#teilen #kleinkind #mythosoderfakt #kita #elternsein",
+  "first_comment": "Praxis-Tipp: Eine Sanduhr macht Abwechseln sichtbar. Wenn der Sand unten ist, ist das nächste Kind dran. ⏳👇",
+  "youtube": {
+    "title": "Kind teilen lernen: Mythos oder Fakt? #shorts",
+    "description": "Kind teilen lernen: Mythos oder Fakt?\n\nTeilen erzwingen klappt meist nicht. Abwechseln klappt oft besser: Du bist danach dran. Und Kinder lernen Teilen durch Vorbilder. Freiwillig teilen können viele Kinder erst später.\n\nWie löst ihr Streit ums Spielzeug? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#teilen #kleinkind #mythosoderfakt #pädagogik #erzieher #shorts",
+    "tags": [
+      "Kind teilen lernen",
+      "Teilen Kleinkind",
+      "Streit Spielzeug",
+      "Sozialverhalten Kinder",
+      "Mythos oder Fakt",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Kinder müssen sofort teilen? ⏳ Mythos oder Fakt? Folg uns für mehr Kita-Wissen! #teilen #kleinkind #mythosoderfakt #kita #elternsein",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Kinder müssen teilen? Nicht sofort!",
+      "Mythos oder Fakt?"
+    ],
+    "bar": [
+      "Kind teilen lernen",
+      "Mythos oder Fakt?"
+    ],
+    "promise": [
+      "Teilen muss<br>wachsen.",
+      "Der Check:"
+    ],
+    "items": [
+      [
+        "Teilen erzwingen klappt meist nicht.",
+        "Mythos"
+      ],
+      [
+        "Abwechseln klappt oft besser.",
+        "Tipp"
+      ],
+      [
+        "Kinder lernen Teilen durch Vorbilder.",
+        "Fakt"
+      ]
+    ],
+    "why": "Freiwillig teilen können viele Kinder erst später.",
+    "end": [
+      "Wie löst ihr Streit ums Spielzeug?",
+      "Folg uns für mehr Kita-Wissen!"
+    ],
+    "say": [
+      "Kinder müssen sofort teilen? Nicht unbedingt!",
+      "Mythos oder Fakt?",
+      "Der Check:",
+      "Eins. Teilen erzwingen klappt meist nicht.",
+      "Zwei. Abwechseln klappt oft besser. Du bist danach dran.",
+      "Drei. Kinder lernen Teilen durch Vorbilder.",
+      "Freiwillig teilen können viele Kinder erst später.",
+      "Folg uns für mehr Kita-Wissen!"
+    ],
+    "keys": [
+      null,
+      "Mythos",
+      null,
+      "erzwingen",
+      "Abwechseln",
+      "Vorbilder",
+      "später",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

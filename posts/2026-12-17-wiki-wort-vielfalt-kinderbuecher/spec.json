@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-17T17:00:00+00:00",
+  "uhrzeit": "18:00",
+  "accent": "#F6A620",
+  "hook_varianten": [
+    "Kinderbücher: Findet sich jedes Kind?",
+    "Der 5-Bücher-Check fürs Regal",
+    "Jedes Kind soll sich wiederfinden",
+    "Nicht nur ein Held, sondern viele",
+    "Vielfalt im Bücherregal"
+  ],
+  "design": {
+    "series": "Wiki-Wort",
+    "scenes": [
+      [
+        "Kinderbücher: Findet sich jedes Kind?",
+        "Wiki-Wort: Vielfalt."
+      ],
+      [
+        "Familien",
+        "Verschiedene Familienformen zeigen."
+      ],
+      [
+        "Herkunft",
+        "Verschiedene Hautfarben und Sprachen."
+      ],
+      [
+        "Inklusion",
+        "Auch Kinder mit Behinderung als Held."
+      ],
+      [
+        "Welches Buch liebt ihr gerade?",
+        "Folg uns für mehr Kita-Wissen!"
+      ]
+    ]
+  },
+  "caption": "Kinderbücher und Vielfalt: Findet sich jedes Kind wieder? 👇\n\nVerschiedene Familienformen, Hautfarben, Sprachen und Kinder mit Behinderung als Hauptfigur: Wenn sich jedes Kind im Bücherregal wiederfindet, lernt es: Ich gehöre dazu, und du auch.\n\n💬 Welches Kinderbuch liebt ihr gerade? Schreib es in die Kommentare!\n📌 Speichern für den nächsten Bücherkauf.\n➡️ Schick es an dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kinderbücher #vielfalt #kita #vorlesen #erzieherin",
+  "first_comment": "Check fürs Bücherregal: Nehmt fünf Bücher heraus und schaut, wer darin die Hauptrolle spielt. 📚👇",
+  "youtube": {
+    "title": "Kinderbücher und Vielfalt: Findet sich jedes Kind wieder? #shorts",
+    "description": "Kinderbücher und Vielfalt: Findet sich jedes Kind darin wieder?\n\nVerschiedene Familienformen zeigen, verschiedene Hautfarben und Sprachen und auch Kinder mit Behinderung als Hauptfigur. Kinder lernen so: Ich gehöre dazu, und du auch.\n\nWelches Kinderbuch liebt ihr gerade? Schreib es in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#kinderbücher #vielfalt #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Kinderbücher Vielfalt",
+      "Kinderbücher Kita",
+      "Vorlesen Kinder",
+      "Inklusion Kita",
+      "Wiki-Wort",
+      "Erzieherin"
+    ]
+  },
+  "tiktok": "Kinderbücher: Findet sich jedes Kind darin wieder? 📚 Folg uns für mehr Kita-Wissen! #kinderbücher #vielfalt #kita #vorlesen #erzieherin",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Kinderbücher: Findet sich jedes Kind?",
+      "Wiki-Wort: Vielfalt."
+    ],
+    "bar": [
+      "Kinderbücher Vielfalt",
+      "Darauf achten:"
+    ],
+    "promise": [
+      "Jedes Kind soll<br>sich wiederfinden.",
+      "So geht's:"
+    ],
+    "items": [
+      [
+        "Verschiedene Familienformen zeigen.",
+        "Familien"
+      ],
+      [
+        "Verschiedene Hautfarben und Sprachen.",
+        "Herkunft"
+      ],
+      [
+        "Auch Kinder mit Behinderung als Held.",
+        "Inklusion"
+      ]
+    ],
+    "why": "Kinder lernen so: Ich gehöre dazu, und du auch.",
+    "end": [
+      "Welches Buch liebt ihr gerade?",
+      "Folg uns für mehr Kita-Wissen!"
+    ],
+    "say": [
+      "Kinderbücher: Findet sich jedes Kind darin wieder?",
+      "Wiki-Wort: Vielfalt.",
+      "So geht's:",
+      "Eins. Verschiedene Familienformen zeigen.",
+      "Zwei. Verschiedene Hautfarben und Sprachen.",
+      "Drei. Auch Kinder mit Behinderung als Held.",
+      "Kinder lernen so: Ich gehöre dazu, und du auch.",
+      "Folg uns für mehr Kita-Wissen!"
+    ],
+    "keys": [
+      null,
+      "Vielfalt",
+      null,
+      "Familienformen",
+      "Sprachen",
+      "Behinderung",
+      "dazu",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}

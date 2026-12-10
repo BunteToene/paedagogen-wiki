@@ -1,0 +1,111 @@
+{
+  "type": "reel",
+  "publish_at": "2026-12-18T18:30:00+00:00",
+  "uhrzeit": "19:30",
+  "accent": "#D81F4C",
+  "hook_varianten": [
+    "Kita-Weihnachtsfeier: Mit Eltern?",
+    "Freitagsfrage: Wie feiert ihr?",
+    "Große Feier oder ganz gemütlich?",
+    "Nicht perfekt, sondern gemütlich",
+    "1, 2 oder 3: Eure Weihnachtsfeier"
+  ],
+  "design": {
+    "series": "Freitagsfrage",
+    "scenes": [
+      [
+        "Kita-Weihnachtsfeier: Mit Eltern?",
+        "Freitagsfrage!"
+      ],
+      [
+        "1",
+        "Große Feier mit allen Eltern."
+      ],
+      [
+        "2",
+        "Nur die Kinder, ganz gemütlich."
+      ],
+      [
+        "3",
+        "Gar keine Feier im Dezember."
+      ],
+      [
+        "Und bei euch?",
+        "Schreib 1, 2 oder 3!"
+      ]
+    ]
+  },
+  "caption": "Weihnachtsfeier in der Kita: Mit Eltern oder ohne? 👇\n\nFreitagsfrage! Große Feier mit allen Eltern, gemütlich nur mit den Kindern oder gar keine Feier im Dezember? Jede Kita macht es anders.\n\n💬 Und bei euch? Schreib 1, 2 oder 3!\n📌 Speichern und mit dem Team diskutieren.\n➡️ Schick es an deine Kollegin.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#freitagsfrage #weihnachtsfeier #kita #kitaalltag #erzieherin",
+  "first_comment": "Wir sind gespannt: Was ist bei eurer Feier das Highlight für die Kinder? 🎄👇",
+  "youtube": {
+    "title": "Weihnachtsfeier in der Kita: Mit Eltern oder ohne? #shorts",
+    "description": "Freitagsfrage: Weihnachtsfeier in der Kita, mit Eltern oder ohne?\n\nEins: große Feier mit allen Eltern. Zwei: nur die Kinder, ganz gemütlich. Drei: gar keine Feier im Dezember. Jede Kita macht es anders.\n\nUnd bei euch? Schreib 1, 2 oder 3 in die Kommentare!\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#freitagsfrage #weihnachtsfeier #kita #pädagogik #erzieher #shorts",
+    "tags": [
+      "Weihnachtsfeier Kita",
+      "Kita Weihnachten",
+      "Freitagsfrage",
+      "Kitaalltag",
+      "Erzieherin",
+      "Elternsein"
+    ]
+  },
+  "tiktok": "Weihnachtsfeier in der Kita: Mit Eltern oder ohne? 🎄 Schreib 1, 2 oder 3! #freitagsfrage #weihnachtsfeier #kita #kitaalltag #erzieherin",
+  "v2": {
+    "hookstyle": "punch",
+    "hook": [
+      "Kita-Weihnachtsfeier: Mit Eltern?",
+      "Freitagsfrage!"
+    ],
+    "bar": [
+      "Weihnachtsfeier Kita",
+      "Wie ist es bei euch?"
+    ],
+    "promise": [
+      "Jede Kita<br>macht es anders.",
+      "Stimm ab:"
+    ],
+    "items": [
+      [
+        "Große Feier mit allen Eltern.",
+        "1"
+      ],
+      [
+        "Nur die Kinder, ganz gemütlich.",
+        "2"
+      ],
+      [
+        "Gar keine Feier im Dezember.",
+        "3"
+      ]
+    ],
+    "why": "Es gibt kein Richtig, Hauptsache, die Kinder fühlen sich wohl.",
+    "end": [
+      "Und bei euch?",
+      "Schreib 1, 2 oder 3!"
+    ],
+    "say": [
+      "Weihnachtsfeier in der Kita: mit Eltern oder ohne?",
+      "Unsere Freitagsfrage!",
+      "Stimm ab:",
+      "Eins. Große Feier mit allen Eltern.",
+      "Zwei. Nur die Kinder, ganz gemütlich.",
+      "Drei. Gar keine Feier im Dezember.",
+      "Es gibt kein Richtig, Hauptsache, die Kinder fühlen sich wohl.",
+      "Und bei euch? Schreib eins, zwei oder drei!"
+    ],
+    "keys": [
+      null,
+      "Freitagsfrage",
+      null,
+      "Eltern",
+      "gemütlich",
+      "Feier",
+      "wohl",
+      null
+    ]
+  },
+  "platforms": [
+    "instagram",
+    "facebook"
+  ]
+}
