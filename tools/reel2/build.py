@@ -3,7 +3,10 @@
 Aufruf: python3 tools/reel2/build.py <post-ordner>  ->  video.mp4 + cover.jpg im Post-Ordner
 spec.design.v2 = {hook:[gross, zeile2], bar:[ueberschrift, unterzeile], promise:[satz, pille],
                   items:[[text, label] x3], why, end:[frage, zusatz], say:[8 Sprechsätze]}
-say-Reihenfolge: hook1, hook2, promise, item1, item2, item3, why, end (je max. ca. 5 s)."""
+say-Reihenfolge: hook1, hook2, promise, item1, item2, item3, why, end (je max. ca. 5 s).
+Seit 11.12.: GSAP-Bewegung (Karten federn, Nummern ploppen), Wort-für-Wort-Untertitel, Fortschrittsbalken,
+danach automatische Abschrift mit faster-whisper (WHISPER=0 schaltet ab).
+Einmalig im Container: npm i -g gsap; pip install faster-whisper soundfile; apt-get install -y espeak-ng"""
 import json, os, pathlib, shutil, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent
 MODEL = pathlib.Path(os.environ.get("VICTORIA", "/mnt/project-files/paedagogen-wiki/stimme/victoria-onnx"))
@@ -56,3 +59,15 @@ subprocess.run(args, check=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.2", "-i", str(OUT), "-frames:v", "1", "-q:v", "2", str(COVER)], check=True)
 shutil.rmtree(W)
 print("fertig:", d.name, T, "s")
+# Gesprochenes abschreiben lassen (Prüfliste Teil 9): Sinn mit say vergleichen
+if os.environ.get("WHISPER", "1") == "1":
+    try:
+        import numpy as np
+        from faster_whisper import WhisperModel
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(OUT), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                             capture_output=True, check=True).stdout
+        segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(np.frombuffer(raw, np.float32), language="de")
+        print("WHISPER:", " | ".join(s.text.strip() for s in segs))
+        print("SOLL:   ", " | ".join(v2["say"]))
+    except ImportError:
+        print("WHISPER: nicht installiert, Gesprochenes NICHT geprüft")

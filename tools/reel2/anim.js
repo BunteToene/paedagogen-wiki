@@ -15,6 +15,8 @@ const IC = [D.accent || C.orange];
 const items = D.items.map((it, i) => [it[0], it[1], IC[0]]);
 const fit = (t, a, b, c) => { const n = t.replace(/<[^>]+>/g, '').length; return n <= 18 ? a : n <= 32 ? b : c; };
 const ACC = D.accent || C.orange;
+// Untertitel-Markierung muss auf dem Navy-Kasten lesbar sein: dunkle Akzentfarbe -> Orange
+const SUBACC = ['#1B2550', '#000000'].includes(ACC.toUpperCase()) ? C.orange : ACC;
 const PUNCH = D.hookstyle === 'punch' || process.env.HOOK === 'punch';
 const HW = D.hook[0].split(/\s+/);
 const HOOKTXT = ['#F6A620', '#D99100', '#E07A1F', '#F2A900'].includes(ACC.toUpperCase()) ? C.navy : '#fff';
@@ -48,19 +50,22 @@ body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;po
 #e1{font-size:${fit(D.end[0],118,100,84)}px;line-height:1.04;letter-spacing:-3px;font-weight:700}
 #e2{font-size:56px;margin-top:60px;font-weight:600;color:#fff;background:${ACC};display:inline-block;padding:16px 40px;border-radius:999px}
 #stage{left:0;top:0;width:1080px;height:1920px;transform-origin:50% 45%}
-#sub #subt .hl{color:${ACC};padding:0;background:none;border-radius:0;font-size:inherit}
+#sub #subt .hl{color:${SUBACC};padding:0;background:none;border-radius:0;font-size:inherit}
 #sub{left:0;right:0;top:1440px;display:flex;justify-content:center}
-#sub span{background:${C.navy};color:#fff;font-size:66px;font-weight:700;padding:14px 34px;border-radius:20px;letter-spacing:-.5px}
+#sub span{background:${C.navy};color:#fff;font-size:66px;font-weight:700;padding:14px 34px;border-radius:20px;letter-spacing:-.5px;box-shadow:0 0 0 4px rgba(251,247,239,.85)}
+#sub span.wd{display:inline-block;background:none;box-shadow:none;padding:0 .14em;font-size:inherit;border-radius:0;transform-origin:50% 80%}
+#sub #subt{display:inline-block}
+#prog{left:0;bottom:0;height:12px;width:1080px;background:${ACC};transform-origin:0 50%}
 </style></head><body>
 <div id="hookbg" class="abs"></div><div id="endbg" class="abs"></div><div id="stage" class="abs"><div id="hookline" class="abs"></div>
 <div id="brand" class="abs">${dots}<span>Pädagogen-Wiki</span></div>
 <div id="hook" class="abs${PUNCH ? ' p' : ''}"><div id="h1">${PUNCH ? HW.map((w, i) => `<span class="w" id="w${i}">${w}</span>`).join('') : D.hook[0]}</div><div id="h2">${D.hook[1]}</div></div>
 <div id="bar" class="abs"><b id="bart">${D.bar[0]}</b><span>${D.bar[1]}</span></div>
 <div id="mid" class="abs"><div id="m1">${D.promise[0]}</div><div id="m2">${D.promise[1]}</div></div>
-${items.map((it, i) => `<div class="card abs" id="c${i}" style="top:${510 + i * 230}px"><div class="num" style="background:${it[2]}">${i + 1}</div><div><small>${it[1]}</small><div class="t">${it[0]}</div></div></div>`).join('')}
+${items.map((it, i) => `<div class="card abs" id="c${i}" style="top:${510 + i * 230}px"><div class="num" id="n${i}" style="background:${it[2]}">${i + 1}</div><div><small>${it[1]}</small><div class="t">${it[0]}</div></div></div>`).join('')}
 <div id="why" class="abs">${D.why}</div>
 <div id="end" class="abs"><div id="e1">${D.end[0]}</div><div id="e2">${D.end[1]}</div></div>
-</div><div id="sub" class="abs"><span id="subt"></span></div>
+</div><div id="sub" class="abs"><span id="subt"></span></div><div id="prog" class="abs"></div>
 </body></html>`;
 
 const S = tl.starts;
@@ -69,6 +74,13 @@ const clamp = x => Math.max(0, Math.min(1, x));
 const ease = x => 1 - Math.pow(1 - clamp(x), 3);
 const pop = (t, t0, d = 0.28) => { const x = clamp((t - t0) / d); return x <= 0 ? 0 : 1 + 0.10 * Math.sin(Math.PI * x) * (1 - x) ; };
 
+// Bewegungskurven (11.12.): GSAP (kostenlos, npm i -g gsap), sonst gleichwertige eigene Formeln
+let G;
+try { const g = require('gsap'); const gs = g.gsap || g; G = { back: gs.parseEase('back.out(1.8)'), el: gs.parseEase('elastic.out(1, 0.45)') }; }
+catch (e) { const c1 = 1.8, c3 = c1 + 1, c4 = 2 * Math.PI / (0.45 / 1);
+  G = { back: x => 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2),
+        el: x => x <= 0 ? 0 : x >= 1 ? 1 : 1 + Math.pow(2, -10 * x) * Math.sin((x - 0.45 / 4) * c4) };
+  console.error('Hinweis: gsap nicht gefunden, nutze eigene Kurven'); }
 function state(t) {
   const st = {};
   const inHook = t < S[1] - 0.15, inEnd = t >= S[6] - 0.15;
@@ -97,22 +109,27 @@ function state(t) {
   const midOut = ease((t - (S[2] - 0.2)) / 0.25);
   st.mid = { opacity: tr * (1 - midOut) };
   const sg = tl.promise_pop;
-  st.m2 = { opacity: clamp((t - sg + 0.05) / 0.12), transform: `scale(${pop(t, sg - 0.05) || 0.001})` };
+  st.m2 = { opacity: clamp((t - sg + 0.05) / 0.12), transform: `scale(${Math.max(0.001, G.el(clamp((t - sg + 0.05) / 0.6)))})` };
   // Karten nacheinander von rechts
   for (let i = 0; i < 3; i++) {
     const a = ease((t - (S[2 + i] - 0.1)) / 0.35);
     const dim = i < 2 ? 0 : 0;
-    st['c' + i] = { opacity: a * (1 - te), transform: `translateX(${(1 - a) * 300}px) scale(${1 + 0.03 * Math.sin(Math.PI * clamp((t - S[2 + i] + 0.1) / 0.5))})` };
+    const b = G.back(clamp((t - (S[2 + i] - 0.1)) / 0.45));
+    st['c' + i] = { opacity: clamp((t - (S[2 + i] - 0.1)) / 0.15) * (1 - te), transform: `translateX(${(1 - b) * 340}px) rotate(${(1 - b) * 4}deg)` };
+    const n = G.el(clamp((t - (S[2 + i] + 0.05)) / 0.7));
+    st['n' + i] = { transform: `scale(${n}) rotate(${(1 - n) * -40}deg)` };
   }
   const w = ease((t - (S[5] - 0.1)) / 0.3);
   st.why = { opacity: w * (1 - te), transform: `translateY(${(1 - w) * 60}px)` };
   st.end = { opacity: te, transform: `scale(${0.94 + 0.06 * te + 0.02 * clamp((t - S[6]) / 4)})` };
   const e2 = ease((t - (S[6] + tl.lens[6] + 0.1)) / 0.3);
-  st.e2 = { opacity: e2 };
+  const e2b = G.el(clamp((t - (S[6] + tl.lens[6] + 0.1)) / 0.7)); st.e2 = { opacity: e2, transform: `scale(${Math.max(0.001, e2b)})` };
   const s = tl.subs.find(s => t >= s.a - 0.04 && t < s.e);
   st.sub = { opacity: s ? 1 : 0, top: inEnd ? '1300px' : '1480px' };
   st.subt = { background: C.navy, color: '#fff' };
   st.subtText = s ? s.t : '';
+  st.subtW = s && s.w ? s.w.map(([w, a, e]) => { const on = t >= a - 0.03; const k = G.back(clamp((t - a + 0.03) / 0.22));
+     const cur = t >= a - 0.03 && t < e + 0.05; return { w, o: on ? 1 : 0.55, s: cur ? 1 + 0.12 * Math.sin(Math.PI * clamp((t - a + 0.03) / 0.3)) + 0.04 : 1, c: cur ? SUBACC : '#fff' }; }) : null;
   st.subtHl = s && s.hl ? s.hl : '';
   // Überschrift oben tippt sich beim ersten Erscheinen Buchstabe für Buchstabe ein
   const full = D.bar[0], tw = clamp((t - (S[1] - 0.1)) / Math.min(0.9, 0.035 * full.length));
@@ -121,6 +138,7 @@ function state(t) {
   let k = 0; for (let i = 1; i < 6; i++) if (t >= S[i] - 0.1) k = i;
   const since = t - (S[k] - 0.1);
   const zoom = (inHook || inEnd) ? 1 : 1 + 0.012 * clamp(since / 3) + 0.012 * Math.sin(Math.PI * clamp(since / 0.35)) * (k > 1 ? 1 : 0);
+  st.prog = { transform: `scaleX(${(t / tl.total).toFixed(4)})`, opacity: inHook ? 0 : 1 };
   st.stage = { transform: `scale(${zoom.toFixed(4)})` };
   return st;
 }
@@ -150,10 +168,11 @@ function state(t) {
     const st = state(f / 30);
     await p.evaluate((st) => {
       for (const [id, css] of Object.entries(st)) {
-        if (id === 'subtHl') continue;
+        if (id === 'subtHl' || id === 'subtW') continue;
         if (id === 'subtText') {
           const el = document.getElementById('subt'); el.textContent = css;
-          if (st.subtHl) el.innerHTML = el.innerHTML.replace(st.subtHl, '<span class="hl">' + st.subtHl + '</span>');
+          if (st.subtW) el.innerHTML = st.subtW.map(x => `<span class="wd" style="opacity:${x.o};transform:scale(${x.s.toFixed(3)});color:${x.c}">${x.w}</span>`).join('');
+          else if (st.subtHl) el.innerHTML = el.innerHTML.replace(st.subtHl, '<span class="hl">' + st.subtHl + '</span>');
           continue; }
         if (id === 'barText') { document.getElementById('bart').textContent = css; continue; }
         Object.assign(document.getElementById(id).style, Object.fromEntries(Object.entries(css).map(([k, v]) => [k, String(v)])));
