@@ -19,7 +19,7 @@ for i, l in enumerate(T):
         chunk.append((raw[k] if k < len(raw) else w, b, e))
         txt = " ".join(c[0] for c in chunk)
         if len(chunk) == 3 or txt[-1] in ",.!?:" or len(txt) >= 13 or k == len(ws) - 1:
-            subs.append({"t": txt.rstrip(",.:"), "a": chunk[0][1], "e": chunk[-1][2], "line": i}); chunk = []
+            subs.append({"t": txt.rstrip(",.:"), "a": chunk[0][1], "e": chunk[-1][2], "line": i, "w": [[c[0].rstrip(",.:"), round(c[1], 3), round(c[2], 3)] for c in chunk]}); chunk = []
 # Schlüsselwort je Satz farbig markieren (aus spec v2 "keys" oder automatisch das längste Wort ab 7 Buchstaben)
 KEYS = json.load(open(W / "keys.json")) if (W / "keys.json").exists() else [None] * len(T)
 for i in range(len(T)):
