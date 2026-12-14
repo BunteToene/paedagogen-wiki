@@ -14,6 +14,15 @@ Z = pathlib.Path(sys.argv[1]); TTK = pathlib.Path(sys.argv[2])
 (Z / "linkedin").mkdir(exist_ok=True); (Z / "tiktok-karussells").mkdir(exist_ok=True)
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 import datetime as dt
+sys.path.insert(0, str(ROOT / "tools")); from yt_thumb import thumb
+TH = {  # YouTube-Vorschaubild mit großer Überschrift (ab 14.12. verbessert; Mo 12:00 schon verschickt)
+ "2026-12-14-wiki-wort-resilienz": "Was macht Kinder STARK?", "2026-12-15-eltern-fragen-geschenkeflut": "Zu viele GESCHENKE?",
+ "2026-12-15-eltern-fragen-einschlafritual": "Kind will nicht SCHLAFEN?", "2026-12-16-5-minuten-idee-fingerspiele": "Kennst du die FINGERSPIELE?",
+ "2026-12-16-5-minuten-idee-morgenkreis-advent": "Morgenkreis zu WUSELIG?", "2026-12-17-wiki-wort-positiv-formulieren": "Was statt VERBOTE?",
+ "2026-12-17-wiki-wort-vielfalt-kinderbuecher": "Findet sich JEDES Kind?", "2026-12-18-alltags-tipp-anziehen-winter": "Anziehen dauert EWIG?",
+ "2026-12-18-freitagsfrage-weihnachtsfeier": "Feier mit ELTERN?", "2026-12-19-musik-idee-musik-nur-extra": "Musik nur ein EXTRA?",
+ "2026-12-19-musik-idee-kuechen-orchester": "Teure INSTRUMENTE nötig?", "2026-12-20-mythos-langeweile": "Langeweile SCHADET?",
+ "2026-12-20-mythos-teilen": "Sofort TEILEN?"}
 
 
 def dur(p):
@@ -31,6 +40,8 @@ for nr, (pid, v) in enumerate(w.P.items(), 1):
     src = ROOT / "posts" / pid
     shutil.copy2(src / "video.mp4", Z / f"{name}.mp4")
     shutil.copy2(src / "cover.jpg", Z / "vorschaubilder" / f"{name}.jpg")
+    if pid in TH:
+        thumb(src / "cover.jpg", TH[pid], v["accent"], Z / "vorschaubilder" / f"{name}_youtube.jpg")
     thumbs.append(src / "cover.jpg")
     L = round(dur(src / "video.mp4"), 1)
     li = v.get("linkedin") or {}
@@ -49,8 +60,8 @@ for nr, (pid, v) in enumerate(w.P.items(), 1):
         for s in sorted((TTK / pid).glob("slide-*.jpg")):
             shutil.copy2(s, tdir / s.name)
         ttk_rows.append([tag, f"{d.day:02d}.12.", f"tiktok-karussells/{tdir.name}/", ttk["text"]])
-    yt = v["youtube"]
-    rows.append([nr, tag, f"{d.day:02d}.12.2026", v["uhrzeit"], f"{name}.mp4", f"vorschaubilder/{name}.jpg", L,
+    yt = json.loads((src / "post.json").read_text())["youtube"]  # aktueller Stand (paket_kw51_v2.py)
+    rows.append([nr, tag, f"{d.day:02d}.12.2026", v["uhrzeit"], f"{name}.mp4", f"vorschaubilder/{name}_youtube.jpg" if pid in TH else f"vorschaubilder/{name}.jpg", L,
                  yt["title"], yt["description"], ", ".join(yt["tags"]), v["first_comment"], v["tiktok"],
                  li.get("titel", ""), li.get("text", ""), li.get("kommentar", "")])
 
