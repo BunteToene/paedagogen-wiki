@@ -6,8 +6,7 @@ F = "/mnt/skills/examples/canvas-design/canvas-fonts/Outfit-Bold.ttf"
 NAVY = (27, 38, 79)
 
 def thumb(cover, text, acc, out):
-    im = Image.open(cover).convert("RGB").resize((1080, 1920)).filter(ImageFilter.GaussianBlur(18))
-    im = Image.blend(im, Image.new("RGB", im.size, NAVY), 0.82)
+    im = Image.new("RGB", (1080, 1920), NAVY)  # sauberer Hintergrund (Person 14.12.: kein durchscheinendes Bild)
     d = ImageDraw.Draw(im)
     acc = tuple(int(acc.lstrip("#")[i:i+2], 16) for i in (0, 2, 4))
     if sum(acc) < 250: acc = (245, 166, 35)  # Navy-Akzent auf Navy unsichtbar -> Orange (wie Untertitel)
