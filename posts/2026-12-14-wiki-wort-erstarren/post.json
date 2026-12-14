@@ -26,12 +26,17 @@
   "tiktok": "Stress bei Kindern: Dein Kind wird ganz still? 🤍 Ruhig heißt nicht immer entspannt. Kennst du das? Schreib Ja oder Nein! #stressbeikindern #bindung #kita #erzieherin #kitaalltag",
   "status": {
     "instagram": {
-      "state": "posting",
-      "since": "2026-12-14T11:05:03.411699+00:00"
+      "state": "done",
+      "at": "2026-12-14T11:05:03.078755+00:00",
+      "media_id": "18157480723526702",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-12-14T11:05:03.411712+00:00"
+      "state": "done",
+      "at": "2026-12-14T11:05:03.078755+00:00",
+      "video_id": "1497447952342149",
+      "first_comment_id": "1497447952342149_1183606764142995"
     }
   }
 }
