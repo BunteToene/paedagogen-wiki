@@ -53,7 +53,7 @@ body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;po
 #sub #subt .hl{color:${SUBACC};padding:0;background:none;border-radius:0;font-size:inherit}
 #sub{left:0;right:0;top:1440px;display:flex;justify-content:center}
 #sub span{background:${C.navy};color:#fff;font-size:66px;font-weight:700;padding:14px 34px;border-radius:20px;letter-spacing:-.5px;box-shadow:0 0 0 4px rgba(251,247,239,.85)}
-#sub span.wd{display:inline-block;background:none;box-shadow:none;padding:0 .14em;font-size:inherit;border-radius:0;transform-origin:50% 80%}
+#sub span.wd{display:inline-block;background:none;box-shadow:none;padding:0 .2em;font-size:inherit;border-radius:0;transform-origin:50% 80%}
 #sub #subt{display:inline-block}
 #prog{left:0;bottom:0;height:12px;width:1080px;background:${ACC};transform-origin:0 50%}
 </style></head><body>
@@ -129,7 +129,7 @@ function state(t) {
   st.subt = { background: C.navy, color: '#fff' };
   st.subtText = s ? s.t : '';
   st.subtW = s && s.w ? s.w.map(([w, a, e]) => { const on = t >= a - 0.03; const k = G.back(clamp((t - a + 0.03) / 0.22));
-     const cur = t >= a - 0.03 && t < e + 0.05; return { w, o: on ? 1 : 0.55, s: cur ? 1 + 0.12 * Math.sin(Math.PI * clamp((t - a + 0.03) / 0.3)) + 0.04 : 1, c: cur ? SUBACC : '#fff' }; }) : null;
+     const cur = t >= a - 0.03 && t < e + 0.05; return { w, o: on ? 1 : 0.55, s: cur ? 1 + (w.length > 8 ? 0.03 : 0.1) * Math.sin(Math.PI * clamp((t - a + 0.03) / 0.3)) + (w.length > 8 ? 0.015 : 0.04) : 1, c: cur ? SUBACC : '#fff' }; }) : null;
   st.subtHl = s && s.hl ? s.hl : '';
   // Überschrift oben tippt sich beim ersten Erscheinen Buchstabe für Buchstabe ein
   const full = D.bar[0], tw = clamp((t - (S[1] - 0.1)) / Math.min(0.9, 0.035 * full.length));
