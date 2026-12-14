@@ -10,6 +10,7 @@ def thumb(cover, text, acc, out):
     im = Image.blend(im, Image.new("RGB", im.size, NAVY), 0.82)
     d = ImageDraw.Draw(im)
     acc = tuple(int(acc.lstrip("#")[i:i+2], 16) for i in (0, 2, 4))
+    if sum(acc) < 250: acc = (245, 166, 35)  # Navy-Akzent auf Navy unsichtbar -> Orange (wie Untertitel)
     words = text.split()
     for size in range(200, 90, -6):
         f = ImageFont.truetype(F, size); lines, cur = [], []
