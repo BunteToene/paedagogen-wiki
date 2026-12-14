@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paket 14.-20.12. verbessern (Person 14.12., Montags-Analyse): Serien-Etikett, stärkere Hooks
 (Eltern-Sorge/Frage statt 'X für Kleinkinder'), 'Und das Wichtigste:' vor Tipp 3, mehr Folgen-Aufrufe,
-YouTube-Titel = Suchwort + Neugier. Mo 14.12. 12:00 (erstarren) bleibt unverändert. Setzt approved:false."""
+YouTube-Titel = Suchwort + Neugier. Mo 12:00 (erstarren) wurde danach auf Wunsch der Person von Hand ebenso umgestellt (Serien-Etikett, Suchwort im 1. Satz, Und das Wichtigste)."""
 import json, pathlib, re
 R = pathlib.Path(__file__).resolve().parent.parent / "posts"
 FOLG = "Folg uns für mehr Kita-Wissen!"

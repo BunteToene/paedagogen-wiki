@@ -15,7 +15,8 @@ Z = pathlib.Path(sys.argv[1]); TTK = pathlib.Path(sys.argv[2])
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 import datetime as dt
 sys.path.insert(0, str(ROOT / "tools")); from yt_thumb import thumb
-TH = {  # YouTube-Vorschaubild mit großer Überschrift (ab 14.12. verbessert; Mo 12:00 schon verschickt)
+TH = {  # YouTube-Vorschaubild mit großer Überschrift (ab 14.12. verbessert)
+ "2026-12-14-wiki-wort-erstarren": "Kind wird ganz STILL?",
  "2026-12-14-wiki-wort-resilienz": "Was macht Kinder STARK?", "2026-12-15-eltern-fragen-geschenkeflut": "Zu viele GESCHENKE?",
  "2026-12-15-eltern-fragen-einschlafritual": "Kind will nicht SCHLAFEN?", "2026-12-16-5-minuten-idee-fingerspiele": "Kennst du die FINGERSPIELE?",
  "2026-12-16-5-minuten-idee-morgenkreis-advent": "Morgenkreis zu WUSELIG?", "2026-12-17-wiki-wort-positiv-formulieren": "Was statt VERBOTE?",
