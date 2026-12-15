@@ -21,7 +21,8 @@ W = pathlib.Path("/tmp") / ("reel2_" + d.name); shutil.rmtree(W, ignore_errors=T
 (W / "say.json").write_text(json.dumps(v2["say"], ensure_ascii=False))
 (W / "keys.json").write_text(json.dumps(v2.get("keys", [None] * 8), ensure_ascii=False))
 (W / "data.json").write_text(json.dumps({**v2, "accent": spec.get("accent")}, ensure_ascii=False))
-subprocess.run([sys.executable, str(HERE / "tts.py"), str(W / "say.json"), str(W / "voice"), str(MODEL)], check=True)
+CLONE = os.environ.get("CLONE")  # geklonte Stimme (15.12.2026): fertige Sätze statt Victoria
+subprocess.run([sys.executable, str(HERE / ("tts_clone.py" if CLONE else "tts.py")), str(W / "say.json"), str(W / "voice"), str(MODEL)], check=True)
 subprocess.run([sys.executable, str(HERE / "timeline.py"), str(W)], check=True)
 env = {**os.environ, "NODE_PATH": subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()}
 subprocess.run(["node", str(HERE / "anim.js"), str(W)], check=True, env=env)
@@ -31,8 +32,8 @@ args = ["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-pattern_type", "glo
 fc, mix = [], []
 for i, s in enumerate(starts):
     args += ["-i", str(W / f"voice/line-{i:02d}.wav")]; ms = int(s * 1000)
-    fc.append(f"[{i+1}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,highpass=f=70,equalizer=f=180:t=q:w=1.2:g=1.5,deesser=i=0.35,treble=g=-2:f=7000,"
-              f"acompressor=threshold=0.12:ratio=2:attack=30:release=300,adelay={ms}|{ms}[s{i}]"); mix.append(f"[s{i}]")
+    fc.append(f"[{i+1}:a]aresample=44100,pan=stereo|c0=c0|c1=c0,highpass=f=70,"+("" if CLONE else "equalizer=f=180:t=q:w=1.2:g=1.5,deesser=i=0.35,treble=g=-2:f=7000,")
+              + f"acompressor=threshold=0.12:ratio=2:attack=30:release=300,adelay={ms}|{ms}[s{i}]"); mix.append(f"[s{i}]")
 # leiser, weicher Klick als Erkennungs-Ton (selbst erzeugt, keine Lizenz nötig)
 sfx = tl.get("sfx", [])
 if sfx and os.environ.get("SFX", "1") == "1":
