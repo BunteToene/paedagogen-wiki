@@ -1,5 +1,5 @@
 # Wissen Pädagogen-Wiki
-Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 16.12.2026.
+Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 16.12.2026 (abends).
 
 ## Ziel
 Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr lang jeden Tag posten (Start 26.11.2026), alle Zahlen je Post dokumentieren, jede Woche auswerten und verbessern. Kostenloses Wachstum, 0 € im Monat.
@@ -25,5 +25,5 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 - Jedes Video vor Auslieferung prüfen: Lautstärke messen (nicht stumm), gesprochenen Text per Whisper abschreiben und Sinn prüfen, Einzelbilder und Untertitel-Bildreihe ansehen, jedes Vorschaubild groß ansehen.
 
 ## Offene technische Fragen
-- Kommt das automatisch gesetzte FB-Vorschaubild an (erstmals 16.12.2026)?
+- Erledigt 16.12.2026: Das automatisch gesetzte Vorschaubild kommt auf Instagram und Facebook richtig an (von der Person geprüft).
 - Weitere offene Fragen stehen in der Akte (nicht öffentlich).
