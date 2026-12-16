@@ -29,3 +29,13 @@ def thumb(cover, text, acc, out):
     fs = ImageFont.truetype(F, 46); t = "Pädagogen-Wiki"
     d.text(((1080 - d.textlength(t, font=fs)) / 2, 300), t, font=fs, fill=(255, 255, 255))
     im.save(out, quality=92)
+
+
+def kid_thumb(text, acc, kid, out, brand="Pädagogen-Wiki"):
+    """Vorschaubild mit gezeichnetem Kind (Person 16.12.: Kinderbuch-Stil mit Teddy, ab Paket 21.12.).
+    kid = dict für tools/kind_cover/book.js: style (pigtails/curly/short), hair, skin, skinSh, mood (happy/shy/worried), teddy, pyjama, top, top2."""
+    import json, subprocess, tempfile, pathlib
+    spec = [{"out": str(out), "text": text, "acc": acc, "kid": kid, "brand": brand}]
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+        json.dump(spec, f, ensure_ascii=False)
+    subprocess.run(["node", str(pathlib.Path(__file__).parent / "kind_cover" / "cover.js"), f.name], check=True)
