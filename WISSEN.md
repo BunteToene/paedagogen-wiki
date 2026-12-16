@@ -25,5 +25,5 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 - Jedes Video vor Auslieferung prüfen: Lautstärke messen (nicht stumm), gesprochenen Text per Whisper abschreiben und Sinn prüfen, Einzelbilder und Untertitel-Bildreihe ansehen, jedes Vorschaubild groß ansehen.
 
 ## Offene technische Fragen
-- Kommt das automatisch gesetzte FB-Vorschaubild an? Erster Lauf 16.12.2026: API meldet Erfolg, die Anzeige prüft die Person.
+- Erledigt 16.12.2026: Das automatisch gesetzte Vorschaubild kommt auf Instagram und Facebook richtig an (von der Person geprüft).
 - Weitere offene Fragen stehen in der Akte (nicht öffentlich).
