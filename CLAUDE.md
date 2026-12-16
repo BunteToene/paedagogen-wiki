@@ -9,14 +9,14 @@ Bei Widerspruch zwischen Memory und Akte gilt die Akte. Gesetz, Datenschutz und 
 - Repo nie umbenennen: Instagram und Facebook holen die Medien über `buntetoene.github.io/paedagogen-wiki/posts`.
 - Gepostet wird nur, was in `post.json` `approved: true` hat. Freigabe gibt immer die Person (eine Karte pro Wochenpaket); `approved: true` erst nach ihrer ausdrücklichen Freigabe setzen, nie selbst posten.
 - `platforms` in post.json bleibt `["instagram", "facebook"]`. Der YouTube-Upload in `publish.py` ist nicht eingeschaltet; `youtube` nur nach ausdrücklicher Entscheidung eintragen. Das Muster `posts/_beispiel/post.json` enthält `youtube`: beim Kopieren entfernen.
-- Jeden Tag 2 Posts auf allen Plattformen, auch am Wochenende. Uhrzeiten wählt Claude nach den Zahlen (erfolgsregeln.md Teil 5).
+- Jeden Tag 2 Posts auf allen Plattformen, auch am Wochenende. Uhrzeiten für Instagram, Facebook, YouTube und TikTok wählt und testet Claude (erfolgsregeln.md Teil 5); LinkedIn hat feste Uhrzeiten (ebenda). Die Pünktlich-Start-Aufgaben müssen jede IG/FB-Uhrzeit einige Minuten vorher abdecken.
 - Instagram und Facebook bekommen nur Reels, keine Karussells. Sie posten automatisch über `scripts/publish.py` (GitHub Actions `publish.yml`).
-- YouTube, TikTok und LinkedIn lädt die Person selbst hoch. Je Video genau 1 Video und 1 Vorschaubild für alle drei, dazu alle Texte als Kopierblöcke: YouTube-Titel, -Beschreibung, -Tags (kommagetrennt), Anpinn-Kommentar, TikTok-Beschreibung, LinkedIn-Titel, -Text, -Erstkommentar. LinkedIn ist bei jedem Video Pflicht.
+- YouTube, TikTok und LinkedIn lädt die Person selbst hoch. Je Video genau 1 Video und 1 Vorschaubild für alle drei, dazu alle Texte als Kopierblöcke: YouTube-Titel, -Beschreibung, -Tags (kommagetrennt), Anpinn-Kommentar, TikTok-Beschreibung, LinkedIn-Titel, -Text, -Erstkommentar, jeweils mit passenden Hashtags. Das Vorschaubild ist zugleich LinkedIn-Coverbild. LinkedIn ist bei jedem Video Pflicht.
 - Erster Kommentar (IG/FB): genau 1 Versuch, nie automatisch wiederholen.
 - Musik „Spring In My Step“ (Pixabay) leise in allen Videos; andere Musik nur aus der Bibliothek der Plattform.
-- Videos: Reel-v2-Format (`tools/reel2/build.py`), Hook ab Sekunde 0, Länge laut erfolgsregeln.md (zuletzt 23–28 s). Sprechregeln der Stimme beachten.
+- Videos: Reel-v2-Format (`tools/reel2/build.py`), Hook ab Sekunde 0, feste Länge 22–25 s, nie über 26 s (Person 16.12.2026). Stimme: die geklonte Stimme (`CLONE`, `tts_clone.py`) für alle Videos (fest seit 16.12.2026), Sprechtext genau nach der Sprechregie anpassen und jeden Satz per Whisper prüfen.
 - Cover-/Hook-Frage nennt, wer gemeint ist („Sollten Kinder sofort teilen?“), kurz.
-- Cover und Vorschaubilder: sauberer einfarbiger Hintergrund, nie durchscheinender Text. Ab 21.12.2026 mit gezeichnetem Kind im Kinderbuch-Stil (`tools/kind_cover`). Nie Fotos echter Kinder, nie KI-Bilder von Kindern.
+- Cover und Vorschaubilder: sauberer einfarbiger Hintergrund, nie durchscheinender Text. Mit gezeichnetem Kind im Kinderbuch-Stil und Teddy (`tools/kind_cover`): auf Instagram/Facebook seit 16.12.2026, überall ab 21.12.2026. Nie Fotos echter Kinder, nie KI-Bilder von Kindern.
 - Bilder nur aus eigenen Vorlagen und freien Grafiken mit Lizenz (unDraw, Open Peeps, Lucide).
 - Tipp-Kästen und Untertitel dürfen sich nie berühren oder überlappen.
 - Kein „by …“-Hinweis auf eine Firma, Account bleibt neutral. KI-Hinweis bleibt in der Bio, keine Werbung ohne Kennzeichnung.
