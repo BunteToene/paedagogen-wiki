@@ -1,21 +1,29 @@
-# Wissen: Pädagogen-Wiki
-
-Spiegel der Akte „Pädagogen-Wiki“ (Projekt-Zentrale), ohne interne Angaben. Stand: 16.12.2026.
+# Wissen Pädagogen-Wiki
+Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 16.12.2026.
 
 ## Ziel
-Ein Social-Media-Account für Kita-Fachwissen mit stetig wachsender Reichweite auf Instagram, Facebook, YouTube Shorts, TikTok und LinkedIn.
+Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr lang jeden Tag posten (Start 26.11.2026), alle Zahlen je Post dokumentieren, jede Woche auswerten und verbessern. Kostenloses Wachstum, 0 € im Monat.
 
-## So läuft es
-- Jeder Post liegt in `posts/<datum>-<thema>/` mit `post.json` und Medien.
-- `scripts/publish.py` veröffentlicht, wenn `approved` true ist und `publish_at` erreicht ist, auf den Plattformen in der Liste `platforms` der post.json. Alle echten Posts haben `["instagram", "facebook"]`. Ein YouTube-Upload ist im Code vorhanden, aber nicht eingeschaltet: `youtube` nur nach ausdrücklicher Entscheidung in `platforms` eintragen. Achtung: Das Muster `posts/_beispiel/post.json` enthält `youtube`, beim Kopieren entfernen.
-- Ergebnisse stehen in `post.json` unter `status`. Eine Sperre (`claim`) verhindert Doppel-Posts.
-- `.github/workflows/publish.yml` läuft per Zeitplan (alle 15 Minuten, dazu stündlich) und per Hand (`workflow_dispatch`). GitHub lässt geplante Läufe manchmal aus; geplante Aufgaben in Claude starten deshalb kurz vor jedem Termin selbst einen Lauf.
-- Erster Kommentar: Steht `first_comment` in der post.json, setzt publish.py ihn auf Instagram und Facebook mit genau einem Versuch (meist eine Frage oder ein Tipp). Instagram meldet dabei manchmal einen Fehler, obwohl der Kommentar erscheint: nie wiederholen, sonst steht er doppelt da.
-- YouTube Shorts, TikTok und LinkedIn lädt die Person von Hand hoch; Videos, Vorschaubilder und Texte kommen als Anhänge und Kopierblöcke.
-- Zahlen: `.github/workflows/stats.yml` schreibt Instagram- und Facebook-Zahlen ins Log der Actions. `tools/dashboard_offline.py` und `tools/zahlen_excel.py` bauen Dashboard und Excel aus einem Dashboard-Export; YouTube-, TikTok- und LinkedIn-Zahlen kommen aus Screenshots der Person.
-- Videos: `tools/reel2/` (Reels mit Wort-für-Wort-Untertiteln), Wochenpakete nach den Vorlagen in `tools/`.
-- GitHub Pages liefert Impressum, Datenschutz und die Medien für Instagram und Facebook aus. Auch diese drei Dateien sind dadurch öffentlich lesbar.
+## Plattformen
+- Instagram + Facebook: Reels, automatisch über GitHub Actions (`publish.yml`, Zeitplan + manueller Start). Gesteuert über die Liste `platforms` in post.json; alle echten Posts haben `["instagram", "facebook"]`.
+- YouTube Shorts, TikTok, LinkedIn: Person lädt selbst hoch und plant die Zeiten ein. Der YouTube-Upload im Code ist nicht eingeschaltet.
 
-## Abläufe
-- Donnerstag: Wochenpaket für die kommende Woche (14 Posts), `approved` erst nach ausdrücklicher Freigabe der Person.
-- Montag: Analyse der Zahlen, Lehren in `erfolgsregeln.md` Teil 8; wöchentlicher Kontrolleur prüft Pünktlichkeit und Aufgaben.
+## Aufbau des Repos
+- `posts/<datum>-<thema>/`: `post.json` (Texte, `platforms`, `publish_at`, `approved`, `first_comment`, `status`), `spec.json` (Inhalt fürs Video), `video.mp4`, `cover.jpg`. Muster: `posts/_beispiel/` (dort `youtube` aus `platforms` entfernen).
+- `scripts/publish.py`: postet fällige, freigegebene Posts (wartet bis zur genauen Minute, Sperre `claim` gegen Doppel-Posts, 1 Versuch für den ersten Kommentar, setzt IG-Cover und FB-Vorschaubild).
+- `scripts/stats.py` (`stats.yml`): holt Zahlen von Instagram und Facebook und schreibt sie ins Log der Actions. YouTube-, TikTok- und LinkedIn-Zahlen kommen aus Screenshots der Person.
+- `tools/reel2/`: Video-Werkzeug (Reel v2: Hook, Untertitel Wort für Wort, Karten, Musik). `build.py <postdir>`; Stimme über `tts_clone.py` (Klon-Modus) bzw. `tts.py`.
+- `tools/yt_thumb.py`: YouTube-Vorschaubild mit großer Frage; `kid_thumb()` mit gezeichnetem Kind (`tools/kind_cover/`).
+- `tools/woche_kw*.py`, `tools/paket_kw*.py`: Generator für ein Wochenpaket (Vorlage für neue Wochen) und Paket-Ordner mit Excel.
+- `tools/zahlen_excel.py`, `tools/dashboard_offline.py`: Zahlen-Excel und Offline-Dashboard aus einem Dashboard-Export.
+- `index.html`: Impressum-Seite (GitHub Pages, noindex).
+
+## Wichtige Abläufe
+- **Donnerstag:** Wochenpaket für Mo–So bauen (14 Reels), prüfen, mit `approved: false` pushen, eine Freigabe-Karte. Nach Freigabe `approved: true`.
+- **Montag:** Wochenanalyse aller Plattformen, Lehren in erfolgsregeln.md Teil 8; Kontrolleur prüft Pünktlichkeit und geplante Aufgaben.
+- **Täglich:** „Pünktlich-Start“ startet `publish.yml` einige Minuten vor jedem Termin, weil der GitHub-Zeitplan seit 13.12.2026 oft stundenlang ausfällt; 3 Minuten nach dem Termin wird der Status geprüft.
+- Jedes Video vor Auslieferung prüfen: Lautstärke messen (nicht stumm), gesprochenen Text per Whisper abschreiben und Sinn prüfen, Einzelbilder und Untertitel-Bildreihe ansehen, jedes Vorschaubild groß ansehen.
+
+## Offene technische Fragen
+- Kommt das automatisch gesetzte FB-Vorschaubild an (erstmals 16.12.2026)?
+- Weitere offene Fragen stehen in der Akte (nicht öffentlich).
