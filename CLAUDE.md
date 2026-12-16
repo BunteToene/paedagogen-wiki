@@ -5,9 +5,10 @@ Master-Quelle ist die Akte „Pädagogen-Wiki“ in der Projekt-Zentrale (für C
 **Vor jeder Aufgabe lesen:** diese Datei, `WISSEN.md`, `FEHLER-LOG.md`, bei Content-Arbeit zusätzlich `erfolgsregeln.md`.
 
 ## Anweisungen
-- **Das Repo ist öffentlich.** Nie Schlüssel, Namen Dritter, interne Zahlen oder Daten aus den Kitas hineinlegen, auch nicht in diese drei Dateien.
+- **Das Repo ist öffentlich.** Nie Schlüssel, Namen Dritter, interne Zahlen oder Daten aus den Kitas hineinlegen, auch nicht in diese drei Dateien. Einzige Ausnahme: die bewusst veröffentlichten Impressumsangaben der Person in `index.html`; die nicht entfernen.
 - Schlüssel und Tokens nur in GitHub Secrets, nie in Dateien oder im Chat.
-- Gepostet wird nur, was freigegeben ist (`"approved": true` in `post.json`). Nie selbst posten oder freigeben.
+- Gepostet wird nur, was freigegeben ist. `"approved": true` erst setzen, nachdem die Person ausdrücklich freigegeben hat; nie selbst posten.
+- `platforms` in post.json bleibt `["instagram", "facebook"]`; `youtube` nur nach ausdrücklicher Entscheidung (der YouTube-Upload im Code ist nicht eingeschaltet).
 - Repo nie umbenennen: Instagram und Facebook holen die Medien über `buntetoene.github.io/paedagogen-wiki/posts`.
 - Keine echten Kinder, keine erkennbare Kita, keine Namen. Cover und Vorschaubilder nur als eigene Zeichnung, keine Fotos und keine KI-Bilder von Kindern.
 - Musik: leise „Spring In My Step“ (Pixabay) in allen Videos; andere Musik nur aus der Bibliothek der Plattform.
