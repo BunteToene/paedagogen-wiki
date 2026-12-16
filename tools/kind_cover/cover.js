@@ -19,7 +19,7 @@ for(const c of spec){
  <div class=brand>${esc(c.brand||'Pädagogen-Wiki')}</div><div class=q><div>${words}</div></div><div class=disc></div><div class=art>${art}</div></body></html>`;
  const tmp=path.join(require('os').tmpdir(),'kind_cover.html');fs.writeFileSync(tmp,html);
  await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);
- const over=await p.evaluate(()=>{const q=document.querySelector('.q>div');return q.scrollWidth>960||q.getBoundingClientRect().height>640});
+ let over=true;for(let fz=fs_;fz>=84;fz-=6){over=await p.evaluate(fz=>{const q=document.querySelector('.q');q.style.fontSize=fz+'px';const d=q.firstElementChild;return d.scrollWidth>960||[...d.querySelectorAll('b')].some(b=>b.getBoundingClientRect().width>960)||d.getBoundingClientRect().height>640},fz);if(!over)break;}
  if(over)throw new Error('Text zu groß: '+c.text);
  await p.screenshot({path:c.out,type:'jpeg',quality:92});console.log('ok',c.out);}
 await b.close();})().catch(e=>{console.error(e.message);process.exit(1)});

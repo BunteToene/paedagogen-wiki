@@ -188,6 +188,8 @@ def fb_publish(post: dict, post_id: str) -> dict:
         check(requests.post(f"{GRAPH}/{page}/video_reels", data={
             "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
             "description": caption, "access_token": token}, timeout=TIMEOUT), "FB Reel Finish")
+        if post.get("cover"):
+            fb_cover(vid, post_id, post["cover"], token)
         return {"video_id": vid, **fb_first_comment(vid, post.get("first_comment"))}
 
     photo_ids = []
@@ -201,6 +203,18 @@ def fb_publish(post: dict, post_id: str) -> dict:
         data[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
     r = check(requests.post(f"{GRAPH}/{page}/feed", data=data, timeout=TIMEOUT), "FB Beitrag")
     return {"post_id": r["id"], **fb_first_comment(r["id"], post.get("first_comment"))}
+
+
+def fb_cover(vid: str, post_id: str, cover: str, token: str) -> None:
+    """Eigenes Vorschaubild fürs FB-Reel (Person 16.12.: Cover mit gezeichnetem Kind). Nur 1 Versuch, Fehler bricht nichts ab."""
+    try:
+        img = requests.get(media_url(post_id, cover), timeout=TIMEOUT)
+        img.raise_for_status()
+        r = requests.post(f"{GRAPH}/{vid}/thumbnails", data={"is_preferred": "true", "access_token": token},
+                          files={"source": ("cover.jpg", img.content, "image/jpeg")}, timeout=TIMEOUT)
+        log(f"  FB Vorschaubild: HTTP {r.status_code}")
+    except Exception as e:  # noqa: BLE001
+        log(f"  FB Vorschaubild nicht gesetzt: {scrub(str(e))}")
 
 
 def fb_first_comment(object_id: str, message) -> dict:
