@@ -51,6 +51,12 @@ KEYWORDS = ('Pädagogik Kita Krippe Kindergarten Erzieherin Erzieher Eltern Erzi
             '"Mythos oder Fakt" Wiki-Wort Shorts')
 
 
+# Shorts, die sich nicht über post.json zuordnen lassen (Titel weicht ab oder kein Post-Ordner)
+EXTRA = {"müssen kinder sofort teilen": "mythos", "langeweile schadet": "mythos", "zweisprachig aufwachsen": "mythos",
+         "instrumente selber machen": "musik-idee", "musik in der kita nur ein extra": "musik-idee",
+         "partizipation in der kita": "wiki-wort"}
+
+
 def series_of(post_id):
     rest = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", post_id)
     for key in SERIES:
@@ -147,6 +153,9 @@ def main():
                 if any(w in norm(vtitle) for w in words):
                     best = (0.5, key)
                     break
+        extra = next((k for t, k in EXTRA.items() if norm(vtitle).startswith(t)), None)
+        if best[0] < 0.5 and extra:
+            best = (0.5, extra)
         if best[0] >= 0.5:
             plan.append((vid, best[1], vtitle))
         else:
