@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Kein Lied im Kopf? Einfach die Melodie von „Weißt du, wie viel Sternlein stehen“ summen oder eigene Worte über den Tag erfinden. 🌙👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }

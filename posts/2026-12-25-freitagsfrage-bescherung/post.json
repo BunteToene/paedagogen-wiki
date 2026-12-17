@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Wir sind gespannt: Hat sich bei euch mit Kindern etwas an der Bescherung verändert? 🎁👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }
