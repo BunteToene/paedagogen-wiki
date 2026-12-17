@@ -243,7 +243,10 @@ def yt_access_token() -> str:
 
 
 def yt_publish(post: dict, post_id: str) -> dict:
-    """Lädt das Video als YouTube Short hoch (öffentlich, zur Uhrzeit des Posts).
+    """Lädt das Video als YouTube Short hoch, mit privacyStatus "public", zur Uhrzeit des Posts.
+    Laut Google (Quota and Compliance Audits, geprüft 17.12.2026) sind Uploads aus ungeprüften
+    API-Projekten nicht mehr auf privat beschränkt. Der tatsächliche Wert steht im Status unter "privacy";
+    beim ersten Test prüfen. Kein automatischer zweiter Versuch (siehe main()).
 
     Feste Felder nach den Regeln der Akte:
       - containsSyntheticMedia = True: Die Stimme ist eine geklonte KI-Stimme (Entscheidung 16.12.),
@@ -327,6 +330,7 @@ def yt_publish(post: dict, post_id: str) -> dict:
     return result
 
 
+DEFAULT_PLATFORMS = ["instagram", "facebook"]  # YouTube nur, wenn ausdrücklich in "platforms"
 PLATFORMS = {"instagram": ig_publish, "facebook": fb_publish, "youtube": yt_publish}
 
 
@@ -412,7 +416,7 @@ def wait_for_next_post(max_wait_min: int = 50) -> None:
         if not post.get("approved"):
             continue
         when = dt.datetime.fromisoformat(post["publish_at"])
-        open_ = [p for p in post.get("platforms", PLATFORMS)
+        open_ = [p for p in post.get("platforms", DEFAULT_PLATFORMS)
                  if post.get("status", {}).get(p, {}).get("state") not in ("done", "failed")]
         if open_ and now < when <= now + dt.timedelta(minutes=max_wait_min):
             soon.append(when)
@@ -462,7 +466,7 @@ def main() -> int:
         if not due(post, now):
             continue
         status = post.setdefault("status", {})
-        todo = [p for p in post.get("platforms", PLATFORMS)
+        todo = [p for p in post.get("platforms", DEFAULT_PLATFORMS)
                 if status.get(p, {}).get("state") not in ("done", "failed", "posting")]
         if not todo:
             continue
@@ -487,7 +491,9 @@ def main() -> int:
                 log(f"  {platform}: ok")
             except (PublishError, requests.RequestException) as e:
                 failures += 1
-                state = "failed" if attempts >= 3 else "retry"
+                # YouTube nie automatisch wiederholen: nach einer Zeitüberschreitung kann das Video
+                # trotzdem angelegt sein, ein zweiter Versuch gäbe ein doppeltes Short (vgl. erster Kommentar 27.11.).
+                state = "failed" if attempts >= 3 or platform == "youtube" else "retry"
                 status[platform] = {"state": state, "attempts": attempts, "error": scrub(str(e))[:300]}
                 log(f"  {platform}: FEHLER ({state}) {e}")
         if not DRY:

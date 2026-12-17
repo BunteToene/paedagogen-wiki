@@ -30,7 +30,10 @@ def token():
 
 def get(url, auth, **params):
     r = requests.get(url, params=params, headers=auth, timeout=TIMEOUT)
-    data = r.json() if r.content else {}
+    try:
+        data = r.json() if r.content else {}
+    except ValueError:
+        data = {}
     if r.status_code >= 400:
         return None, (data.get("error") or {}).get("message", f"HTTP {r.status_code}")
     return data, None
@@ -57,15 +60,19 @@ def main():
     print(f"YouTube-Kanal: Abos {st.get('subscriberCount')}, Videos {st.get('videoCount')}, Aufrufe gesamt {st.get('viewCount')}")
     uploads = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
-    titles, ids = {}, []
-    pl, err = get(f"{API}/playlistItems", auth, part="contentDetails,snippet", playlistId=uploads, maxResults=50)
-    for it in (pl or {}).get("items", []):
-        vid = it["contentDetails"]["videoId"]
-        ids.append(vid)
-        titles[vid] = (it["contentDetails"].get("videoPublishedAt", "")[:16], it["snippet"]["title"][:70])
+    titles, page = {}, None
+    for _ in range(4):  # bis 200 Uploads, reicht für 28 Tage bei 2 Videos pro Tag
+        pl, err = get(f"{API}/playlistItems", auth, part="contentDetails,snippet", playlistId=uploads,
+                      maxResults=50, pageToken=page)
+        for it in (pl or {}).get("items", []):
+            titles[it["contentDetails"]["videoId"]] = (it["contentDetails"].get("videoPublishedAt", "")[:16],
+                                                       it["snippet"]["title"][:70])
+        page = (pl or {}).get("nextPageToken")
+        if not page:
+            break
 
     d, err = report(auth, s, e, "views,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained",
-                    dimensions="video", sort="-views", maxResults=50, filters="video==" + ",".join(ids[:50]) if ids else None)
+                    dimensions="video", sort="-views", maxResults=200)
     print(f"\nJe Video ({s} bis {e}): Aufrufe | Ø Wiedergabe (s) | % angesehen | Likes | Kommentare | Teilen | neue Abos")
     if err:
         print(f"  nicht lesbar ({err})")
@@ -77,9 +84,11 @@ def main():
     d, err = report(auth, s, e, "views", dimensions="insightTrafficSourceType", sort="-views")
     print("\nHerkunft der Aufrufe: " + (", ".join(f"{r[0]} {r[1]}" for r in (d or {}).get("rows", [])) or f"nicht lesbar ({err})"))
 
+    # Suchwörter sind Freitext von Zuschauern und das Log ist öffentlich: nur häufige (ab 5 Aufrufen), höchstens 10.
     d, err = report(auth, s, e, "views", dimensions="insightTrafficSourceDetail",
-                    filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=25)
-    print("Suchwörter (YouTube-Suche): " + (", ".join(f"„{r[0]}“ {r[1]}" for r in (d or {}).get("rows", [])) or f"keine/nicht lesbar ({err or 'zu wenig Daten'})"))
+                    filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=10)
+    rows = [r for r in (d or {}).get("rows", []) if r[1] >= 5]
+    print("Häufige Suchwörter (ab 5 Aufrufen): " + (", ".join(f"„{r[0]}“ {r[1]}" for r in rows) or f"keine ({err or 'zu wenig Daten'})"))
     return 0
 
 
