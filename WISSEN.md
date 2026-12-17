@@ -1,17 +1,19 @@
 # Wissen Pädagogen-Wiki
-Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 16.12.2026 (abends).
+Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 17.12.2026.
 
 ## Ziel
 Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr lang jeden Tag posten (Start 26.11.2026), alle Zahlen je Post dokumentieren, jede Woche auswerten und verbessern. Kostenloses Wachstum, 0 € im Monat.
 
 ## Plattformen
-- Instagram + Facebook: Reels, automatisch über GitHub Actions (`publish.yml`, Zeitplan + manueller Start). Gesteuert über die Liste `platforms` in post.json; alle echten Posts haben `["instagram", "facebook"]`.
-- YouTube Shorts, TikTok, LinkedIn: Person lädt selbst hoch und plant die Zeiten ein. Der YouTube-Upload im Code ist nicht eingeschaltet.
+- Instagram + Facebook: Reels, automatisch über GitHub Actions (`publish.yml`, Zeitplan + manueller Start). Gesteuert über die Liste `platforms` in post.json.
+- YouTube Shorts: ab dem Paket 21.12.2026 automatisch über denselben Weg (`youtube` in `platforms`, Feld `youtube` in post.json). Eigener Google-Zugang (OAuth-App „In Produktion“, Refresh-Token als GitHub-Secret), Upload öffentlich, KI-Kennzeichnung, Vorschaubild nur bei telefonbestätigtem Kanal. Einrichtung: Claude Doc „YouTube-Zugang einrichten“.
+- TikTok, LinkedIn: Person lädt selbst hoch und plant die Zeiten ein (Prüfung 17.12.2026: TikTok erlaubt ungeprüften Apps nur private Posts, LinkedIn nur registrierten Firmen-Apps mit Prüfung).
 
 ## Aufbau des Repos
-- `posts/<datum>-<thema>/`: `post.json` (Texte, `platforms`, `publish_at`, `approved`, `first_comment`, `status`), `spec.json` (Inhalt fürs Video), `video.mp4`, `cover.jpg`. Muster: `posts/_beispiel/` (dort `youtube` aus `platforms` entfernen).
+- `posts/<datum>-<thema>/`: `post.json` (Texte, `platforms`, `publish_at`, `approved`, `first_comment`, `status`), `spec.json` (Inhalt fürs Video), `video.mp4`, `cover.jpg`. Muster: `posts/_beispiel/`.
 - `scripts/publish.py`: postet fällige, freigegebene Posts (wartet bis zur genauen Minute, Sperre `claim` gegen Doppel-Posts, 1 Versuch für den ersten Kommentar, setzt IG-Cover und FB-Vorschaubild).
-- `scripts/stats.py` (`stats.yml`): holt Zahlen von Instagram und Facebook und schreibt sie ins Log der Actions. YouTube-, TikTok- und LinkedIn-Zahlen kommen aus Screenshots der Person.
+- `scripts/stats.py` und `scripts/yt_stats.py` (`stats.yml`): holen Zahlen von Instagram, Facebook und YouTube (je Video 28 Tage: Aufrufe, Ø Wiedergabe, % angesehen, Herkunft, Suchwörter) und schreiben sie ins Log der Actions. TikTok- und LinkedIn-Zahlen kommen aus Exporten der Person.
+- `publish.yml` mit `check=1`: prüft nur die Verbindungen (Meta und YouTube), postet nichts.
 - `tools/reel2/`: Video-Werkzeug (Reel v2: Hook, Untertitel Wort für Wort, Karten, Musik). `build.py <postdir>`; Stimme über `tts_clone.py` (Klon-Modus) bzw. `tts.py`.
 - `tools/yt_thumb.py`: YouTube-Vorschaubild mit großer Frage; `kid_thumb()` mit gezeichnetem Kind (`tools/kind_cover/`).
 - `tools/woche_kw*.py`, `tools/paket_kw*.py`: Generator für ein Wochenpaket (Vorlage für neue Wochen) und Paket-Ordner mit Excel.
