@@ -22,6 +22,7 @@ import datetime as dt
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 
@@ -319,6 +320,14 @@ def yt_publish(post: dict, post_id: str) -> dict:
         except (PublishError, requests.RequestException) as e:
             result["comment_error"] = scrub(str(e))[:200]
 
+    if not yt.get("playlist_id"):
+        # Serie aus dem Ordnernamen -> Playlist aus posts/playlists.json (angelegt von yt_setup.py)
+        try:
+            pl_map = json.loads((POSTS / "playlists.json").read_text(encoding="utf-8"))
+            rest = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", post_id)
+            yt = {**yt, "playlist_id": next((v for k, v in pl_map.items() if rest.startswith(k)), "")}
+        except (OSError, ValueError):
+            pass
     if yt.get("playlist_id"):
         try:
             check(requests.post(f"{YT_API}/playlistItems", params={"part": "snippet"}, headers=auth,
