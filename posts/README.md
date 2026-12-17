@@ -6,3 +6,12 @@ Jeder Ordner ist ein Post: `post.json` plus Medien (Bilder als JPG, Videos als M
 - `publish_at` ist die Zeit in UTC (19:30 Berlin im Winter = 18:30 UTC).
 - `type`: `reel`, `carousel` (Feld `images`: Liste aus `{"file": "...jpg", "alt": "..."}`) oder `image`.
 - Nach dem Posten steht das Ergebnis unter `status`. Ordner mit `_` am Anfang sind Beispiele.
+
+## YouTube (erst aktiv, wenn `youtube` in `platforms` steht und der YouTube-Zugang eingetragen ist)
+
+- `youtube.title`, `youtube.description`, `youtube.tags`: Texte für das Short.
+- `youtube.thumbnail` (optional): Vorschaubild im Post-Ordner (JPG/PNG, unter 2 MB). Fehlt es, nimmt der Upload `cover`.
+- `youtube.comment` (optional): wird als erster Kommentar gesetzt. Anpinnen geht per Schnittstelle nicht, das passiert in YouTube Studio.
+- `youtube.playlist_id` (optional): Playlist der Serie.
+- Der Upload kennzeichnet jedes Video als KI-verändert (`containsSyntheticMedia`), weil die Stimme geklont ist.
+- YouTube geht zur selben Uhrzeit raus wie Instagram und Facebook (`publish_at`).
