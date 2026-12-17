@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Pädagogen-Wiki: liest YouTube-Zahlen (nur lesen, ändert nichts am Kanal).
+
+Ersetzt die Screenshots aus YouTube Studio für die Montags-Analyse:
+Kanal (Abos, Videos), je Short der letzten 28 Tage Aufrufe, Ø Wiedergabedauer,
+% angesehen, Likes, Kommentare, neue Abos, dazu Herkunft der Aufrufe und Suchwörter.
+Braucht YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN mit den Bereichen
+youtube.force-ssl (oder youtube.readonly) und yt-analytics.readonly.
+Gibt nur Zahlen und Videotitel aus, keine Kommentartexte und keine Namen.
+"""
+import datetime as dt
+import os
+import sys
+
+import requests
+
+TIMEOUT = 60
+API = "https://www.googleapis.com/youtube/v3"
+ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
+
+
+def token():
+    r = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=TIMEOUT)
+    if r.status_code >= 400:
+        sys.exit(f"YouTube-Zugang: Token-Fehler HTTP {r.status_code} (Refresh-Token abgelaufen? Google-Projekt auf „In Produktion“?)")
+    return r.json()["access_token"]
+
+
+def get(url, auth, **params):
+    r = requests.get(url, params=params, headers=auth, timeout=TIMEOUT)
+    data = r.json() if r.content else {}
+    if r.status_code >= 400:
+        return None, (data.get("error") or {}).get("message", f"HTTP {r.status_code}")
+    return data, None
+
+
+def report(auth, start, end, metrics, **extra):
+    return get(ANALYTICS, auth, ids="channel==MINE", startDate=start, endDate=end, metrics=metrics, **extra)
+
+
+def main():
+    if not all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+        print("YouTube-Zugang: noch nicht eingetragen, YouTube-Zahlen übersprungen")
+        return 0
+    auth = {"Authorization": f"Bearer {token()}"}
+    end = dt.date.today()
+    start = end - dt.timedelta(days=28)
+    s, e = start.isoformat(), end.isoformat()
+
+    ch, err = get(f"{API}/channels", auth, part="statistics,contentDetails", mine="true")
+    if err or not ch.get("items"):
+        print(f"YouTube-Kanal: nicht lesbar ({err or 'kein Kanal'})")
+        return 1
+    st = ch["items"][0]["statistics"]
+    print(f"YouTube-Kanal: Abos {st.get('subscriberCount')}, Videos {st.get('videoCount')}, Aufrufe gesamt {st.get('viewCount')}")
+    uploads = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+
+    titles, ids = {}, []
+    pl, err = get(f"{API}/playlistItems", auth, part="contentDetails,snippet", playlistId=uploads, maxResults=50)
+    for it in (pl or {}).get("items", []):
+        vid = it["contentDetails"]["videoId"]
+        ids.append(vid)
+        titles[vid] = (it["contentDetails"].get("videoPublishedAt", "")[:16], it["snippet"]["title"][:70])
+
+    d, err = report(auth, s, e, "views,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained",
+                    dimensions="video", sort="-views", maxResults=50, filters="video==" + ",".join(ids[:50]) if ids else None)
+    print(f"\nJe Video ({s} bis {e}): Aufrufe | Ø Wiedergabe (s) | % angesehen | Likes | Kommentare | Teilen | neue Abos")
+    if err:
+        print(f"  nicht lesbar ({err})")
+    for row in (d or {}).get("rows", []):
+        vid, *vals = row
+        when, title = titles.get(vid, ("?", vid))
+        print(f"  {when} {title}: " + " | ".join(str(round(v, 1)) if isinstance(v, float) else str(v) for v in vals))
+
+    d, err = report(auth, s, e, "views", dimensions="insightTrafficSourceType", sort="-views")
+    print("\nHerkunft der Aufrufe: " + (", ".join(f"{r[0]} {r[1]}" for r in (d or {}).get("rows", [])) or f"nicht lesbar ({err})"))
+
+    d, err = report(auth, s, e, "views", dimensions="insightTrafficSourceDetail",
+                    filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=25)
+    print("Suchwörter (YouTube-Suche): " + (", ".join(f"„{r[0]}“ {r[1]}" for r in (d or {}).get("rows", [])) or f"keine/nicht lesbar ({err or 'zu wenig Daten'})"))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

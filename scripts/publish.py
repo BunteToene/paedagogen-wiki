@@ -12,6 +12,7 @@ Ablauf
 Zugangsdaten kommen nur aus Umgebungsvariablen (GitHub Secrets), nie aus Dateien:
   META_PAGE_TOKEN, FB_PAGE_ID, IG_USER_ID,
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
+YouTube lädt nur hoch, wenn "youtube" in "platforms" des Posts steht.
 Optional: GRAPH_VERSION (Standard v27.0), MEDIA_BASE_URL, DRY_RUN=1,
   CHECK=1 (prüft nur die Verbindung, liest Seitenname und IG-Name, postet nichts)
 """
@@ -231,23 +232,41 @@ def fb_first_comment(object_id: str, message) -> dict:
 
 
 # ---------------------------------------------------------------- YouTube
-def yt_publish(post: dict, post_id: str) -> dict:
-    yt = post.get("youtube")
-    if post["type"] != "reel" or not yt:
-        return {"skipped": "kein Video"}
-    if not all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
-        return {"skipped": "YouTube-Zugang noch nicht eingetragen"}
-    if DRY:
-        log("  [Probelauf] YouTube Short")
-        return {"dry_run": True}
+YT_API = "https://www.googleapis.com/youtube/v3"
+
+
+def yt_access_token() -> str:
     tok = check(requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
         "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}, timeout=TIMEOUT), "YT Token")
-    access = tok["access_token"]
+    return tok["access_token"]
+
+
+def yt_publish(post: dict, post_id: str) -> dict:
+    """Lädt das Video als YouTube Short hoch (öffentlich, zur Uhrzeit des Posts).
+
+    Feste Felder nach den Regeln der Akte:
+      - containsSyntheticMedia = True: Die Stimme ist eine geklonte KI-Stimme (Entscheidung 16.12.),
+        YouTube verlangt dafür die Kennzeichnung als veränderter/synthetischer Inhalt.
+      - Vorschaubild: youtube.thumbnail (Datei im Post-Ordner), sonst cover.jpg.
+      - youtube.comment (optional): wird als erster Kommentar gesetzt. Anpinnen geht per
+        Schnittstelle nicht, das macht die Person in YouTube Studio.
+    Fehler bei Vorschaubild, Kommentar oder Playlist brechen den Upload nicht ab, sie stehen im Status.
+    """
+    yt = post.get("youtube")
+    if post["type"] != "reel" or not yt:
+        return {"skipped": "kein Video"}
+    if DRY:
+        log("  [Probelauf] YouTube Short")
+        return {"dry_run": True}
+    if not all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+        raise PublishError("YouTube-Zugang (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN) fehlt")
+    access = yt_access_token()
+    auth = {"Authorization": f"Bearer {access}"}
     meta = {
         "snippet": {
             "title": yt["title"][:100],
-            "description": yt.get("description") or post["caption"],
+            "description": (yt.get("description") or post["caption"])[:5000],
             "tags": yt.get("tags", []),
             "categoryId": "27",  # Bildung
             "defaultLanguage": "de",
@@ -255,33 +274,56 @@ def yt_publish(post: dict, post_id: str) -> dict:
         },
         "status": {
             "privacyStatus": "public",
-            "selfDeclaredMadeForKids": False,
-            "containsSyntheticMedia": False,
+            "selfDeclaredMadeForKids": False,  # Zielgruppe: Eltern und Fachkräfte
+            "containsSyntheticMedia": True,    # geklonte KI-Stimme
         },
     }
     video_path = ROOT / "posts" / post_id / post["video"]
     init = requests.post(
         "https://www.googleapis.com/upload/youtube/v3/videos",
         params={"uploadType": "resumable", "part": "snippet,status"},
-        headers={"Authorization": f"Bearer {access}", "Content-Type": "application/json; charset=UTF-8",
+        headers={**auth, "Content-Type": "application/json; charset=UTF-8",
                  "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(video_path.stat().st_size)},
         data=json.dumps(meta), timeout=TIMEOUT)
     if init.status_code >= 400:
         raise PublishError(f"YT Start: HTTP {init.status_code} {init.text[:200]}")
     with open(video_path, "rb") as fh:
         up = requests.put(init.headers["Location"], data=fh,
-                          headers={"Authorization": f"Bearer {access}", "Content-Type": "video/mp4"}, timeout=600)
+                          headers={**auth, "Content-Type": "video/mp4"}, timeout=600)
     data = check(up, "YT Upload")
-    result = {"video_id": data["id"], "privacy": data.get("status", {}).get("privacyStatus")}
+    vid = data["id"]
+    result = {"video_id": vid, "privacy": data.get("status", {}).get("privacyStatus")}
+
+    thumb = yt.get("thumbnail") or post.get("cover")
+    if thumb:
+        try:
+            tp = ROOT / "posts" / post_id / thumb
+            mime = "image/png" if tp.suffix.lower() == ".png" else "image/jpeg"
+            check(requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+                                params={"videoId": vid}, headers={**auth, "Content-Type": mime},
+                                data=tp.read_bytes(), timeout=TIMEOUT), "YT Vorschaubild")
+            result["thumbnail"] = thumb
+        except (PublishError, requests.RequestException, OSError) as e:
+            result["thumbnail_error"] = scrub(str(e))[:200]
+
+    if yt.get("comment"):
+        try:
+            c = check(requests.post(f"{YT_API}/commentThreads", params={"part": "snippet"}, headers=auth,
+                                    json={"snippet": {"videoId": vid, "topLevelComment": {
+                                        "snippet": {"textOriginal": yt["comment"]}}}}, timeout=TIMEOUT),
+                      "YT Kommentar")
+            result["comment_id"] = c.get("id")
+        except (PublishError, requests.RequestException) as e:
+            result["comment_error"] = scrub(str(e))[:200]
+
     if yt.get("playlist_id"):
         try:
-            check(requests.post("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "snippet"},
-                                headers={"Authorization": f"Bearer {access}"},
+            check(requests.post(f"{YT_API}/playlistItems", params={"part": "snippet"}, headers=auth,
                                 json={"snippet": {"playlistId": yt["playlist_id"],
-                                                  "resourceId": {"kind": "youtube#video", "videoId": data["id"]}}},
+                                                  "resourceId": {"kind": "youtube#video", "videoId": vid}}},
                                 timeout=TIMEOUT), "YT Playlist")
-        except PublishError as e:
-            result["playlist_error"] = scrub(str(e))
+        except (PublishError, requests.RequestException) as e:
+            result["playlist_error"] = scrub(str(e))[:200]
     return result
 
 
@@ -337,8 +379,22 @@ def check_connection() -> int:
             log(f"FB {pj.parent.name}: {len(cs)} Kommentare, davon {len(own)} von der Seite")
         except (PublishError, requests.RequestException) as e:
             log(f"FB {pj.parent.name}: Kommentare nicht lesbar {e}")
-    yt = all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
-    log(f"YouTube-Zugang: {'eingetragen' if yt else 'noch nicht eingetragen'}")
+    if all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+        try:
+            ch = check(requests.get(f"{YT_API}/channels", params={"part": "snippet,status", "mine": "true"},
+                                    headers={"Authorization": f"Bearer {yt_access_token()}"}, timeout=TIMEOUT),
+                       "YouTube-Kanal").get("items", [])
+            if ch:
+                log(f"YouTube-Kanal: OK ({ch[0]['snippet'].get('title')}, "
+                    f"Status {ch[0].get('status', {}).get('longUploadsStatus')})")
+            else:
+                ok = False
+                log("YouTube-Kanal: FEHLER kein Kanal zu diesem Google-Konto")
+        except (PublishError, requests.RequestException) as e:
+            ok = False
+            log(f"YouTube-Kanal: FEHLER {e}")
+    else:
+        log("YouTube-Zugang: noch nicht eingetragen")
     return 0 if ok else 1
 
 
