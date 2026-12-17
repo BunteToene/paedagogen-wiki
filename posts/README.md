@@ -15,3 +15,5 @@ Jeder Ordner ist ein Post: `post.json` plus Medien (Bilder als JPG, Videos als M
 - `youtube.playlist_id` (optional): Playlist der Serie.
 - Der Upload kennzeichnet jedes Video als KI-verändert (`containsSyntheticMedia`), weil die Stimme geklont ist.
 - YouTube geht zur selben Uhrzeit raus wie Instagram und Facebook (`publish_at`).
+- Vorprüfung in `publish.py`: Titel vorhanden und höchstens 100 Zeichen, Tags zusammen höchstens 450 Zeichen, kein `<` oder `>`, Vorschaubild vorhanden und unter 2 MB, Video vorhanden. Sonst wird YouTube ausgelassen (Status `failed`, Grund im Status), IG und FB laufen normal.
+- Ein YouTube-Upload wird nie automatisch wiederholt. Steht `failed` im Status, erst auf dem Kanal nachsehen, ob das Video trotzdem da ist.

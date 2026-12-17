@@ -454,6 +454,36 @@ def claim(pj: pathlib.Path, todo: list) -> bool:
     return False
 
 
+def yt_problems(post: dict, post_id: str) -> list:
+    """Prüft die YouTube-Felder VOR dem Posten, weil ein YouTube-Upload nie wiederholt wird.
+    Grenzen laut YouTube-API: Titel höchstens 100 Zeichen, Tags zusammen etwa 500 Zeichen
+    (Tags mit Leerzeichen zählen mit Anführungszeichen), kein < oder > in den Texten."""
+    yt = post.get("youtube") or {}
+    probs = []
+    if not yt.get("title"):
+        probs.append("youtube.title fehlt")
+    texts = [yt.get("title", ""), yt.get("description", "")] + list(yt.get("tags", []))
+    if any("<" in t or ">" in t for t in texts):
+        probs.append("< oder > in Titel, Beschreibung oder Tags")
+    if len(yt.get("title", "")) > 100:
+        probs.append("Titel über 100 Zeichen")
+    tag_len = sum(len(t) + (2 if " " in t else 0) for t in yt.get("tags", [])) + max(len(yt.get("tags", [])) - 1, 0)
+    if tag_len > 450:
+        probs.append(f"Tags zusammen {tag_len} Zeichen (höchstens 450)")
+    thumb = yt.get("thumbnail")
+    if not thumb:
+        probs.append("youtube.thumbnail fehlt")
+    else:
+        tp = POSTS / post_id / thumb
+        if not tp.exists():
+            probs.append(f"Vorschaubild {thumb} fehlt im Post-Ordner")
+        elif tp.stat().st_size > 2 * 1024 * 1024:
+            probs.append("Vorschaubild über 2 MB")
+    if not (POSTS / post_id / post.get("video", "")).is_file():
+        probs.append("Video fehlt")
+    return probs
+
+
 def main() -> int:
     if os.environ.get("CHECK") == "1":
         return check_connection()
@@ -466,6 +496,15 @@ def main() -> int:
         if not due(post, now):
             continue
         status = post.setdefault("status", {})
+        if "youtube" in post.get("platforms", DEFAULT_PLATFORMS) and "youtube" not in status:
+            probs = yt_problems(post, post_id)
+            if probs:
+                # YouTube auslassen statt einen sicher scheiternden Upload zu starten; IG/FB laufen normal.
+                status["youtube"] = {"state": "failed", "error": "Vorprüfung: " + "; ".join(probs)}
+                log(f"Post {post_id}: YouTube ausgelassen ({'; '.join(probs)})")
+                failures += 1
+                if not DRY:
+                    pj.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         todo = [p for p in post.get("platforms", DEFAULT_PLATFORMS)
                 if status.get(p, {}).get("state") not in ("done", "failed", "posting")]
         if not todo:
@@ -489,7 +528,7 @@ def main() -> int:
                 res = PLATFORMS[platform](post, post_id)
                 status[platform] = {"state": "dry_run" if DRY else "done", "at": now.isoformat(), **res}
                 log(f"  {platform}: ok")
-            except (PublishError, requests.RequestException) as e:
+            except Exception as e:  # jeder Fehler landet im Status, damit der Lauf weitergeht
                 failures += 1
                 # YouTube nie automatisch wiederholen: nach einer Zeitüberschreitung kann das Video
                 # trotzdem angelegt sein, ein zweiter Versuch gäbe ein doppeltes Short (vgl. erster Kommentar 27.11.).

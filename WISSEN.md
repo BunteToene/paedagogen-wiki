@@ -6,7 +6,7 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 
 ## Plattformen
 - Instagram + Facebook: Reels, automatisch über GitHub Actions (`publish.yml`, Zeitplan + manueller Start). Gesteuert über die Liste `platforms` in post.json.
-- YouTube Shorts: ab dem Paket 21.12.2026 automatisch über denselben Weg (`youtube` in `platforms`, Feld `youtube` in post.json). Eigener Google-Zugang (OAuth-App „In Produktion“, Refresh-Token als GitHub-Secret), Upload öffentlich, KI-Kennzeichnung, Vorschaubild nur bei telefonbestätigtem Kanal. Einrichtung: Claude Doc „YouTube-Zugang einrichten“.
+- YouTube Shorts: ab dem Paket 21.12.2026 automatisch über denselben Weg (`youtube` in `platforms`, Feld `youtube` in post.json). Eigener Google-Zugang (OAuth-App „In Produktion“, Refresh-Token als GitHub-Secret), Upload öffentlich, KI-Kennzeichnung, Vorschaubild nur bei telefonbestätigtem Kanal. Einrichtung: Claude Doc „YouTube-Zugang einrichten“. Zugang am 17.12.2026 eingetragen und per stats.yml-Lauf geprüft (Kanal und Zahlen je Video gelesen). Posts bis 20.12. ohne `youtube` in `platforms`: die lädt die Person noch selbst hoch.
 - TikTok, LinkedIn: Person lädt selbst hoch und plant die Zeiten ein (Prüfung 17.12.2026: TikTok erlaubt ungeprüften Apps nur private Posts, LinkedIn nur registrierten Firmen-Apps mit Prüfung).
 
 ## Aufbau des Repos
