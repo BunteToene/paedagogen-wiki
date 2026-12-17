@@ -138,6 +138,15 @@ def main():
             r = difflib.SequenceMatcher(None, norm(vtitle), ptitle).ratio()
             if r > best[0]:
                 best = (r, key)
+        if best[0] < 0.5:
+            # zweiter Versuch: ein Wort aus dem Ordnernamen (ohne Serienteil) steht im Titel, Datum ±3 Tage
+            for key, pday, ptitle, pid in posts:
+                if vd and pday and abs((dt.date.fromisoformat(pday) - vd).days) > 3:
+                    continue
+                words = [w for w in re.sub(r"^\d{4}-\d{2}-\d{2}-", "", pid)[len(key):].split("-") if len(w) >= 5]
+                if any(w in norm(vtitle) for w in words):
+                    best = (0.5, key)
+                    break
         if best[0] >= 0.5:
             plan.append((vid, best[1], vtitle))
         else:
