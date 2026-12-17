@@ -89,7 +89,29 @@ def main():
                     filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=10)
     rows = [r for r in (d or {}).get("rows", []) if r[1] >= 5]
     print("Häufige Suchwörter (ab 5 Aufrufen): " + (", ".join(f"„{r[0]}“ {r[1]}" for r in rows) or f"keine ({err or 'zu wenig Daten'})"))
+    channel_setup(auth)
     return 0
+
+
+def channel_setup(auth):
+    """Nur lesen: Kanal-Einstellungen und Playlists, alles davon ist auf YouTube ohnehin öffentlich."""
+    ch, err = get(f"{API}/channels", auth, part="brandingSettings,status,snippet", mine="true")
+    if err or not ch.get("items"):
+        print(f"\nKanal-Einstellungen: nicht lesbar ({err})")
+        return
+    it = ch["items"][0]
+    b = it.get("brandingSettings", {}).get("channel", {})
+    print("\nKanal-Einstellungen:")
+    print(f"  Beschreibung: {len(b.get('description') or it['snippet'].get('description') or '')} Zeichen")
+    print(f"  Schlagwörter: {b.get('keywords') or '(keine)'}")
+    print(f"  Land: {b.get('country') or '(nicht gesetzt)'}, Sprache: {b.get('defaultLanguage') or '(nicht gesetzt)'}")
+    print(f"  Kanaltrailer: {'ja' if b.get('unsubscribedTrailer') else 'nein'}")
+    print(f"  Kanal für Kinder: {it.get('status', {}).get('madeForKids')}, eigener Kanalname/URL: {it['snippet'].get('customUrl')}")
+    pls, err = get(f"{API}/playlists", auth, part="snippet,contentDetails,status", mine="true", maxResults=50)
+    items = (pls or {}).get("items", [])
+    print(f"  Playlists: {len(items)}" + ("" if items else f" ({err or 'keine'})"))
+    for pl in items:
+        print(f"    {pl['snippet']['title']} | {pl['contentDetails']['itemCount']} Videos | {pl['status']['privacyStatus']} | id {pl['id']}")
 
 
 if __name__ == "__main__":
