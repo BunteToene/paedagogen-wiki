@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-27T08:00:00+00:00",
+ "uhrzeit": "09:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#D81F4C",
+ "suchwort": "Wutanfall Kind",
+ "teil2": false,
+ "hook_varianten": [
+  "Wutanfall heißt: Kind ist verwöhnt?",
+  "Mythos: Wutanfall gleich verwöhnt",
+  "Wut gehört zur Entwicklung",
+  "Nicht bestrafen, sondern begleiten",
+  "Mythos oder Fakt: Wutanfall"
+ ],
+ "cover_text": "Sind Kinder mit WUTANFALL verwöhnt?",
+ "kid": {
+  "style": "short",
+  "hair": "#D9A441",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#72B52B",
+  "top2": "#5E9A22"
+ },
+ "design": {
+  "series": "Mythos oder Fakt",
+  "scenes": [
+   [
+    "Wutanfall heißt: Kind ist verwöhnt?",
+    "Mythos oder Fakt?"
+   ],
+   [
+    "Mythos",
+    "Wutanfall heißt verwöhnt? Meist nicht."
+   ],
+   [
+    "Fakt",
+    "Das Gehirn lernt Gefühle erst zu steuern."
+   ],
+   [
+    "Tipp",
+    "Ruhig bleiben und Gefühle benennen."
+   ],
+   [
+    "Was hilft bei euch?",
+    "Schreib es in die Kommentare."
+   ]
+  ]
+ },
+ "caption": "Wutanfall beim Kind: Ist es verwöhnt? Mythos oder Fakt 👇\n\nMeist nicht. Wutanfälle gehören zur Entwicklung, weil das Gehirn erst lernt, starke Gefühle zu steuern. Was hilft: ruhig bleiben, in der Nähe bleiben und das Gefühl benennen („Du bist richtig wütend“). Begleiten hilft mehr als Strafe.\n\n💬 Was hilft deinem Kind bei Wut? Schreib es in die Kommentare.\n📌 Speichern für den nächsten Wutanfall.\n➡️ Schick es an Eltern, die sich das anhören müssen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#wutanfall #trotzphase #kleinkind #mythosoderfakt #elternsein",
+ "first_comment": "Ehrlich gesagt: Ruhig bleiben ist im Wutanfall das Schwerste. Ein tiefer Atemzug vor dem ersten Satz hilft vielen Erwachsenen. 🌬️👇",
+ "youtube": {
+  "title": "Wutanfall beim Kind: Ist es verwöhnt? Der Mythos-Check #shorts",
+  "description": "Wutanfall beim Kind: Heißt das, das Kind ist verwöhnt? Mythos oder Fakt?\n\nMeist nicht. Das Gehirn lernt erst, Gefühle zu steuern. Was hilft: ruhig bleiben und Gefühle benennen. Begleiten hilft mehr als Strafe.\n\nWas hilft bei euch? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#wutanfall #trotzphase #mythosoderfakt #pädagogik #erzieher #shorts",
+  "tags": [
+   "Wutanfall Kind",
+   "Wutanfall Kleinkind",
+   "Trotzphase",
+   "Kind verwöhnt",
+   "Mythos oder Fakt",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Ehrlich gesagt: Ruhig bleiben ist im Wutanfall das Schwerste. Ein tiefer Atemzug vor dem ersten Satz hilft vielen Erwachsenen. 🌬️👇"
+ },
+ "tiktok": "Wutanfall heißt: Kind ist verwöhnt? 🌬️ Mythos oder Fakt? Was hilft bei euch? #wutanfall #trotzphase #kleinkind #mythosoderfakt #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Wutanfall heißt: Kind ist verwöhnt?",
+   "Mythos oder Fakt?"
+  ],
+  "bar": [
+   "Wutanfall Kind",
+   "Mythos oder Fakt · Folge 7"
+  ],
+  "promise": [
+   "Wut gehört<br>zur Entwicklung.",
+   "Der Check:"
+  ],
+  "items": [
+   [
+    "Wutanfall heißt verwöhnt? Meist nicht.",
+    "Mythos"
+   ],
+   [
+    "Das Gehirn lernt Gefühle erst zu steuern.",
+    "Fakt"
+   ],
+   [
+    "Ruhig bleiben und Gefühle benennen.",
+    "Tipp"
+   ]
+  ],
+  "why": "Begleiten hilft mehr als Strafe.",
+  "end": [
+   "Was hilft bei euch?",
+   "Schreib es in die Kommentare."
+  ],
+  "say": [
+   "Viele denken, ein Wutanfall heißt: Das Kind ist verwöhnt.",
+   "Mythos oder Fakt?",
+   "Der Check:",
+   "Eins. Verwöhnt ist es deshalb meist nicht.",
+   "Zwei. Das Gehirn lernt Gefühle erst zu steuern.",
+   "Drei. Ruhig bleiben und Gefühle benennen.",
+   "Begleiten hilft mehr als Strafe.",
+   "Was hilft bei euch?"
+  ],
+  "keys": [
+   null,
+   "Mythos",
+   null,
+   "Verwöhnt",
+   "Gehirn",
+   "Ruhig",
+   "Begleiten",
+   null
+  ],
+  "melodie": [
+   "verbunden",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-24T12:00:00+00:00",
+ "uhrzeit": "13:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#F6A620",
+ "suchwort": "Dankbarkeit Kinder",
+ "teil2": false,
+ "hook_varianten": [
+  "Muss dein Kind Danke sagen?",
+  "Dankbarkeit bei Kindern braucht Zeit",
+  "Was sagt man? Besser so",
+  "Nicht erzwingen, sondern vorleben",
+  "3 Wege zu echter Dankbarkeit"
+ ],
+ "cover_text": "Muss dein Kind DANKE sagen?",
+ "kid": {
+  "style": "short",
+  "hair": "#2E2320",
+  "skin": "#8D5A3B",
+  "skinSh": "#744629",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#D81F4C",
+  "top2": "#B5183F"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Muss dein Kind Danke sagen?",
+    "Wiki-Wort: Dankbarkeit"
+   ],
+   [
+    "Vorbild",
+    "Selbst Danke sagen, als Vorbild."
+   ],
+   [
+    "Benennen",
+    "Gefühle benennen: Du freust dich."
+   ],
+   [
+    "Geduld",
+    "Das Danke nicht erzwingen."
+   ],
+   [
+    "Besteht ihr auf das Danke?",
+    "Antworte mit Ja oder Nein."
+   ]
+  ]
+ },
+ "caption": "Dankbarkeit bei Kindern: Muss es Danke sagen? 👇\n\nDankbarkeit wächst mit der Zeit. Kinder lernen sie vor allem, wenn Große selbst Danke sagen und Gefühle benennen („Du freust dich richtig“). Ein erzwungenes Danke ist nur ein Wort, echte Dankbarkeit ist ein Gefühl.\n\n💬 Besteht ihr auf das Danke? Antworte mit Ja oder Nein.\n📌 Speichern für die Bescherung.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#dankbarkeit #kinder #weihnachten #elternsein #kita",
+ "first_comment": "Kleiner Tipp für heute Abend: Statt „Was sagt man?“ einfach selbst sagen: „Danke, Oma, das ist schön.“ Kinder machen nach, was sie sehen. 🎁👇",
+ "youtube": {
+  "title": "Muss dein Kind Danke sagen? Dankbarkeit bei Kindern erklärt #shorts",
+  "description": "Dankbarkeit bei Kindern braucht Zeit, auch beim Geschenke auspacken.\n\nDas hilft: selbst Danke sagen als Vorbild, Gefühle benennen (Du freust dich) und das Danke nicht erzwingen. So wird aus einem Wort ein echtes Gefühl.\n\nBesteht ihr auf das Danke? Schreib Ja oder Nein in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#dankbarkeit #kinder #weihnachten #pädagogik #erzieher #shorts",
+  "tags": [
+   "Dankbarkeit Kinder",
+   "Kind Danke sagen",
+   "Höflichkeit Kinder",
+   "Weihnachten Geschenke Kind",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Kleiner Tipp für heute Abend: Statt „Was sagt man?“ einfach selbst sagen: „Danke, Oma, das ist schön.“ Kinder machen nach, was sie sehen. 🎁👇"
+ },
+ "tiktok": "Muss dein Kind Danke sagen? 🎁 Dankbarkeit bei Kindern wächst mit. Besteht ihr auf das Danke? #dankbarkeit #kinder #weihnachten #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Muss dein Kind Danke sagen?",
+   "Wiki-Wort: Dankbarkeit"
+  ],
+  "bar": [
+   "Dankbarkeit Kinder",
+   "Wiki-Wort Nr. 12"
+  ],
+  "promise": [
+   "Dankbarkeit<br>wächst mit.",
+   "Was hilft:"
+  ],
+  "items": [
+   [
+    "Selbst Danke sagen, als Vorbild.",
+    "Vorbild"
+   ],
+   [
+    "Gefühle benennen: Du freust dich.",
+    "Benennen"
+   ],
+   [
+    "Das Danke nicht erzwingen.",
+    "Geduld"
+   ]
+  ],
+  "why": "Aus einem Wort wird ein echtes Gefühl.",
+  "end": [
+   "Besteht ihr auf das Danke?",
+   "Antworte mit Ja oder Nein."
+  ],
+  "say": [
+   "Dankbarkeit bei Kindern braucht Zeit, auch beim Geschenke auspacken.",
+   "Unser Wikiwort.",
+   "Was dabei hilft:",
+   "Eins. Selbst Danke sagen, als Vorbild.",
+   "Zwei. Gefühle benennen: Du freust dich.",
+   "Drei. Das Danke nicht erzwingen.",
+   "So wird aus einem Wort ein echtes Gefühl.",
+   "Besteht ihr auf das Danke?"
+  ],
+  "keys": [
+   null,
+   "Wikiwort",
+   null,
+   "Vorbild",
+   "freust",
+   "erzwingen",
+   "Gefühl",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

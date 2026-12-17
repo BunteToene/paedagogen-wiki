@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-22T12:00:00+00:00",
+ "uhrzeit": "13:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#C94B8F",
+ "suchwort": "Kind will nicht umarmen",
+ "teil2": false,
+ "hook_varianten": [
+  "Muss dein Kind Oma umarmen?",
+  "Kind will nicht umarmen: Das ist okay",
+  "Nähe darf freiwillig sein",
+  "Nicht drücken, sondern winken",
+  "3 Tipps für den Weihnachtsbesuch"
+ ],
+ "cover_text": "Muss dein Kind Oma UMARMEN?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#5A3A22",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Eltern fragen",
+  "scenes": [
+   [
+    "Muss dein Kind Oma umarmen?",
+    "Gerade an Weihnachten."
+   ],
+   [
+    "Alternative",
+    "Winken oder abklatschen anbieten."
+   ],
+   [
+    "Vorbereiten",
+    "Vorher mit Oma reden."
+   ],
+   [
+    "Kein Druck",
+    "Nicht überreden, auch nicht liebevoll."
+   ],
+   [
+    "Mehr Tipps für Eltern?",
+    "Folg uns für mehr Kita-Wissen!"
+   ]
+  ]
+ },
+ "caption": "Kind will nicht umarmen: Muss es Oma drücken? 👇\n\nNein. Nähe darf freiwillig sein, auch an Weihnachten. Biete eine andere Begrüßung an, zum Beispiel Winken oder Abklatschen, und sprich vorher mit Oma und Opa. So lernt dein Kind: Mein Körper gehört mir.\n\n💬 Wie begrüßt dein Kind die Großeltern? Schreib es in die Kommentare.\n📌 Speichern für den Familienbesuch.\n➡️ Schick es an Eltern, die das kennen.\n👉 Folg uns für mehr Kita-Wissen\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kindgrenzen #weihnachten #elternsein #kleinkind #kita",
+ "first_comment": "Tipp für Oma und Opa: Auf Augenhöhe gehen und das Kind selbst entscheiden lassen, ob es näher kommt. Oft kommt die Umarmung dann von allein. 🤗👇",
+ "youtube": {
+  "title": "Kind will Oma nicht umarmen? Das solltest du wissen #shorts",
+  "description": "Kind will nicht umarmen: Muss es Oma an Weihnachten drücken?\n\nNähe darf freiwillig sein. Das hilft: Winken oder Abklatschen anbieten, vorher mit Oma reden und nicht überreden, auch nicht liebevoll. So lernt dein Kind: Mein Körper gehört mir.\n\nWie begrüßt dein Kind die Großeltern? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#kindgrenzen #weihnachten #elternsein #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind will nicht umarmen",
+   "Kind Oma umarmen",
+   "Grenzen Kind",
+   "Weihnachten Familie Kind",
+   "Eltern fragen",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Tipp für Oma und Opa: Auf Augenhöhe gehen und das Kind selbst entscheiden lassen, ob es näher kommt. Oft kommt die Umarmung dann von allein. 🤗👇"
+ },
+ "tiktok": "Muss dein Kind Oma umarmen? 🤗 Nähe darf freiwillig sein, gerade an Weihnachten. Folg uns für mehr Kita-Wissen! #kindgrenzen #weihnachten #elternsein #kleinkind #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Muss dein Kind Oma umarmen?",
+   "Gerade an Weihnachten."
+  ],
+  "bar": [
+   "Kind will nicht umarmen",
+   "Eltern fragen · Folge 6"
+  ],
+  "promise": [
+   "Nähe darf<br>freiwillig sein.",
+   "Was hilft:"
+  ],
+  "items": [
+   [
+    "Winken oder abklatschen anbieten.",
+    "Alternative"
+   ],
+   [
+    "Vorher mit Oma reden.",
+    "Vorbereiten"
+   ],
+   [
+    "Nicht überreden, auch nicht liebevoll.",
+    "Kein Druck"
+   ]
+  ],
+  "why": "So lernt es: Mein Körper gehört mir.",
+  "end": [
+   "Mehr Tipps für Eltern?",
+   "Folg uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Wenn dein Kind nicht umarmen will, ist das okay.",
+   "Gerade an Weihnachten.",
+   "Was dabei hilft:",
+   "Eins. Winken oder abklatschen anbieten.",
+   "Zwei. Vorher mit Oma reden.",
+   "Drei. Nicht überreden, auch nicht liebevoll.",
+   "So lernt es: Mein Körper gehört mir.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Weihnachten",
+   null,
+   "Winken",
+   "Oma",
+   "überreden",
+   "Körper",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

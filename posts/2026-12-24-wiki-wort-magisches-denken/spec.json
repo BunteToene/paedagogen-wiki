@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-24T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#1B2550",
+ "suchwort": "Magisches Denken Kinder",
+ "teil2": false,
+ "hook_varianten": [
+  "Glaubt dein Kind ans Christkind?",
+  "Magisches Denken bei Kindern",
+  "Wenn Fantasie und Wirklichkeit sich mischen",
+  "Nicht lügen, sondern zurückfragen",
+  "Wann endet der Zauber?"
+ ],
+ "cover_text": "Glaubt dein Kind ans CHRISTKIND?",
+ "kid": {
+  "style": "curly",
+  "hair": "#1E1A1A",
+  "skin": "#D9A274",
+  "skinSh": "#BF8659",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": true,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Glaubt dein Kind ans Christkind?",
+    "Wiki-Wort: Magisches Denken"
+   ],
+   [
+    "Normal",
+    "Ganz normal im Kita-Alter."
+   ],
+   [
+    "Verstehen",
+    "Fantasie hilft beim Verstehen."
+   ],
+   [
+    "Ehrlich",
+    "Fragen ehrlich und liebevoll beantworten."
+   ],
+   [
+    "Wie geht ihr mit der Frage um?",
+    "Schreib es in die Kommentare."
+   ]
+  ]
+ },
+ "caption": "Magisches Denken bei Kindern: Glaubt dein Kind ans Christkind? 👇\n\nIm Kita-Alter mischen sich Fantasie und Wirklichkeit, das nennt man magisches Denken. Es ist ganz normal und hilft Kindern, die Welt zu verstehen. Fragen ehrlich und liebevoll beantworten, wann der Zauber endet, bestimmt meist das Kind selbst.\n\n💬 Wie geht ihr mit der Frage nach dem Christkind um? Schreib es in die Kommentare.\n📌 Speichern für die nächste große Frage.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#christkind #magischesdenken #kinder #weihnachten #elternsein",
+ "first_comment": "Eine sanfte Antwort auf „Gibt es das Christkind wirklich?“ ist die Gegenfrage: „Was glaubst du denn?“ So bestimmt dein Kind das Tempo. ✨👇",
+ "youtube": {
+  "title": "Magisches Denken: Glaubt dein Kind ans Christkind? #shorts",
+  "description": "Magisches Denken bei Kindern: Wenn dein Kind ans Christkind glaubt.\n\nDas heißt: Es ist ganz normal, Fantasie hilft beim Verstehen der Welt, und Fragen dürfen ehrlich und liebevoll beantwortet werden. Wann der Zauber endet, bestimmt meist das Kind.\n\nWie geht ihr mit der Frage um? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#christkind #magischesdenken #kinder #pädagogik #erzieher #shorts",
+  "tags": [
+   "Magisches Denken Kinder",
+   "Christkind Kinder",
+   "Glaube Weihnachtsmann",
+   "Fantasie Kinder",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Eine sanfte Antwort auf „Gibt es das Christkind wirklich?“ ist die Gegenfrage: „Was glaubst du denn?“ So bestimmt dein Kind das Tempo. ✨👇"
+ },
+ "tiktok": "Glaubt dein Kind ans Christkind? ✨ Das nennt man magisches Denken. Wie geht ihr mit der Frage um? #christkind #magischesdenken #kinder #weihnachten #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Glaubt dein Kind ans Christkind?",
+   "Wiki-Wort: Magisches Denken"
+  ],
+  "bar": [
+   "Magisches Denken Kinder",
+   "Wiki-Wort Nr. 13"
+  ],
+  "promise": [
+   "Fantasie und<br>Wirklichkeit mischen sich.",
+   "Das heißt:"
+  ],
+  "items": [
+   [
+    "Ganz normal im Kita-Alter.",
+    "Normal"
+   ],
+   [
+    "Fantasie hilft beim Verstehen.",
+    "Verstehen"
+   ],
+   [
+    "Fragen ehrlich und liebevoll beantworten.",
+    "Ehrlich"
+   ]
+  ],
+  "why": "Wann der Zauber endet, bestimmt meist das Kind.",
+  "end": [
+   "Wie geht ihr mit der Frage um?",
+   "Schreib es in die Kommentare."
+  ],
+  "say": [
+   "Wenn dein Kind ans Christkind glaubt, ist das magisches Denken.",
+   "Unser Wikiwort.",
+   "Das heißt:",
+   "Eins. Das ist ganz normal.",
+   "Zwei. Fantasie hilft beim Verstehen.",
+   "Drei. Fragen ehrlich und liebevoll beantworten.",
+   "Wann der Zauber endet, bestimmt meist das Kind.",
+   "Wie geht ihr mit der Frage um?"
+  ],
+  "keys": [
+   null,
+   "Wikiwort",
+   null,
+   "normal",
+   "Fantasie",
+   "ehrlich",
+   "Zauber",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

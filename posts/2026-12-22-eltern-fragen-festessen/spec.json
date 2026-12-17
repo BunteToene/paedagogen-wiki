@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-22T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#F6A620",
+ "suchwort": "Kind isst nicht",
+ "teil2": false,
+ "hook_varianten": [
+  "Kind isst beim Festessen nichts?",
+  "Wenn dein Kind an Weihnachten nicht isst",
+  "Kein Probierzwang am Festtag",
+  "Nicht drängen, sondern Bekanntes anbieten",
+  "3 Tipps für entspanntes Festessen"
+ ],
+ "cover_text": "Kind isst beim Fest NICHTS?",
+ "kid": {
+  "style": "short",
+  "hair": "#1E1A1A",
+  "skin": "#D9A274",
+  "skinSh": "#BF8659",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#7FA7D9",
+  "top2": "#6A92C6"
+ },
+ "design": {
+  "series": "Eltern fragen",
+  "scenes": [
+   [
+    "Kind isst beim Festessen nichts?",
+    "Bleib ruhig."
+   ],
+   [
+    "Bekanntes",
+    "Etwas Bekanntes auf den Tisch stellen."
+   ],
+   [
+    "Kein Zwang",
+    "Kleine Portionen, ohne Probierzwang."
+   ],
+   [
+    "Pausen",
+    "Pausen vom Tisch erlauben."
+   ],
+   [
+    "Was isst dein Kind am liebsten?",
+    "Schreib es in die Kommentare."
+   ]
+  ]
+ },
+ "caption": "Kind isst nicht beim Festessen? Bleib ruhig 👇\n\nNeue Gerichte, viele Menschen, viel Trubel: Da essen viele Kinder kaum etwas. Stell etwas Bekanntes dazu, gib kleine Portionen ohne Probierzwang und erlaube Pausen vom Tisch. Ein Tag mit wenig Hunger ist bei Kindern oft normal.\n\n💬 Was isst dein Kind an Weihnachten am liebsten? Schreib es in die Kommentare.\n📌 Speichern für die Feiertage.\n➡️ Schick es an Eltern mit Festessen-Stress.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kindisstnicht #weihnachten #kleinkind #elternsein #kita",
+ "first_comment": "Gut zu wissen: Wenn du dir wegen des Essens länger Sorgen machst, frag in der Kinderarztpraxis nach. Für die Feiertage gilt: Gemeinsam am Tisch sitzen zählt mehr als der leere Teller. 🍽️👇",
+ "youtube": {
+  "title": "Kind isst beim Festessen nichts? Darum ist das oft normal #shorts",
+  "description": "Kind isst nicht beim Festessen? Bleib ruhig.\n\nNeue Gerichte und viel Trubel verderben vielen Kindern den Appetit. Das hilft: etwas Bekanntes dazustellen, kleine Portionen ohne Probierzwang und Pausen vom Tisch erlauben. Ein Tag mit wenig Hunger ist oft normal.\n\nWas isst dein Kind an Weihnachten am liebsten? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#kindisstnicht #weihnachten #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind isst nicht",
+   "Kleinkind isst nichts",
+   "Festessen mit Kindern",
+   "Weihnachten mit Kleinkind",
+   "Eltern fragen",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Gut zu wissen: Wenn du dir wegen des Essens länger Sorgen machst, frag in der Kinderarztpraxis nach. Für die Feiertage gilt: Gemeinsam am Tisch sitzen zählt mehr als der leere Teller. 🍽️👇"
+ },
+ "tiktok": "Kind isst beim Festessen nichts? 🍽️ Bleib ruhig, das hilft. Was isst dein Kind am liebsten? #kindisstnicht #weihnachten #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Kind isst beim Festessen nichts?",
+   "Bleib ruhig."
+  ],
+  "bar": [
+   "Kind isst nicht",
+   "Eltern fragen · Folge 7"
+  ],
+  "promise": [
+   "Neue Gerichte,<br>viel Trubel.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Etwas Bekanntes auf den Tisch stellen.",
+    "Bekanntes"
+   ],
+   [
+    "Kleine Portionen, ohne Probierzwang.",
+    "Kein Zwang"
+   ],
+   [
+    "Pausen vom Tisch erlauben.",
+    "Pausen"
+   ]
+  ],
+  "why": "Ein Tag mit wenig Hunger ist oft normal.",
+  "end": [
+   "Was isst dein Kind am liebsten?",
+   "Schreib es in die Kommentare."
+  ],
+  "say": [
+   "Wenn dein Kind beim Festessen nicht isst, bleib ruhig.",
+   "Neue Gerichte, viel Trubel.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Etwas Bekanntes auf den Tisch stellen.",
+   "Zwei. Kleine Portionen, ohne Probierzwang.",
+   "Drei. Pausen vom Tisch erlauben.",
+   "Ein Tag mit wenig Hunger ist oft normal.",
+   "Was isst dein Kind am liebsten?"
+  ],
+  "keys": [
+   null,
+   "Trubel",
+   null,
+   "Bekanntes",
+   "Probierzwang",
+   "Pausen",
+   "normal",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

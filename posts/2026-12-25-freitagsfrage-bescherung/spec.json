@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-25T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#D81F4C",
+ "suchwort": "Bescherung mit Kindern",
+ "teil2": false,
+ "hook_varianten": [
+  "Alles auf einmal auspacken?",
+  "Bescherung mit Kindern: Wie macht ihr das?",
+  "Großer Trubel oder mit Pausen?",
+  "Nicht alles auf einmal, sondern nacheinander?",
+  "Freitagsfrage: Bescherung"
+ ],
+ "cover_text": "Darf dein Kind alles auf EINMAL auspacken?",
+ "kid": {
+  "style": "short",
+  "hair": "#6B4226",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#00A3C4",
+  "top2": "#008CA8"
+ },
+ "design": {
+  "series": "Freitagsfrage",
+  "scenes": [
+   [
+    "Darf dein Kind alles auf einmal auspacken?",
+    "Freitagsfrage"
+   ],
+   [
+    "1",
+    "Alles auf einmal, großer Trubel."
+   ],
+   [
+    "2",
+    "Eins nach dem anderen, mit Pausen."
+   ],
+   [
+    "3",
+    "Ein Teil heute, der Rest später."
+   ],
+   [
+    "Und bei euch?",
+    "Schreib 1, 2 oder 3."
+   ]
+  ]
+ },
+ "caption": "Bescherung mit Kindern: alles auf einmal oder nacheinander? 👇\n\nUnsere Freitagsfrage an euch: Wie läuft die Bescherung bei euch? 1 = alles auf einmal, großer Trubel. 2 = eins nach dem anderen, mit Pausen. 3 = ein Teil heute, der Rest später. Es gibt kein Richtig, Hauptsache, alle haben Freude.\n\n💬 Und bei euch? Schreib 1, 2 oder 3.\n📌 Speichern für nächstes Jahr.\n➡️ Schick es an Familien, die anders feiern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#freitagsfrage #bescherung #weihnachtenmitkindern #elternsein #kita",
+ "first_comment": "Wir sind gespannt: Hat sich bei euch mit Kindern etwas an der Bescherung verändert? 🎁👇",
+ "youtube": {
+  "title": "Bescherung mit Kindern: Alles auf einmal oder nacheinander? Stimm ab #shorts",
+  "description": "Bescherung mit Kindern: alles auf einmal oder nacheinander? Unsere Freitagsfrage.\n\n1 = alles auf einmal. 2 = eins nach dem anderen, mit Pausen. 3 = ein Teil heute, der Rest später. Es gibt kein Richtig, Hauptsache, alle haben Freude.\n\nUnd bei euch? Schreib 1, 2 oder 3 in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#freitagsfrage #bescherung #weihnachtenmitkindern #pädagogik #erzieher #shorts",
+  "tags": [
+   "Bescherung mit Kindern",
+   "Geschenke auspacken Kinder",
+   "Weihnachten mit Kindern",
+   "Freitagsfrage",
+   "Familie Weihnachten",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Wir sind gespannt: Hat sich bei euch mit Kindern etwas an der Bescherung verändert? 🎁👇"
+ },
+ "tiktok": "Bescherung mit Kindern 🎁 Alles auf einmal oder nacheinander? Schreib 1, 2 oder 3! #freitagsfrage #bescherung #weihnachtenmitkindern #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Darf dein Kind alles auf einmal auspacken?",
+   "Freitagsfrage"
+  ],
+  "bar": [
+   "Bescherung mit Kindern",
+   "Freitagsfrage Nr. 5"
+  ],
+  "promise": [
+   "Jede Familie<br>macht es anders.",
+   "Stimm ab:"
+  ],
+  "items": [
+   [
+    "Alles auf einmal, großer Trubel.",
+    "1"
+   ],
+   [
+    "Eins nach dem anderen, mit Pausen.",
+    "2"
+   ],
+   [
+    "Ein Teil heute, der Rest später.",
+    "3"
+   ]
+  ],
+  "why": "Es gibt kein Richtig. Hauptsache, alle haben Freude.",
+  "end": [
+   "Und bei euch?",
+   "Schreib 1, 2 oder 3."
+  ],
+  "say": [
+   "Bescherung mit Kindern: alles auf einmal oder nacheinander?",
+   "Unsere Freitagsfrage.",
+   "Drei Möglichkeiten:",
+   "Eins. Alles auf einmal.",
+   "Zwei. Eins nach dem anderen, mit Pausen.",
+   "Drei. Ein Teil heute, der Rest später.",
+   "Hauptsache, alle haben Freude.",
+   "Und bei euch? Schreib eins, zwei oder drei."
+  ],
+  "keys": [
+   null,
+   "Freitagsfrage",
+   null,
+   "einmal",
+   "Pausen",
+   "später",
+   "Freude",
+   null
+  ],
+  "melodie": [
+   "verbunden",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "verbunden"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

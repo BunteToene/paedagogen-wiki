@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-26T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#1B2550",
+ "suchwort": "Schlaflied",
+ "teil2": false,
+ "hook_varianten": [
+  "Singst du deinem Kind schief vor?",
+  "Schlaflied: Schief ist okay",
+  "Deine Stimme zählt mehr als der Ton",
+  "Nicht schön, sondern vertraut",
+  "3 Gründe, trotzdem zu singen"
+ ],
+ "cover_text": "Singst du deinem Kind SCHIEF vor?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#1E1A1A",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": true,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Musik-Idee",
+  "scenes": [
+   [
+    "Singst du deinem Kind schief vor?",
+    "Mach weiter so."
+   ],
+   [
+    "Vertraut",
+    "Dein Kind kennt deine Stimme am besten."
+   ],
+   [
+    "Summen",
+    "Summen reicht völlig."
+   ],
+   [
+    "Ritual",
+    "Jeden Abend dasselbe Lied."
+   ],
+   [
+    "Mehr Musik-Ideen?",
+    "Folg uns für mehr Kita-Wissen!"
+   ]
+  ]
+ },
+ "caption": "Schlaflied: Darf ich schief singen? 👇\n\nJa. Ein Schlaflied darf ruhig schief sein. Dein Kind kennt deine Stimme am besten, Summen reicht völlig, und wenn jeden Abend dasselbe Lied kommt, wird es zum Ritual. Beim Schlaflied zählt Nähe, nicht der Ton.\n\n💬 Welches Schlaflied singst du? Schreib es in die Kommentare.\n📌 Speichern für heute Abend.\n➡️ Schick es an Eltern, die sich nicht trauen.\n👉 Folg uns für mehr Kita-Wissen\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#schlaflied #einschlafen #baby #kleinkind #elternsein",
+ "first_comment": "Kein Lied im Kopf? Einfach die Melodie von „Weißt du, wie viel Sternlein stehen“ summen oder eigene Worte über den Tag erfinden. 🌙👇",
+ "youtube": {
+  "title": "Schlaflied: Darf ich schief singen? Ja, und darum #shorts",
+  "description": "Schlaflied: Ein Schlaflied darf ruhig schief sein.\n\nDarum klappt es: Dein Kind kennt deine Stimme am besten, Summen reicht völlig, und jeden Abend dasselbe Lied wird zum Ritual. Beim Schlaflied zählt Nähe, nicht der Ton.\n\nWelches Schlaflied singst du? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#schlaflied #einschlafen #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Schlaflied",
+   "Schlaflied Baby",
+   "Einschlafen Kleinkind",
+   "Singen mit Kindern",
+   "Musik-Idee",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Kein Lied im Kopf? Einfach die Melodie von „Weißt du, wie viel Sternlein stehen“ summen oder eigene Worte über den Tag erfinden. 🌙👇"
+ },
+ "tiktok": "Singst du deinem Kind schief vor? 🌙 Ein Schlaflied darf ruhig schief sein. Folg uns für mehr Kita-Wissen! #schlaflied #einschlafen #baby #kleinkind #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Singst du deinem Kind schief vor?",
+   "Mach weiter so."
+  ],
+  "bar": [
+   "Schlaflied",
+   "Musik-Idee Nr. 8"
+  ],
+  "promise": [
+   "Deine Stimme<br>zählt mehr.",
+   "Darum klappt es:"
+  ],
+  "items": [
+   [
+    "Dein Kind kennt deine Stimme am besten.",
+    "Vertraut"
+   ],
+   [
+    "Summen reicht völlig.",
+    "Summen"
+   ],
+   [
+    "Jeden Abend dasselbe Lied.",
+    "Ritual"
+   ]
+  ],
+  "why": "Beim Schlaflied zählt Nähe, nicht der Ton.",
+  "end": [
+   "Mehr Musik-Ideen?",
+   "Folg uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Ein Schlaflied darf ruhig schief sein.",
+   "Das ist kein Problem.",
+   "Darum klappt das so gut:",
+   "Eins. Dein Kind kennt deine Stimme am besten.",
+   "Zwei. Summen reicht völlig.",
+   "Drei. Jeden Abend dasselbe Lied.",
+   "Beim Schlaflied zählt Nähe, nicht der Ton.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Problem",
+   null,
+   "Stimme",
+   "Summen",
+   "Abend",
+   "Nähe",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

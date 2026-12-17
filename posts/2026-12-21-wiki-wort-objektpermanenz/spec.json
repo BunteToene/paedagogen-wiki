@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-21T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#72B52B",
+ "suchwort": "Objektpermanenz",
+ "teil2": false,
+ "hook_varianten": [
+  "Warum liebt dein Kind Guck-guck?",
+  "Objektpermanenz einfach erklärt",
+  "Weg heißt nicht verschwunden",
+  "Nicht nur Spaß, sondern Lernen",
+  "Was Guck-guck mit Abschied zu tun hat"
+ ],
+ "cover_text": "Warum liebt dein Kind GUCK‑GUCK?",
+ "kid": {
+  "style": "curly",
+  "hair": "#1E1A1A",
+  "skin": "#B57A50",
+  "skinSh": "#9A623C",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#7FA7D9",
+  "top2": "#6A92C6"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Warum liebt dein Kind Guck‑guck?",
+    "Wiki-Wort: Objektpermanenz"
+   ],
+   [
+    "Verstehen",
+    "Es lernt: Was weg ist, ist noch da."
+   ],
+   [
+    "Spielen",
+    "Darum lieben Kleine Versteckspiele."
+   ],
+   [
+    "Abschied",
+    "Das hilft beim Abschied: Ich komme wieder."
+   ],
+   [
+    "Wie oft spielt ihr Guck‑guck am Tag?",
+    "Schreib eine Zahl in die Kommentare."
+   ]
+  ]
+ },
+ "caption": "Objektpermanenz: Warum dein Kind Guck-guck liebt 👇\n\nBabys und Kleinkinder lernen nach und nach: Was weg ist, ist noch da. Das nennt man Objektpermanenz. Darum lieben sie Versteck- und Guck-guck-Spiele, und genau das hilft später beim Abschied: Mama oder Papa kommen wieder.\n\n💬 Wie oft spielt ihr Guck-guck am Tag? Schreib eine Zahl in die Kommentare.\n📌 Speichern für den nächsten Abschied.\n➡️ Schick es an Eltern mit Baby oder Kleinkind.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#objektpermanenz #baby #kleinkind #entwicklung #elternsein",
+ "first_comment": "Spielidee: Ein Spielzeug unter einem Tuch verstecken und fragen „Wo ist es?“. Klappt schon mit den Kleinsten, das Aufdecken ist der große Moment. 🙈👇",
+ "youtube": {
+  "title": "Warum liebt dein Kind Guck-guck? Objektpermanenz einfach erklärt #shorts",
+  "description": "Objektpermanenz: Wenn dein Kind Guck-guck liebt, übt es genau das.\n\nDas steckt dahinter: Was weg ist, ist noch da. Darum lieben Kleine Versteckspiele, und das hilft auch beim Abschied. Jedes Guck-guck übt Vertrauen.\n\nWie oft spielt ihr Guck-guck am Tag? Schreib eine Zahl in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#objektpermanenz #baby #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Objektpermanenz",
+   "Guck-guck Spiel",
+   "Baby Entwicklung",
+   "Versteckspiel Baby",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Spielidee: Ein Spielzeug unter einem Tuch verstecken und fragen „Wo ist es?“. Klappt schon mit den Kleinsten, das Aufdecken ist der große Moment. 🙈👇"
+ },
+ "tiktok": "Warum liebt dein Kind Guck-guck? 🙈 Das nennt man Objektpermanenz. Wie oft spielt ihr das? #objektpermanenz #baby #kleinkind #entwicklung #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Warum liebt dein Kind Guck‑guck?",
+   "Wiki-Wort: Objektpermanenz"
+  ],
+  "bar": [
+   "Objektpermanenz",
+   "Wiki-Wort Nr. 11"
+  ],
+  "promise": [
+   "Weg heißt<br>nicht verschwunden.",
+   "Das steckt dahinter:"
+  ],
+  "items": [
+   [
+    "Es lernt: Was weg ist, ist noch da.",
+    "Verstehen"
+   ],
+   [
+    "Darum lieben Kleine Versteckspiele.",
+    "Spielen"
+   ],
+   [
+    "Das hilft beim Abschied: Ich komme wieder.",
+    "Abschied"
+   ]
+  ],
+  "why": "Jedes Guck-guck übt Vertrauen.",
+  "end": [
+   "Wie oft spielt ihr Guck‑guck am Tag?",
+   "Schreib eine Zahl in die Kommentare."
+  ],
+  "say": [
+   "Wenn dein Kind Guck-guck liebt, übt es Objektpermanenz.",
+   "Ein schweres Wort, ganz einfach.",
+   "Das steckt dahinter:",
+   "Eins. Was weg ist, ist noch da.",
+   "Zwei. Darum lieben Kleine Versteckspiele.",
+   "Drei. Das hilft auch beim Abschied.",
+   "Jedes Guck-guck übt Vertrauen.",
+   "Wie oft spielt ihr das am Tag?"
+  ],
+  "keys": [
+   null,
+   "einfach",
+   null,
+   "weg",
+   "Versteckspiele",
+   "Abschied",
+   "Vertrauen",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

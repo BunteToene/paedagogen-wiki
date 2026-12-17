@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-21T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#00A3C4",
+ "suchwort": "Stress bei Kindern",
+ "teil2": true,
+ "hook_varianten": [
+  "Hat dein Kind Stress? Drei leise Zeichen",
+  "Stress bei Kindern zeigt sich leise",
+  "Teil 2: Woran du Stress erkennst",
+  "Nicht laut, sondern leise: Stress bei Kindern",
+  "3 Zeichen, die viele übersehen"
+ ],
+ "cover_text": "Hat dein Kind STRESS?",
+ "kid": {
+  "style": "short",
+  "hair": "#3B2A20",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Hat dein Kind Stress?",
+    "Drei leise Zeichen."
+   ],
+   [
+    "Klammern",
+    "Es klammert mehr als sonst."
+   ],
+   [
+    "Schlaf",
+    "Es schläft schlechter ein."
+   ],
+   [
+    "Tränen",
+    "Kleinigkeiten bringen es zum Weinen."
+   ],
+   [
+    "Was hilft deinem Kind bei Stress?",
+    "Schreib es in die Kommentare."
+   ]
+  ]
+ },
+ "caption": "Stress bei Kindern (Teil 2): Drei leise Zeichen 👇\n\nKinder sagen selten „Ich habe Stress“. Häufiger zeigt es sich leise: Sie klammern mehr, schlafen schlechter ein oder weinen schon bei Kleinigkeiten. Dann helfen Nähe und feste Abläufe mehr als viele Fragen.\n\n💬 Was hilft deinem Kind bei Stress? Schreib es in die Kommentare.\n📌 Speichern für stressige Tage.\n➡️ Schick es an Eltern oder dein Team.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#stressbeikindern #kleinkind #kita #elternsein #erzieherin",
+ "first_comment": "Gut zu wissen: Solche Zeichen kommen bei Veränderungen oft für ein paar Tage vor. Halten sie lange an oder machst du dir Sorgen, sprich mit der Kinderarztpraxis oder einer Beratungsstelle. 🤍👇",
+ "youtube": {
+  "title": "Stress bei Kindern Teil 2: Diese 3 leisen Zeichen übersehen viele #shorts",
+  "description": "Stress bei Kindern, Teil 2: Kinder sagen selten, dass sie Stress haben.\n\nAchte auf drei leise Zeichen: Es klammert mehr als sonst, es schläft schlechter ein und Kleinigkeiten bringen es zum Weinen. Dann helfen Nähe und feste Abläufe.\n\nWas hilft deinem Kind bei Stress? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#stressbeikindern #kleinkind #kita #pädagogik #erzieher #shorts",
+  "tags": [
+   "Stress bei Kindern",
+   "Stress Kleinkind Anzeichen",
+   "Kind klammert",
+   "Kind schläft schlecht",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Gut zu wissen: Solche Zeichen kommen bei Veränderungen oft für ein paar Tage vor. Halten sie lange an oder machst du dir Sorgen, sprich mit der Kinderarztpraxis oder einer Beratungsstelle. 🤍👇"
+ },
+ "tiktok": "Stress bei Kindern, Teil 2 🤍 Drei leise Zeichen, die viele übersehen. Was hilft deinem Kind? #stressbeikindern #kleinkind #kita #elternsein #erzieherin",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Hat dein Kind Stress?",
+   "Drei leise Zeichen."
+  ],
+  "bar": [
+   "Stress bei Kindern · Teil 2",
+   "Wiki-Wort Nr. 10"
+  ],
+  "promise": [
+   "Kinder sagen selten:<br>Ich habe Stress.",
+   "Darauf achten:"
+  ],
+  "items": [
+   [
+    "Es klammert mehr als sonst.",
+    "Klammern"
+   ],
+   [
+    "Es schläft schlechter ein.",
+    "Schlaf"
+   ],
+   [
+    "Kleinigkeiten bringen es zum Weinen.",
+    "Tränen"
+   ]
+  ],
+  "why": "Dann helfen Nähe und feste Abläufe.",
+  "end": [
+   "Was hilft deinem Kind bei Stress?",
+   "Schreib es in die Kommentare."
+  ],
+  "say": [
+   "Stress bei Kindern zeigt sich oft leise.",
+   "Hier kommt Teil zwei.",
+   "Darauf kannst du achten:",
+   "Eins. Es klammert mehr.",
+   "Zwei. Es schläft schlechter ein.",
+   "Drei. Kleinigkeiten bringen es zum Weinen.",
+   "Dann helfen Nähe und feste Abläufe.",
+   "Was hilft deinem Kind bei Stress?"
+  ],
+  "keys": [
+   null,
+   "Teil",
+   null,
+   "klammert",
+   "schlechter",
+   "Weinen",
+   "Nähe",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

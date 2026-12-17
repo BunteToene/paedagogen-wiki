@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-25T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#72B52B",
+ "suchwort": "Spielzeugrotation",
+ "teil2": false,
+ "hook_varianten": [
+  "Kind spielt mit nichts lange?",
+  "Spielzeugrotation nach Weihnachten",
+  "Weniger Spielzeug, mehr Spiel",
+  "Nicht mehr kaufen, sondern tauschen",
+  "3 Schritte zur Spielzeugrotation"
+ ],
+ "cover_text": "Kind spielt mit NICHTS lange?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#3B2A20",
+  "skin": "#B57A50",
+  "skinSh": "#9A623C",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#C94B8F",
+  "top2": "#A83C76"
+ },
+ "design": {
+  "series": "Alltags-Tipp",
+  "scenes": [
+   [
+    "Kind spielt mit nichts lange?",
+    "Gerade nach Weihnachten."
+   ],
+   [
+    "Wegräumen",
+    "Einen Teil des Spielzeugs wegräumen."
+   ],
+   [
+    "Tauschen",
+    "Nach ein paar Wochen tauschen."
+   ],
+   [
+    "Lieblinge",
+    "Lieblingsstücke bleiben immer da."
+   ],
+   [
+    "Mehr Alltagstipps?",
+    "Folg uns für mehr Kita-Wissen!"
+   ]
+  ]
+ },
+ "caption": "Spielzeugrotation: Wenn dein Kind mit nichts lange spielt 👇\n\nNach Weihnachten ist das Kinderzimmer oft voll und das Spiel unruhig. Spielzeug-Rotation hilft: einen Teil wegräumen, nach ein paar Wochen tauschen, Lieblingsstücke bleiben immer da. Weniger Auswahl macht das Spiel oft ruhiger.\n\n💬 Macht ihr schon Spielzeug-Rotation? Antworte mit Ja oder Nein.\n📌 Speichern für das Aufräumen nach den Feiertagen.\n➡️ Schick es an Eltern mit vollem Kinderzimmer.\n👉 Folg uns für mehr Kita-Wissen\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#spielzeugrotation #kleinkind #kinderzimmer #elternsein #kita",
+ "first_comment": "Praxis-Tipp: Das weggeräumte Spielzeug in durchsichtige Kisten packen und außer Sichtweite stellen. Beim Tauschen wirkt es dann wieder wie neu. 📦👇",
+ "youtube": {
+  "title": "Spielzeugrotation: Wenn dein Kind mit nichts lange spielt #shorts",
+  "description": "Spielzeugrotation: Wenn dein Kind mit nichts lange spielt, gerade nach Weihnachten.\n\nSo geht's: einen Teil wegräumen, nach ein paar Wochen tauschen, Lieblingsstücke bleiben immer da. Weniger Auswahl macht das Spiel oft ruhiger.\n\nMacht ihr schon Spielzeugrotation? Schreib Ja oder Nein in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt.\n\n#spielzeugrotation #kinderzimmer #elternsein #pädagogik #erzieher #shorts",
+  "tags": [
+   "Spielzeug Rotation",
+   "Spielzeugrotation",
+   "zu viel Spielzeug",
+   "Kinderzimmer aufräumen",
+   "Alltags-Tipp",
+   "Elternsein",
+   "Pädagogen-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Praxis-Tipp: Das weggeräumte Spielzeug in durchsichtige Kisten packen und außer Sichtweite stellen. Beim Tauschen wirkt es dann wieder wie neu. 📦👇"
+ },
+ "tiktok": "Kind spielt mit nichts lange? 📦 Spielzeugrotation nach Weihnachten. Folg uns für mehr Kita-Wissen! #spielzeugrotation #kinderzimmer #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Kind spielt mit nichts lange?",
+   "Gerade nach Weihnachten."
+  ],
+  "bar": [
+   "Spielzeugrotation",
+   "Alltags-Tipp Nr. 4"
+  ],
+  "promise": [
+   "Weniger ist<br>oft mehr.",
+   "So geht es:"
+  ],
+  "items": [
+   [
+    "Einen Teil des Spielzeugs wegräumen.",
+    "Wegräumen"
+   ],
+   [
+    "Nach ein paar Wochen tauschen.",
+    "Tauschen"
+   ],
+   [
+    "Lieblingsstücke bleiben immer da.",
+    "Lieblinge"
+   ]
+  ],
+  "why": "Weniger Auswahl macht das Spiel oft ruhiger.",
+  "end": [
+   "Mehr Alltagstipps?",
+   "Folg uns für mehr Kita-Wissen!"
+  ],
+  "say": [
+   "Wenn dein Kind mit nichts lange spielt, hilft Spielzeugrotation.",
+   "Gerade nach Weihnachten.",
+   "Und so geht es:",
+   "Eins. Einen Teil wegräumen.",
+   "Zwei. Nach ein paar Wochen tauschen.",
+   "Drei. Lieblingsstücke bleiben immer da.",
+   "Weniger Auswahl macht das Spiel oft ruhiger.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Weihnachten",
+   null,
+   "wegräumen",
+   "tauschen",
+   "Lieblingsstücke",
+   "ruhiger",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}
