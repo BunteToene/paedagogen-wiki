@@ -13,6 +13,7 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 - `posts/<datum>-<thema>/`: `post.json` (Texte, `platforms`, `publish_at`, `approved`, `first_comment`, `status`), `spec.json` (Inhalt fürs Video), `video.mp4`, `cover.jpg`. Muster: `posts/_beispiel/`.
 - `scripts/publish.py`: postet fällige, freigegebene Posts (wartet bis zur genauen Minute, Sperre `claim` gegen Doppel-Posts, 1 Versuch für den ersten Kommentar, setzt IG-Cover und FB-Vorschaubild).
 - `scripts/stats.py` und `scripts/yt_stats.py` (`stats.yml`): holen Zahlen von Instagram, Facebook und YouTube (je Video 28 Tage: Aufrufe, Ø Wiedergabe, % angesehen, Herkunft, Suchwörter) und schreiben sie ins Log der Actions. TikTok- und LinkedIn-Zahlen kommen aus Exporten der Person.
+- `scripts/yt_setup.py` (`yt_setup.yml`, nur von Hand starten): legt Playlists je Serie an, sortiert Shorts ein und setzt Kanalbeschreibung und Schlagwörter (Person 17.12.2026). `posts/playlists.json` = Serie → Playlist.
 - `publish.yml` mit `check=1`: prüft nur die Verbindungen (Meta und YouTube), postet nichts.
 - `tools/reel2/`: Video-Werkzeug (Reel v2: Hook, Untertitel Wort für Wort, Karten, Musik). `build.py <postdir>`; Stimme über `tts_clone.py` (Klon-Modus) bzw. `tts.py`.
 - `tools/yt_thumb.py`: YouTube-Vorschaubild mit großer Frage; `kid_thumb()` mit gezeichnetem Kind (`tools/kind_cover/`).
