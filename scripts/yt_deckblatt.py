@@ -74,6 +74,12 @@ def main():
             r = requests.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=auth, timeout=60,
                               json={"snippet": {"playlistId": playlists[key], "position": 0,
                                                 "resourceId": {"kind": "youtube#video", "videoId": s["video_id"]}}})
+            if not r.ok and "manual sorting" in r.text:
+                # Playlist sortiert automatisch: ohne Platzangabe einfügen, neuestes Video steht dann meist vorn
+                r = requests.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=auth, timeout=60,
+                                  json={"snippet": {"playlistId": playlists[key],
+                                                    "resourceId": {"kind": "youtube#video", "videoId": s["video_id"]}}})
+                print(f"{name}: Playlist sortiert automatisch, ohne Platz eingefügt: {'ok' if r.ok else r.text[:150]}")
             if r.ok:
                 s["in_playlist"] = True
             print(f"{name}: Platz 1 der Playlist {'ok' if r.ok else 'Fehler ' + r.text[:150]}")
