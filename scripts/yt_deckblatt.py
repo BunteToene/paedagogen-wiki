@@ -1,0 +1,85 @@
+"""Playlist-Deckblätter (Person 18.12.2026): je Serie ein 4-s-Video, nicht gelistet, an Platz 1 der Playlist.
+
+Läuft über .github/workflows/yt_deckblatt.yml. Merkt sich erledigte Schritte in posts/_deckblaetter/status.json,
+damit ein zweiter Lauf nichts doppelt hochlädt (Upload wird nie wiederholt, wenn eine video_id existiert).
+"""
+import json
+import pathlib
+import sys
+
+import requests
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from yt_setup import SERIES  # noqa: E402
+from yt_stats import API, token  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DIR = ROOT / "posts" / "_deckblaetter"
+STATE = DIR / "status.json"
+
+
+def save(st):
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main():
+    playlists = json.loads((ROOT / "posts" / "playlists.json").read_text(encoding="utf-8"))
+    st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    auth = {"Authorization": f"Bearer {token()}"}
+    for key, (name, desc) in SERIES.items():
+        s = st.setdefault(key, {})
+        if s.get("upload_failed"):
+            print(f"{name}: früherer Upload-Fehler, nicht wiederholt (erst auf dem Kanal prüfen)")
+            continue
+        if not s.get("video_id"):
+            meta = {"snippet": {"title": f"{name}: Playlist von Pädagogen-Wiki", "description": desc,
+                                "categoryId": "27", "defaultLanguage": "de"},
+                    "status": {"privacyStatus": "unlisted", "selfDeclaredMadeForKids": False,
+                               "containsSyntheticMedia": False}}
+            mp4 = DIR / f"{key}.mp4"
+            init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos",
+                                 params={"uploadType": "resumable", "part": "snippet,status"},
+                                 headers={**auth, "Content-Type": "application/json; charset=UTF-8",
+                                          "X-Upload-Content-Type": "video/mp4",
+                                          "X-Upload-Content-Length": str(mp4.stat().st_size)},
+                                 data=json.dumps(meta), timeout=60)
+            if init.status_code >= 400:
+                print(f"{name}: Upload-Start HTTP {init.status_code} {init.text[:200]}")
+                if "quota" in init.text.lower():
+                    print("Tageskontingent erreicht, Rest beim nächsten Lauf")
+                    break
+                continue
+            try:
+                with open(mp4, "rb") as fh:
+                    up = requests.put(init.headers["Location"], data=fh, headers={**auth, "Content-Type": "video/mp4"},
+                                      timeout=300)
+                up.raise_for_status()
+                s["video_id"] = up.json()["id"]
+                print(f"{name}: hochgeladen (nicht gelistet)")
+            except Exception as e:
+                s["upload_failed"] = str(e)[:200]
+                print(f"{name}: Upload-Fehler {str(e)[:150]}")
+                save(st)
+                continue
+            save(st)
+        if not s.get("thumbnail"):
+            with open(DIR / f"{key}.jpg", "rb") as fh:
+                r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+                                  params={"videoId": s["video_id"]}, headers={**auth, "Content-Type": "image/jpeg"},
+                                  data=fh, timeout=60)
+            if r.ok:
+                s["thumbnail"] = True
+            print(f"{name}: Vorschaubild {'gesetzt' if r.ok else 'Fehler ' + r.text[:150]}")
+        if not s.get("in_playlist"):
+            r = requests.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=auth, timeout=60,
+                              json={"snippet": {"playlistId": playlists[key], "position": 0,
+                                                "resourceId": {"kind": "youtube#video", "videoId": s["video_id"]}}})
+            if r.ok:
+                s["in_playlist"] = True
+            print(f"{name}: Platz 1 der Playlist {'ok' if r.ok else 'Fehler ' + r.text[:150]}")
+        save(st)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
