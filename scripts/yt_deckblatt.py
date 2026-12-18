@@ -78,6 +78,12 @@ def main():
                 s["in_playlist"] = True
             print(f"{name}: Platz 1 der Playlist {'ok' if r.ok else 'Fehler ' + r.text[:150]}")
         save(st)
+    r = requests.get(f"{API}/playlists", params={"part": "snippet", "mine": "true", "maxResults": 50}, headers=auth, timeout=60)
+    ids = {v.get("video_id"): k for k, v in st.items()}
+    for pl in r.json().get("items", []):
+        url = pl["snippet"].get("thumbnails", {}).get("medium", {}).get("url", "")
+        shown = next((k for vid, k in ids.items() if vid and vid in url), None)
+        print(f"Titelbild {pl['snippet']['title']}: {'Deckblatt' if shown else 'anderes Video'}")
     return 0
 
 
