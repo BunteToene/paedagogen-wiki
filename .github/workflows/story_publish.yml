@@ -1,0 +1,40 @@
+name: Story veröffentlichen (einmalig, per Hand)
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Ordner unter posts/_stories"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Story senden
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          STORY_NAME: ${{ inputs.name }}
+        run: python scripts/story_publish.py "$STORY_NAME"
+      - name: Stand sichern
+        if: always()
+        run: |
+          git config user.name "paedagogen-wiki-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add posts/_stories
+          git diff --cached --quiet || (git commit -m "Story: Stand" && (git push || (git pull --rebase -q origin main && git push)))
