@@ -26,7 +26,7 @@ ws.append(["Gesamt", sum(tot.values())])
 for c in ws[ws.max_row]: c.font = Font(bold=True)
 last = fol[-1] if fol else {}
 ws.append([]); ws.append(["Follower aktuell", " · ".join(f"{k.capitalize()} {last.get(k) if last.get(k) is not None else '?'}" for k in ("instagram", "facebook", "youtube", "tiktok", "linkedin"))])
-ws.append([]); ws.append(["Hinweis", "Facebook zählt Aufrufe nur bei Reels zuverlässig. YouTube-, TikTok- und LinkedIn-Zahlen kommen aus deinen Screenshots. LinkedIn-Videos stehen als eigene Zeilen (Format „LinkedIn-Video“). Fragezeichen = noch keine Zahl."])
+ws.append([]); ws.append(["Hinweis", "Facebook zählt Aufrufe nur bei Reels zuverlässig. Instagram, Facebook und YouTube kommen aus den Schnittstellen, TikTok und LinkedIn aus deinen Exporten. LinkedIn-Videos stehen als eigene Zeilen (Format „LinkedIn-Video“). Fragezeichen = noch keine Zahl."])
 ws.column_dimensions["A"].width = 22; ws.column_dimensions["B"].width = 80
 ws = wb.create_sheet("Posts")
 cols = [("datum", "Datum"), ("uhrzeit", "Uhrzeit"), ("titel", "Titel"), ("format", "Format"), ("ig_views", "IG Aufrufe"), ("ig_reach", "IG Reichweite"),
