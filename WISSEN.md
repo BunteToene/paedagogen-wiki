@@ -18,7 +18,7 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 - `tools/reel2/`: Video-Werkzeug (Reel v2: Hook, Untertitel Wort für Wort, Karten, Musik). `build.py <postdir>`; Stimme über `tts_clone.py` (Klon-Modus) bzw. `tts.py`.
 - `tools/yt_thumb.py`: YouTube-Vorschaubild mit großer Frage; `kid_thumb()` mit gezeichnetem Kind (`tools/kind_cover/`).
 - `tools/woche_kw*.py`, `tools/paket_kw*.py`: Generator für ein Wochenpaket (Vorlage für neue Wochen) und Paket-Ordner mit Excel.
-- `tools/zahlen_excel.py`, `tools/dashboard_offline.py`: Zahlen-Excel und Offline-Dashboard aus einem Dashboard-Export.
+- `tools/zahlen_excel.py`, `tools/dashboard_offline.py`: Zahlen-Excel und Offline-Dashboard aus einem Dashboard-Export. Im Zahlen-Dashboard muss das Feld `format` bei Karussells mit „Karussell“ beginnen (z. B. „Karussell 7 Folien“, Karussell-Test ab 28.12.), sonst zählt das Board sie als Bild.
 - `index.html`: Impressum-Seite (GitHub Pages, noindex).
 
 ## Wichtige Abläufe
