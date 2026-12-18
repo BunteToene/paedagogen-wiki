@@ -110,7 +110,7 @@ def ig_wait_container(cid: str, token: str) -> None:
 
 def ig_publish(post: dict, post_id: str) -> dict:
     token, ig = env("META_PAGE_TOKEN"), env("IG_USER_ID")
-    caption = post["caption"]
+    caption = post.get("caption", "")
     kind = post["type"]
     if DRY:
         log(f"  [Probelauf] Instagram {kind}")
@@ -141,6 +141,13 @@ def ig_publish(post: dict, post_id: str) -> dict:
             "media_type": "CAROUSEL", "children": ",".join(children), "caption": caption, "access_token": token,
         }, timeout=TIMEOUT), "IG Karussell")["id"]
         ig_wait_container(cid, token)
+    elif kind == "story":
+        # Story (Person 18.12.): nur ein Bild, kein Text, keine Sticker (Schnittstelle kann keine),
+        # kein erster Kommentar. Die Aufforderung zum Antworten steht im Bild selbst.
+        cid = check(requests.post(f"{GRAPH}/{ig}/media", data={
+            "media_type": "STORIES", "image_url": media_url(post_id, post["images"][0]["file"]),
+            "access_token": token}, timeout=TIMEOUT), "IG Story")["id"]
+        ig_wait_container(cid, token)
     elif kind == "image":
         img = post["images"][0]
         data = {"image_url": media_url(post_id, img["file"]), "caption": caption, "access_token": token}
@@ -154,7 +161,7 @@ def ig_publish(post: dict, post_id: str) -> dict:
     media_id = check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": token},
                                    timeout=TIMEOUT), "IG Veröffentlichen")["id"]
     result = {"media_id": media_id}
-    if post.get("first_comment"):
+    if post.get("first_comment") and kind != "story":
         result.update(ig_first_comment(media_id, post["first_comment"]))
     return result
 
@@ -174,11 +181,20 @@ def ig_first_comment(media_id: str, message: str) -> dict:
 # ---------------------------------------------------------------- Facebook
 def fb_publish(post: dict, post_id: str) -> dict:
     token, page = env("META_PAGE_TOKEN"), env("FB_PAGE_ID")
-    caption = post.get("caption_facebook") or post["caption"]
+    caption = post.get("caption_facebook") or post.get("caption", "")
     kind = post["type"]
     if DRY:
         log(f"  [Probelauf] Facebook {kind}")
         return {"dry_run": True}
+
+    if kind == "story":
+        # Seiten-Story: Foto unveröffentlicht hochladen, dann als Story veröffentlichen (Page Stories API).
+        photo = check(requests.post(f"{GRAPH}/{page}/photos", data={
+            "url": media_url(post_id, post["images"][0]["file"]), "published": "false",
+            "access_token": token}, timeout=TIMEOUT), "FB Story-Foto")
+        r = check(requests.post(f"{GRAPH}/{page}/photo_stories", data={
+            "photo_id": photo["id"], "access_token": token}, timeout=TIMEOUT), "FB Story")
+        return {"story_id": r.get("post_id") or r.get("id")}
 
     if kind == "reel":
         start = check(requests.post(f"{GRAPH}/{page}/video_reels", data={
@@ -541,7 +557,8 @@ def main() -> int:
                 failures += 1
                 # YouTube nie automatisch wiederholen: nach einer Zeitüberschreitung kann das Video
                 # trotzdem angelegt sein, ein zweiter Versuch gäbe ein doppeltes Short (vgl. erster Kommentar 27.11.).
-                state = "failed" if attempts >= 3 or platform == "youtube" else "retry"
+                # Storys ebenfalls nie wiederholen: eine doppelte Story wäre sichtbar und lässt sich nur von Hand löschen.
+                state = "failed" if attempts >= 3 or platform == "youtube" or post["type"] == "story" else "retry"
                 status[platform] = {"state": state, "attempts": attempts, "error": scrub(str(e))[:300]}
                 log(f"  {platform}: FEHLER ({state}) {e}")
         if not DRY:

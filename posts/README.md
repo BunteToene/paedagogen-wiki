@@ -17,3 +17,22 @@ Jeder Ordner ist ein Post: `post.json` plus Medien (Bilder als JPG, Videos als M
 - YouTube geht zur selben Uhrzeit raus wie Instagram und Facebook (`publish_at`).
 - Vorprüfung in `publish.py`: Titel vorhanden und höchstens 100 Zeichen, Tags zusammen höchstens 450 Zeichen, kein `<` oder `>`, Vorschaubild vorhanden und unter 2 MB, Video vorhanden. Sonst wird YouTube ausgelassen (Status `failed`, Grund im Status), IG und FB laufen normal.
 - Ein YouTube-Upload wird nie automatisch wiederholt. Steht `failed` im Status, erst auf dem Kanal nachsehen, ob das Video trotzdem da ist.
+
+## Abend-Story (ab Paket 28.12.2026)
+
+Eigener Post-Ordner `posts/<datum>-story-<thema>/` mit `story.jpg` (1080x1920) und:
+
+```json
+{
+  "type": "story",
+  "publish_at": "2026-12-28T18:30:00+00:00",
+  "platforms": ["instagram", "facebook"],
+  "images": [{"file": "story.jpg"}],
+  "story_variante": "A",
+  "reel": "2026-12-28-<reel-ordner>",
+  "approved": false
+}
+```
+
+Bild bauen: `python3 tools/abend_story/story.py posts/<reel-ordner> A|B|C posts/<story-ordner>/story.jpg`.
+Kein Text, kein erster Kommentar, keine Sticker (die Schnittstelle kann keine). Eine Story wird nach einem Fehler nie automatisch wiederholt.
