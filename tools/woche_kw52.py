@@ -8,7 +8,8 @@ Uhrzeiten und Wochenplan: siehe Regeldatei im Projektordner.
 Aufruf (im Repo-Ordner): python3 tools/woche_kw52.py   -> posts/<id>/spec.json + post.json (approved: false)"""
 import json, pathlib
 KI = "ℹ️ Mit KI-Unterstützung erstellt."
-HIN = "Hinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nMit KI-Unterstützung erstellt."
+# YouTube-Hinweis: Fassung der Person vom 18.12.2026
+HIN = "Hinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei."
 FOLG_FB = "👉 Folg der Seite für täglich neues Kita-Wissen"
 FOLG = "Folg uns für mehr Kita-Wissen!"
 FOLG_SAY = "Folg uns für mehr Kitawissen."

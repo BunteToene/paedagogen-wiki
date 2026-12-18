@@ -44,7 +44,7 @@ Kurze Videos für Eltern, Erzieherinnen und Kita-Teams. Jeden Tag zwei neue Shor
 
 Fachlich vorsichtig: keine Diagnosen und keine medizinischen Ratschläge. Bei Sorgen um ein Kind helfen Kinderarzt, Kita oder eine Beratungsstelle.
 
-Hinweis: Die Stimme in den Videos ist mit KI erzeugt."""
+Hinweis: Die Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei."""
 
 KEYWORDS = ('Pädagogik Kita Krippe Kindergarten Erzieherin Erzieher Eltern Erziehung Kleinkind '
             '"Tipps für Eltern" Elternarbeit Sprachentwicklung "Musik mit Kindern" Rituale '
