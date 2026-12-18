@@ -1,0 +1,38 @@
+name: Erstkommentare prüfen
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "1 = fehlende ergänzen und Doppel löschen, 0 = nur prüfen"
+        default: "0"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comment-check
+  cancel-in-progress: false
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Erstkommentare prüfen
+        env:
+          APPLY: ${{ inputs.apply }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/comment_check.py
