@@ -1,0 +1,32 @@
+{
+  "1-hallo.jpg": {
+    "instagram": {
+      "status": "ok",
+      "id": "18119462060116089"
+    },
+    "facebook": {
+      "status": "ok",
+      "id": "1144062305072772"
+    }
+  },
+  "2-wer-schreibt-hier.jpg": {
+    "instagram": {
+      "status": "ok",
+      "id": "18121027685102564"
+    },
+    "facebook": {
+      "status": "ok",
+      "id": "1362139206650485"
+    }
+  },
+  "3-was-ihr-hier-findet.jpg": {
+    "instagram": {
+      "status": "ok",
+      "id": "18161044072535168"
+    },
+    "facebook": {
+      "status": "ok",
+      "id": "4024108774552193"
+    }
+  }
+}
