@@ -132,6 +132,13 @@ def main():
         page_tok = (pl or {}).get("nextPageToken")
         if not page_tok:
             break
+    public = set()
+    for i in range(0, len(vids), 50):
+        v, _ = get(f"{API}/videos", auth, part="status", id=",".join(x[0] for x in vids[i:i + 50]))
+        public |= {it["id"] for it in (v or {}).get("items", []) if it["status"]["privacyStatus"] == "public"}
+    skipped = [t for v_, _, t in vids if v_ not in public]
+    vids = [x for x in vids if x[0] in public]
+    print(f"  {len(skipped)} noch nicht öffentliche Videos übersprungen (geplant oder privat)")
     import datetime as dt
     import difflib
     cand = []
