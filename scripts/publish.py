@@ -509,9 +509,51 @@ def yt_problems(post: dict, post_id: str) -> list:
     return probs
 
 
+# ---------------------------------------------------------------- Story-Zahlen
+STORY_METRICS = ["reach", "views", "total_interactions", "profile_visits", "follows", "replies", "shares", "navigation"]
+
+
+def story_insights(now: dt.datetime) -> None:
+    """Story-Zahlen von Instagram (Person 18.12.: offen im Repo speichern). Meta liefert sie nur
+    24 Stunden nach dem Posten, darum holt jeder Lauf sie für Storys, die 6 bis 23,75 Stunden alt
+    sind, und überschreibt den letzten Stand. Jede Kennzahl einzeln, damit eine nicht unterstützte
+    Kennzahl die anderen nicht verhindert. "replies" liefert Meta in Europa als 0: Antworten trägt
+    die Person aus der App nach. Facebook-Story-Zahlen bietet die Schnittstelle nicht verlässlich an."""
+    if DRY:
+        return
+    token = os.environ.get("META_PAGE_TOKEN")
+    if not token:
+        return
+    for pj in sorted(POSTS.glob("*/post.json")):
+        post = json.loads(pj.read_text(encoding="utf-8"))
+        ig = post.get("status", {}).get("instagram", {})
+        if post.get("type") != "story" or ig.get("state") != "done" or not ig.get("media_id"):
+            continue
+        age_h = (now - dt.datetime.fromisoformat(ig["at"])).total_seconds() / 3600
+        if not 6 <= age_h <= 23.75:
+            continue
+        values = {}
+        for m in STORY_METRICS:
+            try:
+                r = requests.get(f"{GRAPH}/{ig['media_id']}/insights", params={
+                    "metric": m, "access_token": token}, timeout=TIMEOUT)
+                data = check(r, f"IG Story-Zahl {m}").get("data", [])
+                if data:
+                    values[m] = (data[0].get("values") or [{}])[0].get("value", data[0].get("total_value", {}).get("value"))
+            except Exception as e:  # noqa: BLE001
+                values.setdefault("_fehler", []).append(f"{m}: {scrub(str(e))[:80]}")
+        ig["insights"] = {"at": now.isoformat(), "alter_stunden": round(age_h, 1), **values}
+        pj.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        log(f"Story-Zahlen {pj.parent.name}: {', '.join(f'{k}={v}' for k, v in values.items() if k != '_fehler')}")
+
+
 def main() -> int:
     if os.environ.get("CHECK") == "1":
         return check_connection()
+    try:
+        story_insights(dt.datetime.now(dt.timezone.utc))
+    except Exception as e:  # noqa: BLE001  Zahlen dürfen das Posten nie aufhalten
+        log(f"Story-Zahlen nicht geholt: {scrub(str(e))[:200]}")
     wait_for_next_post()
     now = dt.datetime.now(dt.timezone.utc)
     failures = 0

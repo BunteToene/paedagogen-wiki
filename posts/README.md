@@ -36,3 +36,5 @@ Eigener Post-Ordner `posts/<datum>-story-<thema>/` mit `story.jpg` (1080x1920) u
 
 Bild bauen: `python3 tools/abend_story/story.py posts/<reel-ordner> A|B|C posts/<story-ordner>/story.jpg`.
 Kein Text, kein erster Kommentar, keine Sticker (die Schnittstelle kann keine). Eine Story wird nach einem Fehler nie automatisch wiederholt.
+
+Story-Zahlen: Jeder Posting-Lauf holt für Storys, die 6 bis 23,75 Stunden alt sind, die Instagram-Zahlen nach `status.instagram.insights` (reach, views, total_interactions, profile_visits, follows, replies, shares, navigation). Meta liefert sie nur 24 Stunden lang. `replies` ist in Europa immer 0: die Antwortzahl aus der App kommt als `antworten_app` in die post.json der Story (Person liefert eine Zahl pro Tag; Entscheidung 18.12., Zahlen offen im Repo).
