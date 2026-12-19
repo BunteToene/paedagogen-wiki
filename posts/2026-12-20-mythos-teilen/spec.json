@@ -81,7 +81,7 @@
   "why": "Freiwillig teilen können viele Kinder erst später.",
   "end": [
    "Wie löst ihr Streit ums Spielzeug?",
-   "Folg uns für mehr Kita-Wissen!"
+   "Folg uns für mehr Kita-Wissen."
   ],
   "say": [
    "Viele denken, Kinder müssen sofort teilen. Das stimmt nicht unbedingt.",
@@ -102,6 +102,16 @@
    "Vorbilder",
    "später",
    null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln"
   ]
  },
  "platforms": [

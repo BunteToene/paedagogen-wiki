@@ -81,7 +81,7 @@
   "why": "Wer sich mal langweilt, wird oft kreativ.",
   "end": [
    "Darf sich dein Kind langweilen?",
-   "Antworte mit Ja oder Nein!"
+   "Folg uns für mehr Kita-Wissen."
   ],
   "say": [
    "Viele denken, Langeweile schadet Kindern. Das ist ein Mythos.",
@@ -91,7 +91,7 @@
    "Zwei. Aus Langeweile entstehen oft eigene Ideen.",
    "Drei. Nicht sofort etwas anbieten.",
    "Wer sich mal langweilt, wird oft kreativ.",
-   "Darf sich dein Kind langweilen? Schreib ja oder nein."
+   "Folg uns für mehr Kitawissen."
   ],
   "keys": [
    null,
@@ -102,6 +102,16 @@
    "sofort",
    "kreativ",
    null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "einzeln"
   ]
  },
  "platforms": [
