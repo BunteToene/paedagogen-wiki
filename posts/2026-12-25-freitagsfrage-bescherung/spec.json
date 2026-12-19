@@ -107,8 +107,8 @@
   ],
   "why": "Es gibt kein Richtig. Hauptsache, alle haben Freude.",
   "end": [
-   "Und bei euch?",
-   "Schreib 1, 2 oder 3."
+   "Und bei euch? Schreib 1, 2 oder 3.",
+   "Folg uns für mehr Kita-Wissen."
   ],
   "say": [
    "Bescherung mit Kindern: alles auf einmal oder nacheinander?",
@@ -117,8 +117,8 @@
    "Eins. Alles auf einmal.",
    "Zwei. Eins nach dem anderen, mit Pausen.",
    "Drei. Ein Teil heute, der Rest später.",
-   "Hauptsache, alle haben Freude.",
-   "Und bei euch? Schreib eins, zwei oder drei."
+   "Wichtig ist, dass alle Freude haben.",
+   "Folg uns für mehr Kitawissen."
   ],
   "keys": [
    null,
@@ -138,7 +138,7 @@
    "verbunden",
    "verbunden",
    "einzeln",
-   "verbunden"
+   "einzeln"
   ]
  },
  "platforms": [
