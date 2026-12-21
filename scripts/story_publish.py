@@ -15,7 +15,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).parent))
 from publish import GRAPH, TIMEOUT, check, env, scrub, ig_wait_container, log, wait_until_url_live  # noqa: E402
 
-BASE = os.environ.get("MEDIA_BASE_URL", "https://buntetoene.github.io/paedagogen-wiki/posts")
+BASE = os.environ.get("MEDIA_BASE_URL", "https://buntetoene.github.io/paedagogik-wiki/posts")
 
 
 def main(name: str) -> int:

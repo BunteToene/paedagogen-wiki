@@ -34,7 +34,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS = ROOT / "posts"
 GRAPH = f"https://graph.facebook.com/{os.environ.get('GRAPH_VERSION', 'v27.0')}"
 MEDIA_BASE = os.environ.get(
-    "MEDIA_BASE_URL", "https://buntetoene.github.io/paedagogen-wiki/posts"
+    "MEDIA_BASE_URL", "https://buntetoene.github.io/paedagogik-wiki/posts"
 ).rstrip("/")
 DRY = os.environ.get("DRY_RUN") == "1"
 TIMEOUT = 120
