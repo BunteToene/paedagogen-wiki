@@ -106,6 +106,17 @@ def main():
             else:
                 print(f"{name}: Video nicht gefunden ({v.status_code})")
             save(st)
+    for key in filter(None, os.environ.get("READD", "").split(",")):
+        # Playlist sortiert automatisch: Deckblatt neu einfügen, damit es als neuester Eintrag vorne steht
+        vid = st.get(key, {}).get("v2_video_id") or st.get(key, {}).get("video_id")
+        it = requests.get(f"{API}/playlistItems", params={"part": "snippet", "playlistId": playlists[key], "maxResults": 50},
+                          headers=auth, timeout=60).json().get("items", [])
+        for i in it:
+            if i["snippet"]["resourceId"]["videoId"] == vid:
+                requests.delete(f"{API}/playlistItems", params={"id": i["id"]}, headers=auth, timeout=60)
+        r = requests.post(f"{API}/playlistItems", params={"part": "snippet"}, headers=auth, timeout=60,
+                          json={"snippet": {"playlistId": playlists[key], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+        print(f"{key}: Deckblatt neu eingefügt {'ok' if r.ok else 'Fehler ' + r.text[:150]}")
     replace_v2(st, auth, playlists)
     r = requests.get(f"{API}/playlists", params={"part": "snippet", "mine": "true", "maxResults": 50}, headers=auth, timeout=60)
     ids = {v.get("video_id"): k for k, v in st.items()}

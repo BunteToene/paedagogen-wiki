@@ -2,6 +2,11 @@ name: YouTube-Playlist-Deckblätter
 
 on:
   workflow_dispatch:
+    inputs:
+      readd:
+        description: "Deckblatt neu einfügen (Serien-Schlüssel, mit Komma)"
+        required: false
+        default: ""
   schedule:
     # 07:00 UTC, vor dem Neustart des YouTube-Tageskontingents (Mitternacht Pazifikzeit): Rest des Vortags-Kontingents,
     # die Posts des Tages haben ihr volles Kontingent. Tut nichts mehr, sobald alle Deckblätter getauscht sind.
@@ -31,7 +36,8 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-          MAX_UPLOADS: ${{ github.event_name == 'schedule' && '3' || '2' }}
+          READD: ${{ inputs.readd }}
+          MAX_UPLOADS: ${{ github.event_name == 'schedule' && '3' || '0' }}
         run: python scripts/yt_deckblatt.py
       - name: Stand speichern
         if: always()
