@@ -2,36 +2,43 @@
   "wiki-wort": {
     "video_id": "cBCQR4mqymA",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   },
   "eltern-fragen": {
     "video_id": "KL03ToOAMNA",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   },
   "mythos": {
     "video_id": "IedK4Xw3d1M",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   },
   "5-minuten-idee": {
     "video_id": "X9jNvhXM58Y",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   },
   "alltags-tipp": {
     "video_id": "ceE8I9nO_GU",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   },
   "musik-idee": {
     "video_id": "c6YWZS2BOtI",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   },
   "freitagsfrage": {
     "video_id": "49-fi7h7AE8",
     "thumbnail": true,
-    "in_playlist": true
+    "in_playlist": true,
+    "marke_paedagogik": true
   }
 }
