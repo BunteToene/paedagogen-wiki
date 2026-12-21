@@ -1,5 +1,7 @@
 # Wissen Pädagogen-Wiki
-Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 17.12.2026.
+Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 21.12.2026.
+
+Marke seit 22.12.2026: Pädagogik-Wiki (vorher Pädagogen-Wiki). Repo paedagogik-wiki, Medien unter buntetoene.github.io/paedagogik-wiki/posts.
 
 ## Ziel
 Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr lang jeden Tag posten (Start 26.11.2026), alle Zahlen je Post dokumentieren, jede Woche auswerten und verbessern. Kostenloses Wachstum, 0 € im Monat.
