@@ -32,7 +32,7 @@ def main():
             print(f"{name}: früherer Upload-Fehler, nicht wiederholt (erst auf dem Kanal prüfen)")
             continue
         if not s.get("video_id"):
-            meta = {"snippet": {"title": f"{name}: Playlist von Pädagogen-Wiki", "description": desc,
+            meta = {"snippet": {"title": f"{name}: Playlist von Pädagogik-Wiki", "description": desc,
                                 "categoryId": "27", "defaultLanguage": "de"},
                     "status": {"privacyStatus": "unlisted", "selfDeclaredMadeForKids": False,
                                "containsSyntheticMedia": False}}

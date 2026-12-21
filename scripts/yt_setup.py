@@ -33,7 +33,7 @@ SERIES = {
     "freitagsfrage": ("Freitagsfrage", "Jeden Freitag eine Frage an euch: Wie macht ihr das?"),
 }
 
-DESCRIPTION = """Pädagogen-Wiki: Kita-Wissen in 25 Sekunden.
+DESCRIPTION = """Pädagogik-Wiki: Kita-Wissen in 25 Sekunden.
 
 Kurze Videos für Eltern, Erzieherinnen und Kita-Teams. Jeden Tag zwei neue Shorts:
 • Wiki-Wort: pädagogische Fachbegriffe einfach erklärt
