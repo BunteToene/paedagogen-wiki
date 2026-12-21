@@ -37,16 +37,25 @@
   "cover": "cover.jpg",
   "status": {
     "instagram": {
-      "state": "posting",
-      "since": "2026-12-21T17:00:05.323004+00:00"
+      "state": "done",
+      "at": "2026-12-21T17:00:05.004258+00:00",
+      "media_id": "18142717768770426",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-12-21T17:00:05.323020+00:00"
+      "state": "done",
+      "at": "2026-12-21T17:00:05.004258+00:00",
+      "video_id": "1730495615103595",
+      "first_comment_id": "1730495615103595_30461880906748404"
     },
     "youtube": {
-      "state": "posting",
-      "since": "2026-12-21T17:00:05.323024+00:00"
+      "state": "done",
+      "at": "2026-12-21T17:00:05.004258+00:00",
+      "video_id": "Cvu11aEjdRs",
+      "privacy": "public",
+      "thumbnail": "cover.jpg",
+      "comment_id": "Ugy3fxrUeDLDpr_rnl94AaABAg"
     }
   }
 }
