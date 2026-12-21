@@ -111,6 +111,20 @@ def main():
         url = pl["snippet"].get("thumbnails", {}).get("medium", {}).get("url", "")
         shown = next((k for vid, k in ids.items() if vid and vid in url), None)
         print(f"Titelbild {pl['snippet']['title']}: {'Deckblatt' if shown else 'anderes Video'}")
+        if shown:
+            continue
+        # Titelbild einer Playlist = erstes Video. Deckblatt an Platz 1 schieben (geht nur bei manueller Sortierung).
+        it = requests.get(f"{API}/playlistItems", params={"part": "snippet", "playlistId": pl["id"], "maxResults": 50},
+                          headers=auth, timeout=60).json().get("items", [])
+        own = next((i for i in it if i["snippet"]["resourceId"]["videoId"] in ids), None)
+        if not own:
+            print("  kein Deckblatt in dieser Playlist")
+            continue
+        print(f"  Deckblatt steht an Platz {own['snippet'].get('position', 0) + 1} von {len(it)}")
+        body = {"id": own["id"], "snippet": {"playlistId": pl["id"], "position": 0,
+                                             "resourceId": own["snippet"]["resourceId"]}}
+        u = requests.put(f"{API}/playlistItems", params={"part": "snippet"}, headers=auth, json=body, timeout=60)
+        print(f"  an Platz 1 schieben: {'ok' if u.ok else 'Fehler ' + u.text[:200]}")
     return 0
 
 
