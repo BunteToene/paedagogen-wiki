@@ -84,6 +84,27 @@ def main():
                 s["in_playlist"] = True
             print(f"{name}: Platz 1 der Playlist {'ok' if r.ok else 'Fehler ' + r.text[:150]}")
         save(st)
+        if s.get("video_id") and not s.get("marke_paedagogik"):
+            # Markenwechsel 22.12.2026 (Person 21.12.): vorhandenes Deckblatt-Video behalten, nur Titel und Vorschaubild
+            # auf Pädagogik-Wiki. Kein neuer Upload, damit das YouTube-Tageskontingent für die Posts frei bleibt.
+            v = requests.get(f"{API}/videos", params={"part": "snippet", "id": s["video_id"]}, headers=auth, timeout=60)
+            items = v.json().get("items", []) if v.ok else []
+            if items:
+                sn = items[0]["snippet"]
+                body = {"id": s["video_id"], "snippet": {"title": f"{name}: Playlist von Pädagogik-Wiki",
+                        "description": sn.get("description", desc), "categoryId": sn.get("categoryId", "27"),
+                        "defaultLanguage": sn.get("defaultLanguage", "de"), "tags": sn.get("tags", [])}}
+                u = requests.put(f"{API}/videos", params={"part": "snippet"}, headers=auth, json=body, timeout=60)
+                with open(DIR / f"{key}.jpg", "rb") as fh:
+                    t = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+                                      params={"videoId": s["video_id"]}, headers={**auth, "Content-Type": "image/jpeg"},
+                                      data=fh, timeout=60)
+                print(f"{name}: Titel {'neu' if u.ok else 'Fehler ' + u.text[:150]}, Vorschaubild {'neu' if t.ok else 'Fehler ' + t.text[:150]}")
+                if u.ok and t.ok:
+                    s["marke_paedagogik"] = True
+            else:
+                print(f"{name}: Video nicht gefunden ({v.status_code})")
+            save(st)
     r = requests.get(f"{API}/playlists", params={"part": "snippet", "mine": "true", "maxResults": 50}, headers=auth, timeout=60)
     ids = {v.get("video_id"): k for k, v in st.items()}
     for pl in r.json().get("items", []):
