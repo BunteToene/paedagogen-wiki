@@ -18,3 +18,16 @@ for k in fields.split(","):
     print(f"{k}: {v}")
 r = requests.get(f"{GRAPH}/{page}/call_to_actions", params={"access_token": tok}, timeout=60).json()
 print("call_to_actions:", r.get("data") if "data" in r else r.get("error", {}).get("message"))
+
+# Instagram-Profil nur lesen (Wunsch der Person 21.12.2026: Kontrolle nach der Umbenennung)
+ig = os.environ.get("IG_USER_ID")
+if ig:
+    f_ig = "username,name,biography,website,profile_picture_url,followers_count"
+    d = requests.get(f"{GRAPH}/{ig}", params={"fields": f_ig, "access_token": tok}, timeout=60).json()
+    if "error" in d:
+        print("IG Fehler:", d["error"].get("message"))
+    for k in f_ig.split(","):
+        v = d.get(k)
+        if k == "profile_picture_url":
+            v = "ja" if v else "nein"
+        print(f"ig_{k}: {v}")

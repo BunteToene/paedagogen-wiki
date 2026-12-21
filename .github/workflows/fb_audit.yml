@@ -1,4 +1,4 @@
-name: Facebook-Seite prüfen (nur lesen)
+name: Facebook-Seite und Instagram-Profil prüfen (nur lesen)
 
 on:
   workflow_dispatch:
@@ -20,4 +20,5 @@ jobs:
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/fb_audit.py
