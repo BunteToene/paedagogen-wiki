@@ -58,7 +58,7 @@ body{font-family:O;color:${C.navy};width:1080px;height:1920px;overflow:hidden;po
 #prog{left:0;bottom:0;height:12px;width:1080px;background:${ACC};transform-origin:0 50%}
 </style></head><body>
 <div id="hookbg" class="abs"></div><div id="endbg" class="abs"></div><div id="stage" class="abs"><div id="hookline" class="abs"></div>
-<div id="brand" class="abs">${dots}<span>Pädagogen-Wiki</span></div>
+<div id="brand" class="abs">${dots}<span>Pädagogik-Wiki</span></div>
 <div id="hook" class="abs${PUNCH ? ' p' : ''}"><div id="h1">${PUNCH ? HW.map((w, i) => `<span class="w" id="w${i}">${w}</span>`).join('') : D.hook[0]}</div><div id="h2">${D.hook[1]}</div></div>
 <div id="bar" class="abs"><b id="bart">${D.bar[0]}</b><span>${D.bar[1]}</span></div>
 <div id="mid" class="abs"><div id="m1">${D.promise[0]}</div><div id="m2">${D.promise[1]}</div></div>

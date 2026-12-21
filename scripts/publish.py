@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pädagogen-Wiki: veröffentlicht freigegebene Posts auf Instagram, Facebook und YouTube.
+"""Pädagogik-Wiki: veröffentlicht freigegebene Posts auf Instagram, Facebook und YouTube.
 
 Ablauf
   - Jeder Post liegt in posts/<id>/ mit einer post.json und den Medien (JPG/MP4).

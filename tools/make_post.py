@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pädagogen-Wiki: baut aus posts/<id>/spec.json die Medien und die post.json.
+"""Pädagogik-Wiki: baut aus posts/<id>/spec.json die Medien und die post.json.
 
 Aufruf: python3 tools/make_post.py posts/<id>
   - zeichnet Bilder (tools/render.js), bei Reels zusätzlich video.mp4 (ffmpeg, stumm)

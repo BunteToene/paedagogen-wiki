@@ -24,5 +24,5 @@ def carousel_durations(design: dict) -> list:
     d = [lesezeit(design.get("title", ""), design.get("badge", ""), design.get("sub", ""))]
     d += [lesezeit(a, b) for a, b in design.get("items", [])]
     d.append(lesezeit(design.get("cta", ""), "Speicher dir den Beitrag.", design.get("share", ""),
-                      "Folge dem Pädagogen-Wiki"))
+                      "Folge dem Pädagogik-Wiki"))
     return d

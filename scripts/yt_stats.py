@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pädagogen-Wiki: liest YouTube-Zahlen (nur lesen, ändert nichts am Kanal).
+"""Pädagogik-Wiki: liest YouTube-Zahlen (nur lesen, ändert nichts am Kanal).
 
 Ersetzt die Screenshots aus YouTube Studio für die Montags-Analyse:
 Kanal (Abos, Videos), je Short der letzten 28 Tage Aufrufe, Ø Wiedergabedauer,

@@ -13,7 +13,7 @@ for(const c of spec){
  .brand{position:absolute;top:110px;left:120px;font-size:52px;opacity:.9}.t{position:absolute;top:220px;left:120px;width:1020px;height:520px;display:flex;align-items:center;font-size:170px;line-height:1.02}.t b{color:${acc}}
  .sub{position:absolute;left:120px;top:800px;width:1000px;font-size:54px;line-height:1.2;color:#DDE3F5}
  .disc{position:absolute;left:1230px;top:300px;width:620px;height:620px;border-radius:50%;background:${acc};opacity:.9}.art{position:absolute;left:1220px;bottom:-60px}</style></head><body>
- <div class=brand>Pädagogen-Wiki · Playlist</div><div class=t><div>${words}</div></div><div class=sub>${esc(c.sub)}</div><div class=disc></div><div class=art>${art}</div></body></html>`;
+ <div class=brand>Pädagogik-Wiki · Playlist</div><div class=t><div>${words}</div></div><div class=sub>${esc(c.sub)}</div><div class=disc></div><div class=art>${art}</div></body></html>`;
  const tmp=path.join(require('os').tmpdir(),'deckblatt.html');fs.writeFileSync(tmp,html);
  await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);
  for(let fz=170;fz>=90;fz-=6){const over=await p.evaluate(fz=>{const q=document.querySelector('.t');q.style.fontSize=fz+'px';const d=q.firstElementChild;return d.scrollWidth>1020||d.getBoundingClientRect().height>520},fz);if(!over)break;}

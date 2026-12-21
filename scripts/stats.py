@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pädagogen-Wiki: liest Zahlen der letzten Posts (nur lesen, postet nichts).
+"""Pädagogik-Wiki: liest Zahlen der letzten Posts (nur lesen, postet nichts).
 
 Gibt nur Zahlen aus, keine Kommentartexte und keine Namen.
 Insights (Aufrufe, Reichweite) brauchen ggf. zusätzliche Berechtigungen;

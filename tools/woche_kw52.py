@@ -426,7 +426,7 @@ if __name__ == "__main__":
             print(k, sum(len(s.split()) for s in v["v2"]["say"]), "Wörter |", v["v2"]["bar"][1]); continue
         d = R / k; d.mkdir(parents=True, exist_ok=True)
         v["platforms"] = ["instagram", "facebook", "youtube"]  # YouTube automatisch ab 21.12. (Entscheidung Person 17.12.)
-        basis = ["Pädagogen-Wiki", "Kita", "Kleinkind", "Erziehung", "Elterntipps", "Pädagogik", "Erzieherin", "Kindheitspädagogik", "Shorts"]
+        basis = ["Pädagogik-Wiki", "Kita", "Kleinkind", "Erziehung", "Elterntipps", "Pädagogik", "Erzieherin", "Kindheitspädagogik", "Shorts"]
         tags = list(dict.fromkeys(v["youtube"]["tags"] + basis))  # Person 17.12.: alle wichtigen Tags
         assert sum(len(t) + 1 for t in tags) < 450, k
         v["youtube"] = {**v["youtube"], "tags": tags, "thumbnail": "cover.jpg", "comment": v["first_comment"]}

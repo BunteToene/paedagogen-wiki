@@ -26,12 +26,12 @@ def thumb(cover, text, acc, out):
             col = acc if w.isupper() and len(w) > 1 else (255, 255, 255)
             d.text((x, y), w, font=f, fill=col); x += d.textlength(w + " ", font=f)
         y += lh
-    fs = ImageFont.truetype(F, 46); t = "Pädagogen-Wiki"
+    fs = ImageFont.truetype(F, 46); t = "Pädagogik-Wiki"
     d.text(((1080 - d.textlength(t, font=fs)) / 2, 300), t, font=fs, fill=(255, 255, 255))
     im.save(out, quality=92)
 
 
-def kid_thumb(text, acc, kid, out, brand="Pädagogen-Wiki"):
+def kid_thumb(text, acc, kid, out, brand="Pädagogik-Wiki"):
     """Vorschaubild mit gezeichnetem Kind (Person 16.12.: Kinderbuch-Stil mit Teddy, ab Paket 21.12.).
     kid = dict für tools/kind_cover/book.js: style (pigtails/curly/short), hair, skin, skinSh, mood (happy/shy/worried), teddy, pyjama, top, top2."""
     import json, subprocess, tempfile, pathlib

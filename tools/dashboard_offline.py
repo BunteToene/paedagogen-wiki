@@ -61,7 +61,7 @@ let t;window.addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(runAll,
 """ % json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 out = f"""<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pädagogen-Wiki Zahlen</title>
+<title>Pädagogik-Wiki Zahlen</title>
 <style>{tokens}{css}</style></head>
 <body><div class="wrap">{html_part}<p class="stand">Stand der Zahlen: {STAND}. Offline-Kopie des Dashboards, aktualisiert sich nicht von selbst.</p></div>
 <script>{open(D3).read()}</script>

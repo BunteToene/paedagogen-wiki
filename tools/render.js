@@ -1,4 +1,4 @@
-// Pädagogen-Wiki: zeichnet die Bilder eines Posts aus posts/<id>/spec.json.
+// Pädagogik-Wiki: zeichnet die Bilder eines Posts aus posts/<id>/spec.json.
 // Aufruf: node tools/render.js posts/<id>
 // Ergebnis: slide-01.jpg ... (Karussell/Bild) oder scene-1.png ... (Reel, wird danach zu video.mp4)
 // Schrift: Outfit (SIL Open Font License), liegt als tools/outfit.woff2 bei.
@@ -25,8 +25,8 @@ const stripe = `<div class="stripe">${P.map(c => `<div style="background:${c}"><
 const dots = `<span class="dots">${P.map(c => `<span style="background:${c}"></span>`).join('')}</span>`;
 const blob = (w) => `<div style="position:absolute;width:${w * 0.75}px;height:${w * 0.75}px;border-radius:50%;background:${acc};opacity:.12;right:${-w * 0.3}px;top:${-w * 0.25}px"></div>
 <div style="position:absolute;width:${w * 0.45}px;height:${w * 0.45}px;border-radius:50%;border:10px solid ${acc};opacity:.18;left:${-w * 0.18}px;bottom:${-w * 0.15}px"></div>`;
-const head = `<div style="position:absolute;left:80px;top:62px;font-size:34px;font-weight:500;display:flex;align-items:center;gap:16px">${dots}Pädagogen-Wiki</div>`;
-const foot = (i, n) => `<div style="position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;font-size:34px;color:${C.muted}"><span>@paedagogen.wiki</span><span>${n ? `${i} / ${n}` : ''}</span></div>`;
+const head = `<div style="position:absolute;left:80px;top:62px;font-size:34px;font-weight:500;display:flex;align-items:center;gap:16px">${dots}Pädagogik-Wiki</div>`;
+const foot = (i, n) => `<div style="position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;font-size:34px;color:${C.muted}"><span>@paedagogik.wiki</span><span>${n ? `${i} / ${n}` : ''}</span></div>`;
 
 function carousel(d) {
   const n = d.items.length + 2, W = 1080, H = CAR_H, OY = (CAR_H - 1350) / 2, out = [];
@@ -46,7 +46,7 @@ function carousel(d) {
    <div style="position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
    <div style="font-size:84px;line-height:1.1;letter-spacing:-1px">${d.cta}</div>
    <div style="font-size:40px;margin-top:44px;opacity:.85;line-height:1.4">Speicher dir den Beitrag. ${d.share || ''}</div>
-   <div style="font-size:40px;margin-top:70px;display:flex;align-items:center;gap:18px">${dots}<span>Folge dem Pädagogen-Wiki</span></div></div></div>`);
+   <div style="font-size:40px;margin-top:70px;display:flex;align-items:center;gap:18px">${dots}<span>Folge dem Pädagogik-Wiki</span></div></div></div>`);
   return out;
 }
 
@@ -64,7 +64,7 @@ function reel(d) {
   return d.scenes.map((s, k) => {
     const hook = k === 0;
     return `<div class="frame" style="width:${W}px;height:${H}px">${blob(W)}${stripe}
-    <div style="position:absolute;left:0;right:0;top:120px;text-align:center;font-size:36px;font-weight:500;display:flex;justify-content:center;align-items:center;gap:16px">${dots}Pädagogen-Wiki</div>
+    <div style="position:absolute;left:0;right:0;top:120px;text-align:center;font-size:36px;font-weight:500;display:flex;justify-content:center;align-items:center;gap:16px">${dots}Pädagogik-Wiki</div>
     <div style="position:absolute;left:0;right:0;top:200px;text-align:center"><span class="pill" style="background:${C.navy};color:#fff;font-size:36px">${d.series}</span></div>
     <div style="position:absolute;left:90px;right:90px;top:${hook ? 440 : 520}px;height:${hook ? 760 : 560}px;display:flex;align-items:center;justify-content:center;text-align:center">
       <div style="font-size:${hook ? (s[0].length > 30 ? 104 : 124) : (s[0].length > 16 ? 104 : 132)}px;line-height:1.08;letter-spacing:-2px;${hook ? 'font-weight:500' : ''}">${s[0]}</div></div>

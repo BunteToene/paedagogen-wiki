@@ -19,7 +19,7 @@ ws = wb.active; ws.title = "Übersicht"
 tot = {"YouTube": sum(n(p.get("yt_views")) for p in posts), "Instagram": sum(n(p.get("ig_views")) for p in posts),
        "Facebook (Reels)": sum(n(p.get("fb_wiedergaben")) for p in posts), "TikTok": sum(n(p.get("tt_views")) for p in posts),
        "LinkedIn": sum(n(p.get("li_views")) for p in posts)}
-ws.append([f"Pädagogen-Wiki: Zahlen, Stand {STAND}"]); ws["A1"].font = Font(bold=True, size=14)
+ws.append([f"Pädagogik-Wiki: Zahlen, Stand {STAND}"]); ws["A1"].font = Font(bold=True, size=14)
 ws.append([]); head(ws, ["Plattform", "Aufrufe gesamt"])
 for k, v in tot.items(): ws.append([k, v])
 ws.append(["Gesamt", sum(tot.values())])
