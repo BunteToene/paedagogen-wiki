@@ -26,8 +26,11 @@ def main():
     now = dt.datetime.now(dt.timezone.utc)
     idl = list(ids)
     for i in range(0, len(idl), 50):
-        d = get(f"{API}/videos", auth, part="snippet,status,statistics,contentDetails,processingDetails",
-                id=",".join(idl[i:i + 50]))
+        d, err = get(f"{API}/videos", auth, part="snippet,status,statistics,contentDetails,processingDetails",
+                     id=",".join(idl[i:i + 50]))
+        if err:
+            print("Fehler:", err)
+            continue
         for it in d.get("items", []):
             s, st, cd, pr, sn = it["status"], it.get("statistics", {}), it["contentDetails"], it.get("processingDetails", {}), it["snippet"]
             pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
