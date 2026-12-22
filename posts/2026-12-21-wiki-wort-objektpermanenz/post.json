@@ -52,10 +52,12 @@
     "youtube": {
       "state": "done",
       "at": "2026-12-21T17:00:05.004258+00:00",
-      "video_id": "Cvu11aEjdRs",
+      "video_id": "OuKL3CqHHVI",
       "privacy": "public",
       "thumbnail": "cover.jpg",
-      "comment_id": "Ugy3fxrUeDLDpr_rnl94AaABAg"
+      "comment_id": "Ugyv0uinEazj5nfGGO94AaABAg",
+      "replaced_from": "Cvu11aEjdRs",
+      "old_deleted": true
     }
   }
 }
