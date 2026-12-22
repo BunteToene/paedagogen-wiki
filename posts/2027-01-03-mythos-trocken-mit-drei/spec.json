@@ -1,9 +1,9 @@
 {
  "type": "reel",
- "publish_at": "2027-01-03T08:00:00+00:00",
- "uhrzeit": "09:00",
- "slot": 1,
- "linkedin_zeit": "08:30",
+ "publish_at": "2027-01-03T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
  "accent": "#00A3C4",
  "suchwort": "Trocken werden",
  "teil2": false,
@@ -85,7 +85,7 @@
   ],
   "bar": [
    "Trocken werden",
-   "Mythos oder Fakt · Folge 9"
+   "Mythos oder Fakt · Folge 10"
   ],
   "promise": [
    "Der Druck<br>ist oft groß.",
@@ -130,11 +130,6 @@
    "Tempo",
    null
   ],
-  "story": {
-   "frage": "Muss dein Kind mit 3 trocken sein?",
-   "ja": "Fakt",
-   "nein": "Mythos"
-  },
   "melodie": [
    "einzeln",
    "einzeln",

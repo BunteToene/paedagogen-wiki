@@ -1,9 +1,9 @@
 {
  "type": "reel",
- "publish_at": "2027-01-03T19:00:00+00:00",
- "uhrzeit": "20:00",
- "slot": 2,
- "linkedin_zeit": "16:30",
+ "publish_at": "2027-01-03T08:00:00+00:00",
+ "uhrzeit": "09:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
  "accent": "#D81F4C",
  "suchwort": "Kita nach den Ferien",
  "teil2": false,
@@ -85,7 +85,7 @@
   ],
   "bar": [
    "Kita nach den Ferien",
-   "Mythos oder Fakt · Folge 10"
+   "Mythos oder Fakt · Folge 9"
   ],
   "promise": [
    "Weinen heißt nicht<br>Rückschritt.",
@@ -130,6 +130,11 @@
    "leichter",
    null
   ],
+  "story": {
+   "frage": "Freut sich dein Kind morgen auf die Kita?",
+   "ja": "Ja, sehr",
+   "nein": "Nein, eher nicht"
+  },
   "melodie": [
    "einzeln",
    "einzeln",

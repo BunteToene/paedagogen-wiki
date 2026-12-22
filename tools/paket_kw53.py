@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paket-Ordner fürs Sonderpaket 28.12.2026 bis 04.01.2027 aus posts/ und tools/woche_kw53.py.
 Je Video genau 1 Video + 1 Vorschaubild (Kinder-Cover, zugleich YouTube-, TikTok- und LinkedIn-Coverbild; Person 14./16.12.).
-Setzt vorher das Kinder-Cover als cover.jpg in jeden Post-Ordner (build.py überschreibt cover.jpg mit einem Videobild).
+Nimmt cover.jpg aus dem Post-Ordner (Szenen-Cover; build.py überschreibt es mit einem Videobild, danach zurückkopieren).
 Aufruf (im Repo-Ordner): python3 tools/paket_kw53.py <zielordner>"""
 import importlib.util, json, pathlib, shutil, subprocess, sys, tempfile, datetime as dt
 from PIL import Image
@@ -14,12 +14,9 @@ w = importlib.util.module_from_spec(spec); spec.loader.exec_module(w)
 Z = pathlib.Path(sys.argv[1]); (Z / "vorschaubilder").mkdir(parents=True, exist_ok=True); (Z / "texte").mkdir(exist_ok=True); (Z / "youtube-shorts-titelbild").mkdir(exist_ok=True)
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
-# 1) Kinder-Cover rendern (tools/kind_cover/cover.js) direkt als cover.jpg der Posts
-L = [{"out": str(ROOT / "posts" / k / "cover.jpg"), "text": v["cover_text"], "acc": v["accent"], "kid": v["kid"]} for k, v in w.P.items()]
-with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
-    json.dump(L, f, ensure_ascii=False)
-npm = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
-subprocess.run(["node", str(ROOT / "tools/kind_cover/cover.js"), f.name], check=True, env={**__import__("os").environ, "NODE_PATH": npm})
+# 1) Szenen-Cover (Person 22.12.2026) liegen fertig als cover.jpg in den Post-Ordnern: nie neu als Porträt rendern
+for k in w.P:
+    assert Image.open(ROOT / "posts" / k / "cover.jpg").size == (1080, 1920), k
 
 
 def dur(p):

@@ -10,7 +10,7 @@ ENV = {**os.environ, "NODE_PATH": subprocess.run(["npm", "root", "-g"], capture_
 KI = "ℹ️ Mit KI-Unterstützung erstellt."
 K = {
  "2026-12-30-alltags-tipp-anziehen-winter-karussell": dict(
-  utc="2026-12-30T08:00:00+00:00", acc="#00A3C4", cover="Will dein Kind sich nicht ANZIEHEN?", titel="Anziehen im Winter: 5 Tipps zum Nachlesen",
+  szene="karussell-anziehen", utc="2026-12-30T08:00:00+00:00", acc="#00A3C4", cover="Will dein Kind sich nicht ANZIEHEN?", titel="Anziehen im Winter: 5 Tipps zum Nachlesen",
   kid=dict(style="short", hair="#3B2A20", skin="#D9A273", skinSh="#C08A5C", mood="shy", teddy=True, pyjama=False, top="#F2B84B", top2="#E39E2E"),
   items=[["Kleidung in der Reihenfolge hinlegen", "Alles liegt der Reihe nach auf dem Boden. So sieht dein Kind, was als Nächstes kommt."],
          ["Erst Matschhose, dann Stiefel, dann Jacke", "Jeden Tag dieselbe Reihenfolge. Nach einer Weile muss niemand mehr erinnern."],
@@ -31,7 +31,7 @@ Matschhose, Stiefel, Jacke, Mütze: Morgens an der Garderobe dauert es oft lange
 #anziehen #kleinkind #winter #kitaalltag #elternsein""",
   fc="Welche Kleidung zieht dein Kind schon ganz allein an? Schreib uns das passende Emoji: 🧤 🧣 🥾 👇"),
  "2027-01-02-eltern-fragen-einschlafritual-karussell": dict(
-  utc="2027-01-02T11:00:00+00:00", acc="#C94B8F", cover="Will dein Kind abends nicht SCHLAFEN?", titel="Einschlafritual: 5 Schritte zum Nachlesen",
+  szene="karussell-schlafen", utc="2027-01-02T11:00:00+00:00", acc="#C94B8F", cover="Will dein Kind abends nicht SCHLAFEN?", titel="Einschlafritual: 5 Schritte zum Nachlesen",
   kid=dict(style="pigtails", hair="#5A3A22", skin="#F4C9A8", skinSh="#E3AE8C", mood="happy", teddy=True, pyjama=True, top="#8FB3E8", top2="#7AA0D8"),
   items=[["Jeden Abend dieselbe Reihenfolge", "Zum Beispiel Schlafanzug, Zähne putzen, Buch, Licht aus. Dein Kind weiß dann, was kommt."],
          ["Licht dimmen, Bildschirme aus", "Am besten schon eine halbe Stunde vor dem Schlafen. So wird es langsam ruhiger."],
@@ -76,22 +76,21 @@ for pid, k in K.items():
     spec = {"type": "carousel", "publish_at": k["utc"], "accent": k["acc"], "cover_text": k["cover"], "kid": k["kid"],
             "design": {"series": "Zum Nachlesen", "topic": "", "title": k["cover"], "badge": "", "items": k["items"], "cta": k["cta"], "share": "Und schick es deiner Kollegin."}}
     (d / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
-        json.dump([{"out": str(d / "c.jpg"), "text": k["cover"], "acc": k["acc"], "kid": k["kid"]}], f, ensure_ascii=False)
     name = f"{pid[8:10]}-{pid[5:7]}_{pid[11:].replace('alltags-tipp-', '').replace('eltern-fragen-', '')}"
     out = Z / name; (out / "tiktok-bilder").mkdir(parents=True, exist_ok=True)
     # TikTok 9:16
-    node(R / "tools/render.js", d, CAR_H="1920"); node(R / "tools/kind_cover/cover.js", f.name)
-    c = Image.open(d / "c.jpg").convert("RGB"); (d / "c.jpg").unlink()
+    node(R / "tools/render.js", d, CAR_H="1920"); node(R / "tools/kind_cover/szenen_kw53_teil2.js", R, d, k["szene"])
+    q = d / (k["szene"] + ".jpg"); c = Image.open(q).convert("RGB"); q.unlink()
     c.save(d / "slide-01.jpg", quality=92); wischen(d / "slide-01.jpg")
     for s in sorted(d.glob("slide-*.jpg")): shutil.copy(s, out / "tiktok-bilder" / s.name)
     # Instagram/Facebook/LinkedIn 4:5
     node(R / "tools/render.js", d)
-    c.crop((0, 215, 1080, 1565)).save(d / "slide-01.jpg", quality=92); wischen(d / "slide-01.jpg")
+    q = c.crop((0, 240, 1080, 1840)); q = q.resize((911, 1350))  # ganze Szene samt Teddy zeigen, nicht abschneiden (Wächter 22.12.)
+    b = Image.new("RGB", (1080, 1350), c.getpixel((5, 5))); b.paste(q, (84, 0)); b.save(d / "slide-01.jpg", quality=92); wischen(d / "slide-01.jpg")
     S = sorted(d.glob("slide-*.jpg"))
     ims = [Image.open(s).convert("RGB") for s in S]
     ims[0].save(out / f"{name}_linkedin.pdf", save_all=True, append_images=ims[1:], resolution=150)
-    alts = [f"Titelbild mit gezeichnetem Kind und Teddy: {k['cover']}"] + [f"{a}: {b}" for a, b in k["items"]] + [f"Abschluss: {k['cta']} Speichern und teilen."]
+    alts = [f"Titelbild mit gezeichneter Szene: {k['cover']}"] + [f"{a}: {b}" for a, b in k["items"]] + [f"Abschluss: {k['cta']} Speichern und teilen."]
     post = {"type": "carousel", "publish_at": k["utc"], "caption": k["caption"], "caption_facebook": k["caption"].replace(f"\n\n{KI}", f"\n👉 Folg der Seite für täglich neues Kita-Wissen\n\n{KI}"),
             "first_comment": k["fc"], "platforms": ["instagram", "facebook"], "images": [{"file": s.name, "alt": a} for s, a in zip(S, alts)], "approved": False}
     (d / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

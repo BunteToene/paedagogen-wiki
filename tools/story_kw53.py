@@ -7,7 +7,7 @@ R = pathlib.Path(__file__).resolve().parent.parent
 S = [("2026-12-28-wiki-wort-regression", "C"), ("2026-12-29-eltern-fragen-einschlafritual-teil-2", "A"),
      ("2026-12-30-5-minuten-idee-silvester-countdown", "B"), ("2026-12-31-wiki-wort-zeitgefuehl", "C"),
      ("2027-01-01-alltags-tipp-gute-vorsaetze", "A"), ("2027-01-02-musik-idee-alle-meine-entchen", "B"),
-     ("2027-01-03-mythos-trocken-mit-drei", "C"), ("2027-01-04-wiki-wort-flow", "A")]
+     ("2027-01-03-mythos-weinen-nach-ferien", "C"), ("2027-01-04-wiki-wort-flow", "A")]
 for reel, v in S:
     utc = f"{reel[:10]}T18:30:00+00:00"
     assert json.loads((R / "posts" / reel / "post.json").read_text())["publish_at"] < utc, reel
