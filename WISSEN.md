@@ -19,6 +19,8 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 - `publish.yml` mit `check=1`: prüft nur die Verbindungen (Meta und YouTube), postet nichts.
 - `tools/reel2/`: Video-Werkzeug (Reel v2: Hook, Untertitel Wort für Wort, Karten, Musik). `build.py <postdir>`; Stimme über `tts_clone.py` (Klon-Modus) bzw. `tts.py`.
 - `tools/yt_thumb.py`: YouTube-Vorschaubild mit großer Frage; `kid_thumb()` mit gezeichnetem Kind (`tools/kind_cover/`).
+- `tools/kind_cover/szene.js`: Cover mit Szene (Standard ab 23.12.2026), Figuren in `figuren.js`, Szenen je Paket in `szenen_kw<Woche>.js`. Aufruf: `node tools/kind_cover/szene.js <szenen-datei> <ausgabeordner>`.
+- `scripts/yt_vorschaubild.py` (Ablauf `yt_vorschaubild.yml`): setzt cover.jpg bei schon hochgeladenen oder geplanten Shorts neu als Vorschaubild.
 - `tools/woche_kw*.py`, `tools/paket_kw*.py`: Generator für ein Wochenpaket (Vorlage für neue Wochen) und Paket-Ordner mit Excel.
 - `tools/zahlen_excel.py`, `tools/dashboard_offline.py`: Zahlen-Excel und Offline-Dashboard aus einem Dashboard-Export. Im Zahlen-Dashboard muss das Feld `format` bei Karussells mit „Karussell“ beginnen (z. B. „Karussell 7 Folien“, Karussell-Test ab 28.12.), sonst zählt das Board sie als Bild.
 - `index.html`: Impressum-Seite (GitHub Pages, noindex).

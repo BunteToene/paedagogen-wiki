@@ -1,0 +1,35 @@
+name: YouTube-Vorschaubilder neu setzen
+
+on:
+  workflow_dispatch:
+    inputs:
+      posts:
+        description: "Post-Ordner, mit Komma getrennt"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yt-vorab
+  cancel-in-progress: false
+
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Vorschaubilder setzen
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          POSTS: ${{ inputs.posts }}
+        run: python scripts/yt_vorschaubild.py "$POSTS"

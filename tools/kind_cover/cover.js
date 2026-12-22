@@ -1,3 +1,4 @@
+// Ersetzt ab Post 23.12.2026 durch szene.js (Person 22.12.2026: Cover immer mit Szene). Nur noch für ältere Porträt-Cover.
 // Cover/Vorschaubild mit gezeichnetem Kind (Person 16.12.2026: Variante A Kinderbuch mit Teddy).
 // node tools/kind_cover/cover.js spec.json   spec = [{out, text, acc, kid:{style,hair,skin,skinSh,mood,teddy,pyjama,top,top2}}]
 // Haarfarbe muss sich vom Akzent-Kreis abheben (blond nicht auf Orange).

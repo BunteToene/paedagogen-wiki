@@ -15,11 +15,16 @@ Z = pathlib.Path(sys.argv[1]); (Z / "vorschaubilder").mkdir(parents=True, exist_
 TAGE = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
 # 1) Kinder-Cover rendern (tools/kind_cover/cover.js) direkt als cover.jpg der Posts
-L = [{"out": str(ROOT / "posts" / k / "cover.jpg"), "text": v["cover_text"], "acc": v["accent"], "kid": v["kid"]} for k, v in w.P.items()]
+L = [{"out": str(ROOT / "posts" / k / "cover.jpg"), "text": v["cover_text"], "acc": v["accent"], "kid": v["kid"]} for k, v in w.P.items() if k < "2026-12-23"]
 with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
     json.dump(L, f, ensure_ascii=False)
 npm = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
 subprocess.run(["node", str(ROOT / "tools/kind_cover/cover.js"), f.name], check=True, env={**__import__("os").environ, "NODE_PATH": npm})
+# Ab 23.12.2026: Cover mit Szene (Person 22.12.2026), nie wieder mit dem Porträt überschreiben
+with tempfile.TemporaryDirectory() as t:
+    subprocess.run(["node", str(ROOT / "tools/kind_cover/szene.js"), str(ROOT / "tools/kind_cover/szenen_kw52.js"), t], check=True, env={**__import__("os").environ, "NODE_PATH": npm})
+    for j in pathlib.Path(t).glob("*.jpg"):
+        shutil.copy(j, ROOT / "posts" / j.stem / "cover.jpg")
 
 
 def dur(p):

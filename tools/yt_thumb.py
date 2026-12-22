@@ -32,7 +32,8 @@ def thumb(cover, text, acc, out):
 
 
 def kid_thumb(text, acc, kid, out, brand="Pädagogik-Wiki"):
-    """Vorschaubild mit gezeichnetem Kind (Person 16.12.: Kinderbuch-Stil mit Teddy, ab Paket 21.12.).
+    """Ersetzt ab Post 23.12.2026 durch tools/kind_cover/szene.js (Cover mit Szene), nur noch für ältere Posts.
+    Vorschaubild mit gezeichnetem Kind (Person 16.12.: Kinderbuch-Stil mit Teddy, ab Paket 21.12.).
     kid = dict für tools/kind_cover/book.js: style (pigtails/curly/short), hair, skin, skinSh, mood (happy/shy/worried), teddy, pyjama, top, top2."""
     import json, subprocess, tempfile, pathlib
     spec = [{"out": str(out), "text": text, "acc": acc, "kid": kid, "brand": brand}]
