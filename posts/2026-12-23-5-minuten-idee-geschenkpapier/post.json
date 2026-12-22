@@ -34,5 +34,15 @@
   },
   "approved": true,
   "video": "video.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": {
+    "youtube": {
+      "state": "scheduled",
+      "publish_at": "2026-12-23T17:00:00Z",
+      "vorab_at": "2026-12-22T13:00:23.742208+00:00",
+      "video_id": "DFVMkCKweNo",
+      "privacy": "private",
+      "thumbnail": "cover.jpg"
+    }
+  }
 }
