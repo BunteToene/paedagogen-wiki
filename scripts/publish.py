@@ -252,6 +252,10 @@ def fb_first_comment(object_id: str, message) -> dict:
 YT_API = "https://www.googleapis.com/youtube/v3"
 
 
+class YTStartError(Exception):
+    """Upload-Start abgelehnt, bevor Daten gesendet wurden: kein Video angelegt."""
+
+
 def yt_access_token() -> str:
     tok = check(requests.post("https://oauth2.googleapis.com/token", data={
         "client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
@@ -281,6 +285,54 @@ def yt_publish(post: dict, post_id: str) -> dict:
         return {"dry_run": True}
     if not all(os.environ.get(n) for n in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
         raise PublishError("YouTube-Zugang (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN) fehlt")
+    st = post.get("status", {}).get("youtube", {})
+    vorab = st.get("vorab") or (st if st.get("state") == "scheduled" else None)
+    if vorab:
+        return yt_finish_vorab(post, vorab)
+    result = yt_upload(post, post_id)
+    return {**result, **yt_comment(post, result["video_id"])}
+
+
+def yt_finish_vorab(post: dict, vorab: dict) -> dict:
+    """Vorab hochgeladenes Short (yt_vorab.py, Wunsch der Person 22.12.: hochkantes Cover vorher von Hand
+    setzen): YouTube schaltet es zur Uhrzeit selbst öffentlich. Hier nur warten, bis es öffentlich ist
+    (höchstens 6 Minuten), dann genau 1 Kommentar-Versuch. Nie neu hochladen."""
+    vid = vorab["video_id"]
+    auth = {"Authorization": f"Bearer {yt_access_token()}"}
+    privacy = None
+    for _ in range(19):
+        try:
+            items = check(requests.get(f"{YT_API}/videos", params={"part": "status", "id": vid}, headers=auth,
+                                       timeout=TIMEOUT), "YT Status").get("items", [])
+            privacy = items[0]["status"].get("privacyStatus") if items else "nicht gefunden"
+        except (PublishError, requests.RequestException) as e:
+            privacy = f"nicht lesbar ({scrub(str(e))[:80]})"
+        if privacy == "public":
+            break
+        time.sleep(20)
+    result = {**{k: v for k, v in vorab.items() if k not in ("state",)}, "privacy": privacy, "vorab": True}
+    return {**result, **yt_comment(post, vid)}
+
+
+def yt_comment(post: dict, vid: str) -> dict:
+    """Erster Kommentar unter dem Short: genau 1 Versuch, nie wiederholen."""
+    yt = post.get("youtube") or {}
+    if not yt.get("comment"):
+        return {}
+    try:
+        auth = {"Authorization": f"Bearer {yt_access_token()}"}
+        c = check(requests.post(f"{YT_API}/commentThreads", params={"part": "snippet"}, headers=auth,
+                                json={"snippet": {"videoId": vid, "topLevelComment": {
+                                    "snippet": {"textOriginal": yt["comment"]}}}}, timeout=TIMEOUT),
+                  "YT Kommentar")
+        return {"comment_id": c.get("id")}
+    except (PublishError, requests.RequestException) as e:
+        return {"comment_error": scrub(str(e))[:200]}
+
+
+def yt_upload(post: dict, post_id: str, publish_at: str = "") -> dict:
+    """Upload, Vorschaubild, Playlist. Mit publish_at: privat hochladen, YouTube veröffentlicht zur Uhrzeit."""
+    yt = post["youtube"]
     access = yt_access_token()
     auth = {"Authorization": f"Bearer {access}"}
     meta = {
@@ -293,7 +345,8 @@ def yt_publish(post: dict, post_id: str) -> dict:
             "defaultAudioLanguage": "de",
         },
         "status": {
-            "privacyStatus": "public",
+            "privacyStatus": "private" if publish_at else "public",
+            **({"publishAt": publish_at} if publish_at else {}),
             "selfDeclaredMadeForKids": False,  # Zielgruppe: Eltern und Fachkräfte
             "containsSyntheticMedia": True,    # geklonte KI-Stimme
         },
@@ -306,7 +359,8 @@ def yt_publish(post: dict, post_id: str) -> dict:
                  "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(video_path.stat().st_size)},
         data=json.dumps(meta), timeout=TIMEOUT)
     if init.status_code >= 400:
-        raise PublishError(f"YT Start: HTTP {init.status_code} {init.text[:200]}")
+        # Vor dem Senden der Datei: es ist sicher kein Video angelegt (z. B. Tageslimit "quotaExceeded").
+        raise YTStartError(f"YT Start: HTTP {init.status_code} {init.text[:200]}")
     with open(video_path, "rb") as fh:
         up = requests.put(init.headers["Location"], data=fh,
                           headers={**auth, "Content-Type": "video/mp4"}, timeout=600)
@@ -325,16 +379,6 @@ def yt_publish(post: dict, post_id: str) -> dict:
             result["thumbnail"] = thumb
         except (PublishError, requests.RequestException, OSError) as e:
             result["thumbnail_error"] = scrub(str(e))[:200]
-
-    if yt.get("comment"):
-        try:
-            c = check(requests.post(f"{YT_API}/commentThreads", params={"part": "snippet"}, headers=auth,
-                                    json={"snippet": {"videoId": vid, "topLevelComment": {
-                                        "snippet": {"textOriginal": yt["comment"]}}}}, timeout=TIMEOUT),
-                      "YT Kommentar")
-            result["comment_id"] = c.get("id")
-        except (PublishError, requests.RequestException) as e:
-            result["comment_error"] = scrub(str(e))[:200]
 
     if not yt.get("playlist_id"):
         # Serie aus dem Ordnernamen -> Playlist aus posts/playlists.json (angelegt von yt_setup.py)
@@ -470,7 +514,9 @@ def claim(pj: pathlib.Path, todo: list) -> bool:
     if any(status.get(p, {}).get("state") in ("done", "failed", "posting") for p in todo):
         return False
     for p in todo:
-        status[p] = {"state": "posting", "since": dt.datetime.now(dt.timezone.utc).isoformat()}
+        old = status.get(p, {})
+        status[p] = {"state": "posting", "since": dt.datetime.now(dt.timezone.utc).isoformat(),
+                     **({"vorab": old} if old.get("state") == "scheduled" else {})}
     pj.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if git("commit", "-qam", f"Wird veröffentlicht: {pj.parent.name}") and git("push", "-q", "origin", "HEAD:main"):
         return True
