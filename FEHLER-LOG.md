@@ -4,6 +4,8 @@ Technische Lehren, neueste oben. Format: Datum | Fehler. Ursache. So vermeiden. 
 
 | Datum | Lehre | Team |
 |---|---|---|
+| 22.12.2026 | Auf der Titelseite der Karussells war der Teddy abgeschnitten (vor dem Push gefunden). Ursache: fester Ausschnitt aus dem hochkanten Cover auf 4:5. So vermeiden: ganze Szene verkleinern statt zuschneiden und Seite 1 ansehen. | content |
+| 22.12.2026 | Ein Post für 20:00 sagte „heute Abend“, obwohl der Tipp da zu spät kommt (vor dem Push gefunden). Ursache: Texte ohne Blick auf die Uhrzeit geschrieben. So vermeiden: jedes „heute“ und „morgen“ gegen Tag und Uhrzeit des Posts prüfen. | content |
 | 22.12.2026 | Nach dem Wechsel auf Szenen-Cover hätte das Paket-Skript die neuen Cover beim nächsten Lauf wieder mit Porträts überschrieben (vor dem Push gefunden). Ursache: Aufrufer der alten Vorlage nicht gesucht. So vermeiden: bei jedem Werkzeugwechsel per grep alle Aufrufer finden und im selben Schritt umstellen. | projekt-waechter |
 | 22.12.2026 | Die fallende Betonung vor dem Punkt klang in den Videos abgeschnitten (Hinweis der Person). Ursache: `tts_clone.py` schnitt am Satzende alles unter 2 % der Spitze ab und ließ nur 20 ms stehen. So vermeiden: Schnitt erst bei 45 dB unter dem lautesten Stück, danach 0,15 s sanft ausklingen lassen, nach jedem Punkt mindestens 0,5 s Pause, nach „Eins.“ mindestens 0,3 s; im fertigen Video das Ende jedes Satzes messen. | content-team |
 | 22.12.2026 | Die Stimm-Umgebung startete nicht (`torch.jit.script` fehlt). Ursache: neueste torch-Version ohne feste Angabe installiert. So vermeiden: `torch==2.8.0` und `torchaudio==2.8.0` festschreiben und vor dem Sprechen einen Probesatz erzeugen. | software-team |
