@@ -34,5 +34,15 @@
   },
   "approved": true,
   "video": "video.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": {
+    "youtube": {
+      "state": "scheduled",
+      "publish_at": "2026-12-28T12:00:00Z",
+      "vorab_at": "2026-12-22T13:58:01.990016+00:00",
+      "video_id": "RS6105t8_A4",
+      "privacy": "private",
+      "thumbnail": "cover.jpg"
+    }
+  }
 }
