@@ -19,6 +19,7 @@ Bei Widerspruch zwischen Memory und Akte gilt die Akte. Gesetz, Datenschutz und 
 - Videos: Reel-v2-Format (`tools/reel2/build.py`), Hook ab Sekunde 0, feste Länge 22–25 s, nie über 26 s (Person 16.12.2026). Stimme: die geklonte Stimme (`CLONE`, `tts_clone.py`) für alle Videos (fest seit 16.12.2026), Sprechtext genau nach der Sprechregie anpassen und jeden Satz per Whisper prüfen.
 - Cover-/Hook-Frage nennt, wer gemeint ist („Sollten Kinder sofort teilen?“), kurz.
 - Cover und Vorschaubilder: sauberer einfarbiger Hintergrund, nie durchscheinender Text. Mit gezeichnetem Kind im Kinderbuch-Stil und Teddy (`tools/kind_cover`): auf Instagram/Facebook seit 16.12.2026, überall ab 21.12.2026. Nie Fotos echter Kinder, nie KI-Bilder von Kindern.
+- Logo (Person 22.12.2026, feste Regel für alle Plattformen): gestapeltes Logo oben in der Mitte auf jedem Cover und Vorschaubild („Pädagogik“, darunter die bunten Kästchen W-I-K-I). `tools/kind_cover/cover.js` setzt es als Standard; keine andere Logo-Variante.
 - Bilder nur aus eigenen Vorlagen und freien Grafiken mit Lizenz (unDraw, Open Peeps, Lucide).
 - Tipp-Kästen und Untertitel dürfen sich nie berühren oder überlappen.
 - Kein „by …“-Hinweis auf eine Firma, Account bleibt neutral. KI-Hinweis bleibt in der Bio, keine Werbung ohne Kennzeichnung.
