@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Tipp für Spielbesuch: Lege zwei gleiche Schaufeln oder Autos hin. So können beide dasselbe tun, ohne teilen zu müssen. 🚗🚗👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }

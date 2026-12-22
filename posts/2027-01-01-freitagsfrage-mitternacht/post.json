@@ -32,7 +32,7 @@
     "thumbnail": "cover.jpg",
     "comment": "Und wie war der Morgen danach? 😴 Schreib uns, um wie viel Uhr dein Kind heute wach war. 👇"
   },
-  "approved": false,
+  "approved": true,
   "video": "video.mp4",
   "cover": "cover.jpg"
 }
