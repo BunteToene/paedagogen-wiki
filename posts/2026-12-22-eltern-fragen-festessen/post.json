@@ -37,24 +37,28 @@
   "cover": "cover.jpg",
   "status": {
     "youtube": {
-      "state": "posting",
-      "since": "2026-12-22T19:00:05.192184+00:00",
-      "vorab": {
-        "state": "scheduled",
-        "publish_at": "2026-12-22T19:00:00Z",
-        "vorab_at": "2026-12-22T12:58:50.462778+00:00",
-        "video_id": "-qRpcA7SJZ4",
-        "privacy": "private",
-        "thumbnail": "cover.jpg"
-      }
+      "state": "done",
+      "at": "2026-12-22T19:00:05.002841+00:00",
+      "publish_at": "2026-12-22T19:00:00Z",
+      "vorab_at": "2026-12-22T12:58:50.462778+00:00",
+      "video_id": "-qRpcA7SJZ4",
+      "privacy": "public",
+      "thumbnail": "cover.jpg",
+      "vorab": true,
+      "comment_id": "Ugwa2ryGo4dJz5PEUXt4AaABAg"
     },
     "instagram": {
-      "state": "posting",
-      "since": "2026-12-22T19:00:05.192165+00:00"
+      "state": "done",
+      "at": "2026-12-22T19:00:05.002841+00:00",
+      "media_id": "18111538028142823",
+      "first_comment_error": "IG Kommentar: HTTP 400 This API call does not support the requested response format",
+      "first_comment_note": "evtl. trotzdem gepostet, nicht wiederholen"
     },
     "facebook": {
-      "state": "posting",
-      "since": "2026-12-22T19:00:05.192182+00:00"
+      "state": "done",
+      "at": "2026-12-22T19:00:05.002841+00:00",
+      "video_id": "2245947972801641",
+      "first_comment_id": "2245947972801641_1195251459666079"
     }
   }
 }
