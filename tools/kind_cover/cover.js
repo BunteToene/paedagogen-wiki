@@ -5,10 +5,10 @@
 const fs=require('fs'),path=require('path');const {child}=require('./book.js');const {chromium}=require('playwright');
 const FONT=path.resolve(__dirname,'../outfit.woff2');
 const LC=['#F6A620','#72B52B','#00A3C4','#C94B8F'];
-// Neues Logo oben (Person 22.12.2026): „Pädagogik“ und die bunten WIKI-Bauklötze, weiß auf Navy.
+// Neues Logo oben, gestapelt (Person 22.12.2026, Standard; 'zeile' und 'alt' nur noch als Option): „Pädagogik“ und die bunten WIKI-Bauklötze, weiß auf Navy.
 const blk=(sz)=>'WIKI'.split('').map((l,i)=>`<span style="display:inline-flex;width:${sz}px;height:${sz}px;border-radius:${sz*0.19}px;background:${LC[i]};transform:rotate(${[-6,4,-3,6][i]}deg);align-items:center;justify-content:center;font-size:${sz*0.8}px;color:${i==3?'#fff':'#1B2550'};margin:0 ${sz*0.06}px;box-shadow:0 ${sz*0.05}px 0 rgba(0,0,0,.25)">${l}</span>`).join('');
 const logo=(m)=>m==='zeile'?`<div style="position:absolute;top:140px;width:100%;display:flex;justify-content:center;align-items:center;gap:22px;font-size:64px;letter-spacing:-1px">Pädagogik<span style="display:inline-flex">${blk(66)}</span></div>`
- :m==='block'?`<div style="position:absolute;top:96px;width:100%;text-align:center"><div style="font-size:84px;line-height:1;letter-spacing:-2px">Pädagogik</div><div style="margin-top:14px;display:flex;justify-content:center">${blk(80)}</div></div>`
+ :m!=='alt'?`<div style="position:absolute;top:96px;width:100%;text-align:center"><div style="font-size:84px;line-height:1;letter-spacing:-2px">Pädagogik</div><div style="margin-top:14px;display:flex;justify-content:center">${blk(80)}</div></div>`
  :`<div class=brand>Pädagogik-Wiki</div>`;
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 (async()=>{const spec=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
