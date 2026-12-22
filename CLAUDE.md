@@ -20,6 +20,7 @@ Bei Widerspruch zwischen Memory und Akte gilt die Akte. Gesetz, Datenschutz und 
 - Cover-/Hook-Frage nennt, wer gemeint ist („Sollten Kinder sofort teilen?“), kurz.
 - Cover und Vorschaubilder: sauberer einfarbiger Hintergrund, nie durchscheinender Text. Mit gezeichnetem Kind im Kinderbuch-Stil und Teddy (`tools/kind_cover`): auf Instagram/Facebook seit 16.12.2026, überall ab 21.12.2026. Nie Fotos echter Kinder, nie KI-Bilder von Kindern.
 - Logo (Person 22.12.2026, feste Regel für alle Plattformen): gestapeltes Logo oben in der Mitte auf jedem Cover und Vorschaubild („Pädagogik“, darunter die bunten Kästchen W-I-K-I). `tools/kind_cover/cover.js` setzt es als Standard; keine andere Logo-Variante.
+- Feste Regel (Person 22.12.2026): Alte Fehler nie wiederholen, alles muss auf allen Plattformen gleich gut aussehen. Vor jeder Übergabe jedes Cover im Rasterausschnitt jeder Plattform prüfen (YouTube App und Web 2:3, Instagram, Facebook, TikTok 3:4, LinkedIn): Logo, Frage und Kindergesicht nur zwischen 260 und 1660 px bei 1080×1920.
 - Bilder nur aus eigenen Vorlagen und freien Grafiken mit Lizenz (unDraw, Open Peeps, Lucide).
 - Tipp-Kästen und Untertitel dürfen sich nie berühren oder überlappen.
 - Kein „by …“-Hinweis auf eine Firma, Account bleibt neutral. KI-Hinweis bleibt in der Bio, keine Werbung ohne Kennzeichnung.
