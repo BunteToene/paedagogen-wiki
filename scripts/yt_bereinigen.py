@@ -4,6 +4,7 @@ Gibt zusätzlich je Video aus, ob ein eigenes Vorschaubild gesetzt ist (nur lese
 Läuft über .github/workflows/yt_bereinigen.yml; DRY_RUN=1 zeigt nur an.
 """
 import os
+import re
 import pathlib
 import sys
 
@@ -21,6 +22,17 @@ DRY = os.environ.get("DRY_RUN") == "1"
 def fix(t):
     for a, b in OLD:
         t = t.replace(a, b)
+    return t
+
+
+def fix_title(t):
+    """Person 22.12.2026: im Titel neben #shorts auch #eltern und #kita (höchstens 100 Zeichen)."""
+    t = re.sub(r"\s+", " ", fix(t)).strip()
+    low = t.lower()
+    for tag in ("#shorts", "#eltern", "#kita"):
+        if tag not in low.split() and len(t) + len(tag) + 1 <= 100:
+            t += " " + tag
+            low = t.lower()
     return t
 
 
@@ -42,10 +54,10 @@ def main():
                           headers=auth, timeout=60).json().get("items", [])
         for v in vs:
             sn = v["snippet"]
-            new = {"title": fix(sn["title"]), "description": fix(sn.get("description", "")),
+            new = {"title": fix_title(sn["title"]) if v["status"]["privacyStatus"] == "public" else fix(sn["title"]), "description": fix(sn.get("description", "")),
                    "tags": [fix(t) for t in sn.get("tags", [])]}
             need = new["title"] != sn["title"] or new["description"] != sn.get("description", "") or new["tags"] != sn.get("tags", [])
-            print(f"{v['id']} | {v['status']['privacyStatus']} | {sn['publishedAt'][:10]} | {sn['title'][:60]} | {'ändern' if need else 'ok'}")
+            print(f"{v['id']} | {v['status']['privacyStatus']} | {sn['publishedAt'][:10]} | {sn['title']} -> {new['title'] if need else 'ok'}")
             if need and not DRY:
                 body = {"id": v["id"], "snippet": {**new, "categoryId": sn.get("categoryId", "27"),
                         **({"defaultLanguage": sn["defaultLanguage"]} if sn.get("defaultLanguage") else {}),

@@ -8,9 +8,9 @@ on:
         required: false
         default: ""
   schedule:
-    # 23:00 UTC, nach dem letzten Post des Tages: nutzt den Rest des Tageskontingents (Neustart 08:00 UTC),
+    # 07:00 UTC, kurz vor dem Neustart des Tageskontingents (08:00 UTC): nutzt nur den Rest des Vortags,
     # die Posts des Tages haben ihr volles Kontingent. Tut nichts mehr, sobald alle Deckblätter getauscht sind.
-    - cron: "0 23 * * *"
+    - cron: "0 7 * * *"
 
 permissions:
   contents: write
