@@ -4,6 +4,7 @@ Technische Lehren, neueste oben. Format: Datum | Fehler. Ursache. So vermeiden. 
 
 | Datum | Lehre | Team |
 |---|---|---|
+| 22.12.2026 | Beim Zusammenlegen ähnlicher Regeln fiel eine jüngere Formulierung weg, und eine offene Frage stand plötzlich als Regel da (vor der Übergabe gefunden). Ursache: Fassungen nicht mit Datum nebeneinandergestellt. So vermeiden: alle Fassungen mit Datum vergleichen, Unterschiede vorlegen, offene Punkte offen lassen. | content |
 | 22.12.2026 | Auf der Titelseite der Karussells war der Teddy abgeschnitten (vor dem Push gefunden). Ursache: fester Ausschnitt aus dem hochkanten Cover auf 4:5. So vermeiden: ganze Szene verkleinern statt zuschneiden und Seite 1 ansehen. | content |
 | 22.12.2026 | Ein Post für 20:00 sagte „heute Abend“, obwohl der Tipp da zu spät kommt (vor dem Push gefunden). Ursache: Texte ohne Blick auf die Uhrzeit geschrieben. So vermeiden: jedes „heute“ und „morgen“ gegen Tag und Uhrzeit des Posts prüfen. | content |
 | 22.12.2026 | Nach dem Wechsel auf Szenen-Cover hätte das Paket-Skript die neuen Cover beim nächsten Lauf wieder mit Porträts überschrieben (vor dem Push gefunden). Ursache: Aufrufer der alten Vorlage nicht gesucht. So vermeiden: bei jedem Werkzeugwechsel per grep alle Aufrufer finden und im selben Schritt umstellen. | projekt-waechter |

@@ -1,5 +1,5 @@
 # Wissen Pädagogen-Wiki
-Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 21.12.2026.
+Spiegel der Akte (Ziel, Stand, Wo liegt was), ohne interne Angaben. Stand: 22.12.2026.
 
 Marke seit 22.12.2026: Pädagogik-Wiki (vorher Pädagogen-Wiki). Repo paedagogik-wiki, Medien unter buntetoene.github.io/paedagogik-wiki/posts.
 
@@ -18,7 +18,7 @@ Kurze Kita-Wissensvideos für Erzieher:innen, Eltern und Kita-Teams. Ein Jahr la
 - `scripts/yt_setup.py` (`yt_setup.yml`, nur von Hand starten): legt Playlists je Serie an, sortiert Shorts ein und setzt Kanalbeschreibung und Schlagwörter (Person 17.12.2026). `posts/playlists.json` = Serie → Playlist.
 - `publish.yml` mit `check=1`: prüft nur die Verbindungen (Meta und YouTube), postet nichts.
 - `tools/reel2/`: Video-Werkzeug (Reel v2: Hook, Untertitel Wort für Wort, Karten, Musik). `build.py <postdir>`; Stimme über `tts_clone.py` (Klon-Modus) bzw. `tts.py`.
-- `tools/yt_thumb.py`: YouTube-Vorschaubild mit großer Frage; `kid_thumb()` mit gezeichnetem Kind (`tools/kind_cover/`).
+- `tools/yt_thumb.py`: altes YouTube-Vorschaubild, nicht mehr verwenden. Seit dem Paket 21.12.2026 ist `cover.jpg` das eine Cover für alle Plattformen.
 - `tools/kind_cover/szene.js`: Cover mit Szene (Standard ab 23.12.2026), Figuren in `figuren.js`, Szenen je Paket in `szenen_kw<Woche>.js`. Aufruf: `node tools/kind_cover/szene.js <szenen-datei> <ausgabeordner>`.
 - `scripts/yt_vorschaubild.py` (Ablauf `yt_vorschaubild.yml`): setzt cover.jpg bei schon hochgeladenen oder geplanten Shorts neu als Vorschaubild.
 - `tools/woche_kw*.py`, `tools/paket_kw*.py`: Generator für ein Wochenpaket (Vorlage für neue Wochen) und Paket-Ordner mit Excel.
