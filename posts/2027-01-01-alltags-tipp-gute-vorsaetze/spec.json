@@ -1,0 +1,152 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-01T12:00:00+00:00",
+ "uhrzeit": "13:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#F6A620",
+ "suchwort": "Gute Vorsätze Eltern",
+ "teil2": false,
+ "hook_varianten": [
+  "Brauchen Eltern gute Vorsätze?",
+  "Ein Vorsatz reicht völlig",
+  "Der Vorsatz, den sich dein Kind wünscht",
+  "Nicht zehn Vorsätze, sondern einer",
+  "3 kleine Vorsätze für Familien"
+ ],
+ "cover_text": "Hat dein Kind einen VORSATZ?",
+ "kid": {
+  "style": "curly",
+  "hair": "#1E1A1A",
+  "skin": "#D9A274",
+  "skinSh": "#BF8659",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#00A3C4",
+  "top2": "#008CA8"
+ },
+ "design": {
+  "series": "Alltags-Tipp",
+  "scenes": [
+   [
+    "Brauchen Eltern gute Vorsätze?",
+    "Einer reicht völlig."
+   ],
+   [
+    "Spielzeit",
+    "Jeden Tag zehn Minuten nur spielen."
+   ],
+   [
+    "Am Tisch",
+    "Beim Essen bleibt das Handy weg."
+   ],
+   [
+    "Am Abend",
+    "Abends das Schönste vom Tag erzählen."
+   ],
+   [
+    "Welcher passt zu euch?<br>1, 2 oder 3",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Gute Vorsätze für Eltern: Einer reicht völlig 👇\n\nNeues Jahr, lange Liste? Für den Familienalltag reicht ein kleiner Vorsatz. Drei Vorschläge: jeden Tag zehn Minuten nur spielen, beim Essen bleibt das Handy weg oder abends das Schönste vom Tag erzählen. Such dir einen aus, kleine Vorsätze halten oft länger.\n\n💬 Welcher passt zu euch? Schreib 1, 2 oder 3.\n📌 Speichern, damit der Vorsatz im Februar noch da ist.\n➡️ Schick es an den anderen Elternteil.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#gutevorsätze #neujahr #elternsein #familienalltag #kita",
+ "first_comment": "Frag dein Kind doch selbst: Was wollen wir dieses Jahr öfter zusammen machen? Die Antworten sind meist überraschend einfach. 🌟👇",
+ "youtube": {
+  "title": "Gute Vorsätze für Eltern: Einer reicht völlig #shorts #eltern #kita",
+  "description": "Gute Vorsätze für Eltern müssen nicht groß sein. Einer reicht völlig.\n\nDrei Vorschläge zum Aussuchen: jeden Tag zehn Minuten nur spielen, beim Essen bleibt das Handy weg und abends das Schönste vom Tag erzählen. Kleine Vorsätze halten oft länger.\n\nWelcher passt zu euch? Schreib 1, 2 oder 3.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#gutevorsätze #neujahr #elternsein #pädagogik #erzieher #shorts",
+  "tags": [
+   "Gute Vorsätze Eltern",
+   "Vorsätze Familie",
+   "Neujahr mit Kindern",
+   "Zeit mit Kindern",
+   "Alltags-Tipp",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Frag dein Kind doch selbst: Was wollen wir dieses Jahr öfter zusammen machen? Die Antworten sind meist überraschend einfach. 🌟👇"
+ },
+ "tiktok": "Gute Vorsätze für Eltern 🌟 Einer reicht völlig. Welcher passt zu euch? Schreib 1, 2 oder 3! #gutevorsätze #neujahr #elternsein #familienalltag #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Brauchen Eltern gute Vorsätze?",
+   "Einer reicht völlig."
+  ],
+  "bar": [
+   "Gute Vorsätze für Eltern",
+   "Alltags-Tipp Nr. 5"
+  ],
+  "promise": [
+   "Klein anfangen<br>reicht.",
+   "Drei Vorschläge:"
+  ],
+  "items": [
+   [
+    "Jeden Tag zehn Minuten nur spielen.",
+    "Spielzeit"
+   ],
+   [
+    "Beim Essen bleibt das Handy weg.",
+    "Am Tisch"
+   ],
+   [
+    "Abends das Schönste vom Tag erzählen.",
+    "Am Abend"
+   ]
+  ],
+  "why": "Kleine Vorsätze halten oft länger.",
+  "end": [
+   "Welcher passt zu euch?<br>1, 2 oder 3",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Gute Vorsätze für Eltern müssen nicht groß sein.",
+   "Einer reicht völlig.",
+   "Drei Vorschläge zum Aussuchen:",
+   "Eins. Jeden Tag zehn Minuten nur spielen.",
+   "Zwei. Beim Essen bleibt das Handy weg.",
+   "Drei. Abends das Schönste vom Tag erzählen.",
+   "Kleine Vorsätze halten oft länger.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Einer",
+   null,
+   "spielen",
+   "Handy",
+   "Schönste",
+   "länger",
+   null
+  ],
+  "story": {
+   "frage_a": "Was ist euer Vorsatz für 2027?"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

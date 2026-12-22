@@ -1,0 +1,47 @@
+{
+ "type": "carousel",
+ "publish_at": "2026-12-30T08:00:00+00:00",
+ "accent": "#00A3C4",
+ "cover_text": "Will dein Kind sich nicht ANZIEHEN?",
+ "kid": {
+  "style": "short",
+  "hair": "#3B2A20",
+  "skin": "#D9A273",
+  "skinSh": "#C08A5C",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Zum Nachlesen",
+  "topic": "",
+  "title": "Will dein Kind sich nicht ANZIEHEN?",
+  "badge": "",
+  "items": [
+   [
+    "Kleidung in der Reihenfolge hinlegen",
+    "Alles liegt der Reihe nach auf dem Boden. So sieht dein Kind, was als Nächstes kommt."
+   ],
+   [
+    "Erst Matschhose, dann Stiefel, dann Jacke",
+    "Jeden Tag dieselbe Reihenfolge. Nach einer Weile muss niemand mehr erinnern."
+   ],
+   [
+    "Handschuhe mit Band an der Jacke",
+    "Das Band läuft durch beide Ärmel. Dann geht keiner verloren und das Suchen entfällt."
+   ],
+   [
+    "Fünf Minuten mehr einplanen",
+    "Mit etwas Luft darf dein Kind selbst probieren. Das geht am Anfang langsamer, später schneller."
+   ],
+   [
+    "Den letzten Schritt macht dein Kind",
+    "Du hältst den Reißverschluss unten fest, dein Kind zieht ihn hoch. So hat es das selbst geschafft."
+   ]
+  ],
+  "cta": "Was ist bei euch das schwierigste Teil?",
+  "share": "Und schick es deiner Kollegin."
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-04T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#C94B8F",
+ "suchwort": "Kind trödelt",
+ "teil2": false,
+ "hook_varianten": [
+  "Trödelt dein Kind jeden Morgen?",
+  "Warum dein Kind dich nicht hört",
+  "Trödeln ist selten Absicht",
+  "Nicht trotzig, sondern vertieft",
+  "3 Dinge gegen den Morgenstress"
+ ],
+ "cover_text": "Trödelt dein Kind jeden MORGEN?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#1E1A1A",
+  "skin": "#B57A50",
+  "skinSh": "#9A623C",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#7FA7D9",
+  "top2": "#6A92C6"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Trödelt dein Kind jeden Morgen?",
+    "Wiki-Wort: Flow"
+   ],
+   [
+    "Zeit",
+    "Zehn Minuten früher anfangen."
+   ],
+   [
+    "Nähe",
+    "Hingehen, statt zu rufen."
+   ],
+   [
+    "Abschluss",
+    "Das Spiel kurz beenden lassen."
+   ],
+   [
+    "Wobei trödelt dein Kind am meisten?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kind trödelt morgens? Oft steckt es im Flow 👇\n\nDu rufst zum dritten Mal, und dein Kind sitzt immer noch bei den Bausteinen. Das ist selten Absicht. Oft ist es so vertieft, dass es dich kaum hört. Fachleute nennen das Flow. Das hilft: zehn Minuten früher anfangen, hingehen, statt zu rufen, und das Spiel kurz beenden lassen.\n\n💬 Wobei trödelt dein Kind am meisten? Ein Wort reicht.\n📌 Speichern für morgen früh.\n➡️ Schick es an Eltern, die morgens auch spät dran sind.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#trödeln #kindtrödelt #flow #kitaalltag #elternsein",
+ "first_comment": "Satz zum Ausprobieren: „Noch drei Steine, dann ziehen wir die Schuhe an.“ So hat das Spiel ein Ende, das dein Kind selbst schafft. 🧱👇",
+ "youtube": {
+  "title": "Kind trödelt morgens? Das steckt oft dahinter #shorts #eltern #kita",
+  "description": "Kind trödelt morgens? Oft ist es im Flow, also ganz vertieft.\n\nDrei Dinge helfen dabei: zehn Minuten früher anfangen, hingehen, statt zu rufen, und das Spiel kurz beenden lassen. Dein Kind trödelt selten mit Absicht.\n\nWobei trödelt dein Kind am meisten? Ein Wort reicht.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#trödeln #kindtrödelt #flow #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind trödelt morgens",
+   "Kind trödelt beim Anziehen",
+   "Morgenroutine mit Kind",
+   "Flow Kinder",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Satz zum Ausprobieren: „Noch drei Steine, dann ziehen wir die Schuhe an.“ So hat das Spiel ein Ende, das dein Kind selbst schafft. 🧱👇"
+ },
+ "tiktok": "Kind trödelt morgens? 🧱 Oft steckt es im Flow. Drei Dinge helfen. Wobei trödelt dein Kind am meisten? #trödeln #kindtrödelt #flow #kitaalltag #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Trödelt dein Kind jeden Morgen?",
+   "Wiki-Wort: Flow"
+  ],
+  "bar": [
+   "Kind trödelt morgens",
+   "Wiki-Wort Nr. 18"
+  ],
+  "promise": [
+   "Es ist gerade<br>ganz vertieft.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Zehn Minuten früher anfangen.",
+    "Zeit"
+   ],
+   [
+    "Hingehen, statt zu rufen.",
+    "Nähe"
+   ],
+   [
+    "Das Spiel kurz beenden lassen.",
+    "Abschluss"
+   ]
+  ],
+  "why": "Dein Kind trödelt selten mit Absicht.",
+  "end": [
+   "Wobei trödelt dein Kind am meisten?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind morgens trödelt, ist es oft im Flow.",
+   "Es ist ganz vertieft.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Zehn Minuten früher anfangen.",
+   "Zwei. Hingehen, statt zu rufen.",
+   "Drei. Das Spiel kurz beenden lassen.",
+   "Dein Kind trödelt selten mit Absicht.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "vertieft",
+   null,
+   "früher",
+   "Hingehen",
+   "Spiel",
+   "Absicht",
+   null
+  ],
+  "story": {
+   "frage": "Hat dein Kind heute Morgen getrödelt?",
+   "ja": "Ja, natürlich",
+   "nein": "Nein, ganz schnell"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

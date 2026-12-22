@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-30T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#00A3C4",
+ "suchwort": "Kind räumt nicht auf",
+ "teil2": false,
+ "hook_varianten": [
+  "Dein Kind räumt nicht auf?",
+  "Aufräumen ohne Streit",
+  "So räumt dein Kind mit auf ohne Meckern",
+  "Nicht schimpfen, sondern spielen",
+  "3 Aufräumspiele für fünf Minuten"
+ ],
+ "cover_text": "Will dein Kind nicht AUFRÄUMEN?",
+ "kid": {
+  "style": "short",
+  "hair": "#8A3B1E",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#72B52B",
+  "top2": "#5E9A22"
+ },
+ "design": {
+  "series": "5-Minuten-Idee",
+  "scenes": [
+   [
+    "Dein Kind räumt nicht auf?",
+    "Mach ein Spiel daraus."
+   ],
+   [
+    "Farben",
+    "Alles Rote einsammeln."
+   ],
+   [
+    "Lied",
+    "Ein Lied lang aufräumen."
+   ],
+   [
+    "Garage",
+    "Die Autos in die Garage fahren."
+   ],
+   [
+    "Was bleibt bei euch immer liegen?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kind räumt nicht auf? 3 Spiele, die nur fünf Minuten dauern 👇\n\n„Räum dein Zimmer auf“ ist für kleine Kinder ein riesiger Berg. Leichter geht es als Spiel: erst alles Rote einsammeln, ein Lied lang aufräumen oder die Autos in die Garage fahren. Kleine Aufgaben sind für Kinder leichter.\n\n💬 Was bleibt bei euch immer liegen? Ein Wort reicht.\n📌 Speichern für heute Abend.\n➡️ Schick es an Eltern mit vollem Kinderzimmer.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#aufräumen #kinderzimmer #kleinkind #elternsein #kita",
+ "first_comment": "Hilft vielen Kindern: ein Foto vom aufgeräumten Regal an die Wand kleben. Dann sieht es, wo alles hingehört. 📷👇",
+ "youtube": {
+  "title": "Kind räumt nicht auf? 3 Aufräumspiele für 5 Minuten #shorts #eltern #kita",
+  "description": "Kind räumt nicht auf? Mach ein Spiel daraus. Das dauert nur fünf Minuten.\n\nDrei Ideen zum Ausprobieren: alles Rote einsammeln, ein Lied lang aufräumen und die Autos in die Garage fahren. Kleine Aufgaben sind für Kinder leichter.\n\nWas bleibt bei euch immer liegen? Ein Wort reicht.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#aufräumen #kinderzimmer #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind räumt nicht auf",
+   "Aufräumen mit Kindern",
+   "Aufräumspiel",
+   "Kinderzimmer aufräumen",
+   "5-Minuten-Idee",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Hilft vielen Kindern: ein Foto vom aufgeräumten Regal an die Wand kleben. Dann sieht es, wo alles hingehört. 📷👇"
+ },
+ "tiktok": "Kind räumt nicht auf? 🧸 Drei Aufräumspiele für fünf Minuten. Was bleibt bei euch immer liegen? #aufräumen #kinderzimmer #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Dein Kind räumt nicht auf?",
+   "Mach ein Spiel daraus."
+  ],
+  "bar": [
+   "Aufräumen mit Kindern",
+   "5-Minuten-Idee Nr. 9"
+  ],
+  "promise": [
+   "Fünf Minuten,<br>kein Streit.",
+   "Drei Ideen:"
+  ],
+  "items": [
+   [
+    "Alles Rote einsammeln.",
+    "Farben"
+   ],
+   [
+    "Ein Lied lang aufräumen.",
+    "Lied"
+   ],
+   [
+    "Die Autos in die Garage fahren.",
+    "Garage"
+   ]
+  ],
+  "why": "Kleine Aufgaben sind für Kinder leichter.",
+  "end": [
+   "Was bleibt bei euch immer liegen?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind nicht aufräumen will, mach ein Spiel daraus.",
+   "Das dauert nur fünf Minuten.",
+   "Drei Ideen zum Ausprobieren:",
+   "Eins. Alles Rote einsammeln.",
+   "Zwei. Ein Lied lang aufräumen.",
+   "Drei. Die Autos in die Garage fahren.",
+   "Kleine Aufgaben sind für Kinder leichter.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "fünf",
+   null,
+   "Rote",
+   "Lied",
+   "Garage",
+   "Aufgaben",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

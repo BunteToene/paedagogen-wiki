@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-29T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#D81F4C",
+ "suchwort": "Kind Angst vor Feuerwerk",
+ "teil2": false,
+ "hook_varianten": [
+  "Hat dein Kind Angst vor Feuerwerk?",
+  "Silvester: Wenn es deinem Kind zu laut ist",
+  "Die Angst vor dem Knall ernst nehmen",
+  "Nicht ausreden, sondern da sein",
+  "3 Dinge gegen die Angst an Silvester"
+ ],
+ "cover_text": "Hat dein Kind Angst vor FEUERWERK?",
+ "kid": {
+  "style": "curly",
+  "hair": "#1E1A1A",
+  "skin": "#B57A50",
+  "skinSh": "#9A623C",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#7FA7D9",
+  "top2": "#6A92C6"
+ },
+ "design": {
+  "series": "Eltern fragen",
+  "scenes": [
+   [
+    "Hat dein Kind Angst vor Feuerwerk?",
+    "Silvester ist laut und grell."
+   ],
+   [
+    "Vorbereiten",
+    "Vorher erklären, was da knallt."
+   ],
+   [
+    "Nähe",
+    "Zusammen drinnen bleiben."
+   ],
+   [
+    "Höhle",
+    "Eine Kuschelhöhle mit Musik bauen."
+   ],
+   [
+    "Mag dein Kind Feuerwerk?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kind hat Angst vor Feuerwerk: Das hilft an Silvester 👇\n\nSilvester ist für kleine Kinder oft vor allem laut und grell. Nimm die Angst ernst und bereite dein Kind vor: vorher erklären, was da knallt, zusammen drinnen bleiben und eine Kuschelhöhle mit leiser Musik bauen. In deiner Nähe wird der Krach kleiner.\n\n💬 Mag dein Kind Feuerwerk? Schreib Ja oder Nein.\n📌 Speichern für Silvester.\n➡️ Schick es an Familien mit kleinen Kindern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#silvester #feuerwerk #kleinkind #elternsein #kita",
+ "first_comment": "Tipp für vorher: Spielt das Geräusch mit der Stimme nach, erst leise, dann lauter. Wer den Knall selbst macht, erschrickt oft weniger. 🎆👇",
+ "youtube": {
+  "title": "Kind hat Angst vor Feuerwerk? Das hilft an Silvester #shorts #eltern #kita",
+  "description": "Kind hat Angst vor Feuerwerk? Nimm sie ernst. Silvester ist laut und grell.\n\nDrei Dinge helfen dabei: vorher erklären, was da knallt, zusammen drinnen bleiben und eine Kuschelhöhle mit Musik bauen. In deiner Nähe wird der Krach kleiner.\n\nMag dein Kind Feuerwerk? Schreib Ja oder Nein.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#silvester #feuerwerk #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kind Angst vor Feuerwerk",
+   "Silvester mit Kleinkind",
+   "Silvester mit Kindern",
+   "Kind Angst Böller",
+   "Eltern fragen",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Tipp für vorher: Spielt das Geräusch mit der Stimme nach, erst leise, dann lauter. Wer den Knall selbst macht, erschrickt oft weniger. 🎆👇"
+ },
+ "tiktok": "Kind hat Angst vor Feuerwerk? 🎆 Drei Dinge, die an Silvester helfen. Mag dein Kind Feuerwerk? #silvester #feuerwerk #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Hat dein Kind Angst vor Feuerwerk?",
+   "Silvester ist laut und grell."
+  ],
+  "bar": [
+   "Angst vor Feuerwerk",
+   "Eltern fragen · Folge 9"
+  ],
+  "promise": [
+   "Die Angst<br>ernst nehmen.",
+   "Drei Dinge helfen:"
+  ],
+  "items": [
+   [
+    "Vorher erklären, was da knallt.",
+    "Vorbereiten"
+   ],
+   [
+    "Zusammen drinnen bleiben.",
+    "Nähe"
+   ],
+   [
+    "Eine Kuschelhöhle mit Musik bauen.",
+    "Höhle"
+   ]
+  ],
+  "why": "In deiner Nähe wird der Krach kleiner.",
+  "end": [
+   "Mag dein Kind Feuerwerk?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind Angst vor Feuerwerk hat, nimm sie ernst.",
+   "Silvester ist laut und grell.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Vorher erklären, was da knallt.",
+   "Zwei. Zusammen drinnen bleiben.",
+   "Drei. Eine Kuschelhöhle mit Musik bauen.",
+   "In deiner Nähe wird der Krach kleiner.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "laut",
+   null,
+   "erklären",
+   "drinnen",
+   "Kuschelhöhle",
+   "Nähe",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

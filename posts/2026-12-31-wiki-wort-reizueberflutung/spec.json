@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-31T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#72B52B",
+ "suchwort": "Reizüberflutung Kind",
+ "teil2": false,
+ "hook_varianten": [
+  "Wird deinem Kind alles zu viel?",
+  "Reizüberflutung einfach erklärt",
+  "Erst wild, dann Tränen",
+  "Nicht frech, sondern überreizt",
+  "3 Dinge, wenn es deinem Kind zu viel wird"
+ ],
+ "cover_text": "Wird deinem Kind alles zu VIEL?",
+ "kid": {
+  "style": "short",
+  "hair": "#3B2A20",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#C94B8F",
+  "top2": "#A83B76"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Wird deinem Kind alles zu viel?",
+    "Wiki-Wort: Reizüberflutung"
+   ],
+   [
+    "Rausgehen",
+    "In einen ruhigen Raum gehen."
+   ],
+   [
+    "Nähe",
+    "Wenig reden und Nähe anbieten."
+   ],
+   [
+    "Pausen",
+    "Früh genug Pausen einplanen."
+   ],
+   [
+    "Wo wird es deinem Kind schnell zu viel?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Reizüberflutung beim Kind: Wenn alles zu viel wird 👇\n\nMusik, Lichter, viele Menschen, später Abend: Manche Kinder weinen dann, andere werden ganz wild. Oft ist das Reizüberflutung. Das hilft: in einen ruhigen Raum gehen, wenig reden und Nähe anbieten und beim nächsten Fest früh genug Pausen einplanen. Dein Kind braucht dann Ruhe, keine Strafe.\n\n💬 Wo wird es deinem Kind schnell zu viel? Ein Wort reicht.\n📌 Speichern für das nächste Familienfest.\n➡️ Schick es an alle, die heute mit Kindern feiern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#reizüberflutung #silvester #kleinkind #elternsein #kita",
+ "first_comment": "Vor dem Fest verabreden: Wo ist unser ruhiger Platz? Dann weiß dein Kind schon, wohin ihr geht, wenn es zu laut wird. 🤍👇",
+ "youtube": {
+  "title": "Reizüberflutung beim Kind: Das hilft, wenn alles zu viel wird #shorts #eltern #kita",
+  "description": "Reizüberflutung beim Kind: Wenn deinem Kind alles zu viel wird. Das kennen viele von Silvester.\n\nDrei Dinge helfen dabei: in einen ruhigen Raum gehen, wenig reden und Nähe anbieten und früh genug Pausen einplanen. Dein Kind braucht jetzt Ruhe, keine Strafe.\n\nWo wird es deinem Kind schnell zu viel? Ein Wort reicht.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#reizüberflutung #silvester #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Reizüberflutung Kind",
+   "Kind überreizt",
+   "Kind weint bei Feier",
+   "Silvester mit Kleinkind",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Vor dem Fest verabreden: Wo ist unser ruhiger Platz? Dann weiß dein Kind schon, wohin ihr geht, wenn es zu laut wird. 🤍👇"
+ },
+ "tiktok": "Reizüberflutung beim Kind 🤍 Wenn an Silvester alles zu viel wird: Drei Dinge helfen. Wo passiert das bei euch? #reizüberflutung #silvester #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Wird deinem Kind alles zu viel?",
+   "Wiki-Wort: Reizüberflutung"
+  ],
+  "bar": [
+   "Reizüberflutung beim Kind",
+   "Wiki-Wort Nr. 17"
+  ],
+  "promise": [
+   "Laut, hell,<br>viele Menschen.",
+   "Das hilft sofort:"
+  ],
+  "items": [
+   [
+    "In einen ruhigen Raum gehen.",
+    "Rausgehen"
+   ],
+   [
+    "Wenig reden und Nähe anbieten.",
+    "Nähe"
+   ],
+   [
+    "Früh genug Pausen einplanen.",
+    "Pausen"
+   ]
+  ],
+  "why": "Dein Kind braucht jetzt Ruhe, keine Strafe.",
+  "end": [
+   "Wo wird es deinem Kind schnell zu viel?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn deinem Kind alles zu viel wird, ist das Reizüberflutung.",
+   "Das kennen viele von Silvester.",
+   "Drei Dinge helfen dabei:",
+   "Eins. In einen ruhigen Raum gehen.",
+   "Zwei. Wenig reden und Nähe anbieten.",
+   "Drei. Früh genug Pausen einplanen.",
+   "Dein Kind braucht jetzt Ruhe, keine Strafe.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Silvester",
+   null,
+   "ruhigen",
+   "Nähe",
+   "Pausen",
+   "Ruhe",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

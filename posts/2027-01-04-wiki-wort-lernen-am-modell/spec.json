@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-04T17:00:00+00:00",
+ "uhrzeit": "18:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#72B52B",
+ "suchwort": "Lernen am Modell",
+ "teil2": false,
+ "hook_varianten": [
+  "Macht dein Kind dir alles nach?",
+  "Lernen am Modell einfach erklärt",
+  "Dein Kind hört nicht zu, es schaut zu",
+  "Nicht viele Worte, sondern dein Vorbild",
+  "3 Momente, in denen dein Kind genau hinschaut"
+ ],
+ "cover_text": "Macht dein Kind dir alles NACH?",
+ "kid": {
+  "style": "curly",
+  "hair": "#3B2A20",
+  "skin": "#D9A274",
+  "skinSh": "#BF8659",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Macht dein Kind dir alles nach?",
+    "Wiki-Wort: Lernen am Modell"
+   ],
+   [
+    "Höflichkeit",
+    "Bitte und Danke selbst sagen."
+   ],
+   [
+    "Ehrlichkeit",
+    "Auch mal Fehler zugeben."
+   ],
+   [
+    "Streit",
+    "Im Streit ruhig sprechen."
+   ],
+   [
+    "Was macht dein Kind dir nach?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Lernen am Modell: Warum dein Kind dir alles nachmacht 👇\n\nDein Kind telefoniert mit einem Baustein und seufzt dabei genau wie du? Das ist Lernen am Modell. Kinder schauen sich ab, wie wir reden, streiten und uns entschuldigen. Darauf kannst du achten: Bitte und Danke selbst sagen, auch mal Fehler zugeben und im Streit ruhig sprechen.\n\n💬 Was macht dein Kind dir nach? Schreib es in die Kommentare.\n📌 Speichern als kleine Erinnerung.\n➡️ Schick es an alle, die sich in ihrem Kind wiedererkennen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#lernenammodell #vorbild #kleinkind #elternsein #kita",
+ "first_comment": "Niemand ist immer ein perfektes Vorbild. Ein ehrliches „Das war zu laut, es tut mir leid“ zeigt deinem Kind auch, wie man etwas wiedergutmacht. 🤍👇",
+ "youtube": {
+  "title": "Dein Kind macht dir alles nach? Lernen am Modell #shorts #eltern #kita",
+  "description": "Lernen am Modell: Wenn dein Kind dir alles nachmacht, ist genau das gemeint. So lernen Kinder jeden Tag.\n\nDarauf kannst du achten: Bitte und Danke selbst sagen, auch mal Fehler zugeben und im Streit ruhig sprechen. Dein Vorbild wirkt mehr als viele Worte.\n\nWas macht dein Kind dir nach? Schreib es in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#lernenammodell #vorbild #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Lernen am Modell",
+   "Kind macht alles nach",
+   "Vorbild Eltern",
+   "Nachahmung Kleinkind",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Niemand ist immer ein perfektes Vorbild. Ein ehrliches „Das war zu laut, es tut mir leid“ zeigt deinem Kind auch, wie man etwas wiedergutmacht. 🤍👇"
+ },
+ "tiktok": "Lernen am Modell 🤍 Dein Kind macht dir alles nach? So lernt es jeden Tag. Was macht es dir nach? #lernenammodell #vorbild #kleinkind #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Macht dein Kind dir alles nach?",
+   "Wiki-Wort: Lernen am Modell"
+  ],
+  "bar": [
+   "Lernen am Modell",
+   "Wiki-Wort Nr. 19"
+  ],
+  "promise": [
+   "So lernen Kinder<br>jeden Tag.",
+   "Darauf achten:"
+  ],
+  "items": [
+   [
+    "Bitte und Danke selbst sagen.",
+    "Höflichkeit"
+   ],
+   [
+    "Auch mal Fehler zugeben.",
+    "Ehrlichkeit"
+   ],
+   [
+    "Im Streit ruhig sprechen.",
+    "Streit"
+   ]
+  ],
+  "why": "Dein Vorbild wirkt mehr als viele Worte.",
+  "end": [
+   "Was macht dein Kind dir nach?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind dir alles nachmacht, ist das Lernen am Modell.",
+   "So lernen Kinder jeden Tag.",
+   "Darauf kannst du achten:",
+   "Eins. Bitte und Danke selbst sagen.",
+   "Zwei. Auch mal Fehler zugeben.",
+   "Drei. Im Streit ruhig sprechen.",
+   "Dein Vorbild wirkt mehr als viele Worte.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "lernen",
+   null,
+   "Danke",
+   "Fehler",
+   "ruhig",
+   "Vorbild",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

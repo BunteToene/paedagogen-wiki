@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-31T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#C94B8F",
+ "suchwort": "Zeitgefühl Kinder",
+ "teil2": false,
+ "hook_varianten": [
+  "Fragt dein Kind ständig: Wie lange noch?",
+  "Zeitgefühl einfach erklärt",
+  "Warum zwei Stunden für Kinder ewig sind",
+  "Nicht ungeduldig, sondern ohne Uhr im Kopf",
+  "3 Dinge, die Warten leichter machen"
+ ],
+ "cover_text": "Fragt dein Kind: Wie LANGE noch?",
+ "kid": {
+  "style": "curly",
+  "hair": "#5C3A21",
+  "skin": "#8D5A3B",
+  "skinSh": "#744629",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Fragt dein Kind ständig: Wie lange noch?",
+    "Wiki-Wort: Zeitgefühl"
+   ],
+   [
+    "Tagesablauf",
+    "Zeit mit dem Tagesablauf erklären."
+   ],
+   [
+    "Sehen",
+    "Eine Sanduhr aufstellen."
+   ],
+   [
+    "Zählen",
+    "Die Nächte gemeinsam zählen."
+   ],
+   [
+    "Wie oft hörst du: Wie lange noch?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Zeitgefühl bei Kindern: Warum dein Kind ständig „Wie lange noch?“ fragt 👇\n\nWie lange ist es noch bis Mitternacht? Für kleine Kinder sind Minuten und Stunden kaum vorstellbar, das Zeitgefühl entwickelt sich erst. Das hilft: Zeit mit dem Tagesablauf erklären („nach dem Abendessen“), eine Sanduhr aufstellen und die Nächte gemeinsam zählen.\n\n💬 Wie oft hörst du heute „Wie lange noch?“? Schreib eine Zahl.\n📌 Speichern für die nächste lange Autofahrt.\n➡️ Schick es an Eltern, die das heute auch hören.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#zeitgefühl #kleinkind #silvester #elternsein #kita",
+ "first_comment": "Statt „noch zwei Stunden“ klappt oft besser: „Erst essen wir, dann baden wir, dann zählen wir herunter.“ ⏳👇",
+ "youtube": {
+  "title": "Wie lange noch? Zeitgefühl bei Kindern erklärt #shorts #eltern #kita",
+  "description": "Zeitgefühl bei Kindern: Wenn dein Kind ständig fragt, wie lange noch, fehlt das Zeitgefühl. Das entwickelt sich erst.\n\nDrei Dinge helfen dabei: Zeit mit dem Tagesablauf erklären, eine Sanduhr aufstellen und die Nächte gemeinsam zählen. So wird Warten für dein Kind greifbar.\n\nWie oft hörst du heute „Wie lange noch?“? Schreib eine Zahl.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#zeitgefühl #kleinkind #silvester #pädagogik #erzieher #shorts",
+  "tags": [
+   "Zeitgefühl Kinder",
+   "Wie lange noch",
+   "Kind Zeit erklären",
+   "Sanduhr Kinder",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Statt „noch zwei Stunden“ klappt oft besser: „Erst essen wir, dann baden wir, dann zählen wir herunter.“ ⏳👇"
+ },
+ "tiktok": "Zeitgefühl bei Kindern ⏳ Wie lange noch? Drei Dinge machen Warten greifbar. Wie oft hörst du das heute? #zeitgefühl #kleinkind #silvester #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Fragt dein Kind ständig: Wie lange noch?",
+   "Wiki-Wort: Zeitgefühl"
+  ],
+  "bar": [
+   "Zeitgefühl bei Kindern",
+   "Wiki-Wort Nr. 16"
+  ],
+  "promise": [
+   "Zeitgefühl<br>wächst erst.",
+   "Das hilft:"
+  ],
+  "items": [
+   [
+    "Zeit mit dem Tagesablauf erklären.",
+    "Tagesablauf"
+   ],
+   [
+    "Eine Sanduhr aufstellen.",
+    "Sehen"
+   ],
+   [
+    "Die Nächte gemeinsam zählen.",
+    "Zählen"
+   ]
+  ],
+  "why": "So wird Warten für dein Kind greifbar.",
+  "end": [
+   "Wie oft hörst du: Wie lange noch?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind ständig fragt, wie lange noch, fehlt das Zeitgefühl.",
+   "Das entwickelt sich erst.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Zeit mit dem Tagesablauf erklären.",
+   "Zwei. Eine Sanduhr aufstellen.",
+   "Drei. Die Nächte gemeinsam zählen.",
+   "So wird Warten für dein Kind greifbar.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "entwickelt",
+   null,
+   "Tagesablauf",
+   "Sanduhr",
+   "Nächte",
+   "Warten",
+   null
+  ],
+  "story": {
+   "frage": "Hast du heute schon „Wie lange noch?“ gehört?",
+   "ja": "Ja, sehr oft",
+   "nein": "Nein, noch nicht"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

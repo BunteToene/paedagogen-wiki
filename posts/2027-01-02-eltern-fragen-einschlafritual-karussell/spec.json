@@ -1,0 +1,47 @@
+{
+ "type": "carousel",
+ "publish_at": "2027-01-02T11:00:00+00:00",
+ "accent": "#C94B8F",
+ "cover_text": "Will dein Kind abends nicht SCHLAFEN?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#5A3A22",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": true,
+  "top": "#8FB3E8",
+  "top2": "#7AA0D8"
+ },
+ "design": {
+  "series": "Zum Nachlesen",
+  "topic": "",
+  "title": "Will dein Kind abends nicht SCHLAFEN?",
+  "badge": "",
+  "items": [
+   [
+    "Jeden Abend dieselbe Reihenfolge",
+    "Zum Beispiel Schlafanzug, Zähne putzen, Buch, Licht aus. Dein Kind weiß dann, was kommt."
+   ],
+   [
+    "Licht dimmen, Bildschirme aus",
+    "Am besten schon eine halbe Stunde vor dem Schlafen. So wird es langsam ruhiger."
+   ],
+   [
+    "Ein Lied oder eine Geschichte",
+    "Deine Stimme reicht völlig. Es darf jeden Abend dasselbe Lied sein."
+   ],
+   [
+    "Durst und Toilette vorher klären",
+    "Dann gibt es später weniger Gründe, noch einmal aufzustehen."
+   ],
+   [
+    "Ein fester Satz zum Schluss",
+    "Zum Beispiel: „Ich hab dich lieb, bis morgen früh.“ Danach ist wirklich Schlafenszeit."
+   ]
+  ],
+  "cta": "Was gehört zu eurem Einschlafritual?",
+  "share": "Und schick es deiner Kollegin."
+ }
+}

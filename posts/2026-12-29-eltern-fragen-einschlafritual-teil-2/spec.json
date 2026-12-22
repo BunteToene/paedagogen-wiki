@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-29T11:00:00+00:00",
+ "uhrzeit": "12:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#1B2550",
+ "suchwort": "Einschlafritual",
+ "teil2": true,
+ "hook_varianten": [
+  "Dein Kind steht immer wieder auf?",
+  "Einschlafritual Teil 2: Und jetzt?",
+  "Noch ein Schluck, noch ein Kuss",
+  "Nicht diskutieren, sondern ruhig zurückbringen",
+  "3 Dinge, wenn dein Kind nicht liegen bleibt"
+ ],
+ "cover_text": "Steht dein Kind immer wieder AUF?",
+ "kid": {
+  "style": "short",
+  "hair": "#5A3A22",
+  "skin": "#D9A274",
+  "skinSh": "#BF8659",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": true,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Eltern fragen",
+  "scenes": [
+   [
+    "Dein Kind steht immer wieder auf?",
+    "Einschlafritual, Teil 2"
+   ],
+   [
+    "Vorher",
+    "Durst und Toilette vorher klären."
+   ],
+   [
+    "Ruhig",
+    "Ruhig zurückbringen, ohne viele Worte."
+   ],
+   [
+    "Verlässlich",
+    "Ankündigen, wann du noch einmal schaust."
+   ],
+   [
+    "Wie oft steht dein Kind auf?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Einschlafritual Teil 2: Wenn dein Kind immer wieder aufsteht 👇\n\nDas Ritual ist fertig, das Licht ist aus, und zwei Minuten später steht dein Kind wieder in der Tür. Das hilft: Durst und Toilette schon vorher klären, ruhig und ohne viele Worte zurückbringen und ankündigen, wann du noch einmal schaust. Wichtig ist, dass du dann auch wirklich kommst.\n\n💬 Wie oft steht dein Kind abends auf? Schreib eine Zahl.\n📌 Speichern für heute Abend.\n➡️ Schick es an müde Eltern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#einschlafritual #einschlafen #kleinkind #elternsein #kinderschlaf",
+ "first_comment": "Ein Satz, der vielen hilft: „Ich schaue in fünf Minuten noch einmal nach dir.“ Und dann wirklich nachschauen. 🌙👇",
+ "youtube": {
+  "title": "Kind steht immer wieder auf? Einschlafritual Teil 2 #shorts #eltern #kita",
+  "description": "Einschlafritual, Teil 2: Trotz Ritual steht dein Kind immer wieder auf?\n\nDrei Dinge helfen dabei: Durst und Toilette vorher klären, ruhig zurückbringen, ohne viele Worte, und ankündigen, wann du noch einmal schaust. So weiß dein Kind, dass du da bist.\n\nWie oft steht dein Kind abends auf? Schreib eine Zahl.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#einschlafritual #einschlafen #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Einschlafritual Kleinkind",
+   "Kind steht nachts auf",
+   "Kind will nicht schlafen",
+   "Kind bleibt nicht im Bett",
+   "Eltern fragen",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Ein Satz, der vielen hilft: „Ich schaue in fünf Minuten noch einmal nach dir.“ Und dann wirklich nachschauen. 🌙👇"
+ },
+ "tiktok": "Einschlafritual, Teil 2 🌙 Dein Kind steht immer wieder auf? Drei Dinge helfen. Wie oft ist es bei euch? #einschlafritual #einschlafen #kleinkind #elternsein #kinderschlaf",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Dein Kind steht immer wieder auf?",
+   "Einschlafritual, Teil 2"
+  ],
+  "bar": [
+   "Einschlafritual · Teil 2",
+   "Eltern fragen · Folge 8"
+  ],
+  "promise": [
+   "Noch ein Schluck,<br>noch ein Kuss.",
+   "Das hilft:"
+  ],
+  "items": [
+   [
+    "Durst und Toilette vorher klären.",
+    "Vorher"
+   ],
+   [
+    "Ruhig zurückbringen, ohne viele Worte.",
+    "Ruhig"
+   ],
+   [
+    "Ankündigen, wann du noch einmal schaust.",
+    "Verlässlich"
+   ]
+  ],
+  "why": "So weiß dein Kind, dass du da bist.",
+  "end": [
+   "Wie oft steht dein Kind auf?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Trotz Einschlafritual steht dein Kind immer wieder auf.",
+   "Hier kommt Teil zwei.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Durst und Toilette vorher klären.",
+   "Zwei. Ruhig zurückbringen, ohne viele Worte.",
+   "Drei. Ankündigen, wann du noch einmal schaust.",
+   "So weiß dein Kind, dass du da bist.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Teil",
+   null,
+   "Durst",
+   "zurückbringen",
+   "Ankündigen",
+   "weiß",
+   null
+  ],
+  "story": {
+   "frage": "Steht dein Kind abends noch einmal auf?",
+   "ja": "Ja, ständig",
+   "nein": "Nein, es schläft"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

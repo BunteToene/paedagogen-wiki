@@ -45,7 +45,7 @@ def build(reel_dir: pathlib.Path, variant: str) -> str:
     hook = [clean(h) for h in v.get("hook", [])]
     end_q = clean((v.get("end") or [""])[0])
     tag = '<div class=tag>▶ Ganzes Video: Profil antippen</div>'
-    brand = '<div class=brand>PÄDAGOGEN-WIKI</div>'
+    brand = '<div class=brand>PÄDAGOGIK-WIKI</div>'
     if variant == "A":
         frage = clean(st.get("frage_a")) or end_q or hook[0]
         return page(f"""{brand}<div class=q style="font-size:80px">{frage}</div>

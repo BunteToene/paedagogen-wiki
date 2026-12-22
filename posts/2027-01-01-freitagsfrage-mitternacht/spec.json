@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-01T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#C94B8F",
+ "suchwort": "Kinder an Silvester aufbleiben",
+ "teil2": false,
+ "hook_varianten": [
+  "Durfte dein Kind bis Mitternacht wach bleiben?",
+  "Silvester: wach, im Bett oder geweckt?",
+  "Habt ihr euer Kind geweckt?",
+  "Nicht richtig oder falsch, sondern eure Entscheidung",
+  "Freitagsfrage: Mitternacht mit Kind"
+ ],
+ "cover_text": "Durfte dein Kind bis MITTERNACHT aufbleiben?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#3B2A20",
+  "skin": "#B57A50",
+  "skinSh": "#9A623C",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": true,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Freitagsfrage",
+  "scenes": [
+   [
+    "Durfte dein Kind bis Mitternacht wach bleiben?",
+    "Unsere Freitagsfrage"
+   ],
+   [
+    "Wach",
+    "Ja, es war bis Mitternacht wach."
+   ],
+   [
+    "Im Bett",
+    "Nein, es ging normal ins Bett."
+   ],
+   [
+    "Geweckt",
+    "Wir haben es kurz geweckt."
+   ],
+   [
+    "Und bei euch?<br>Schreib 1, 2 oder 3.",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kinder an Silvester aufbleiben lassen: Wie war es bei euch? 👇\n\nUnsere Freitagsfrage: Durfte dein Kind bis Mitternacht wach bleiben? 1 = ja, es war bis Mitternacht wach. 2 = nein, es ging normal ins Bett. 3 = wir haben es kurz geweckt. Richtig ist, was zu eurem Kind passt.\n\n💬 Und bei euch? Schreib 1, 2 oder 3.\n📌 Speichern für das nächste Silvester.\n➡️ Schick es an Familien, mit denen ihr gefeiert habt.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#freitagsfrage #silvester #kinderschlaf #elternsein #kita",
+ "first_comment": "Und wie war der Morgen danach? 😴 Schreib uns, um wie viel Uhr dein Kind heute wach war. 👇",
+ "youtube": {
+  "title": "Durfte dein Kind an Silvester bis Mitternacht aufbleiben? #shorts #eltern #kita",
+  "description": "Kinder an Silvester aufbleiben lassen oder nicht? Das ist unsere Freitagsfrage.\n\n1 = ja, es war bis Mitternacht wach. 2 = nein, es ging normal ins Bett. 3 = wir haben es kurz geweckt. Richtig ist, was zu eurem Kind passt.\n\nUnd bei euch? Schreib 1, 2 oder 3.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#freitagsfrage #silvester #kinderschlaf #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kinder Silvester aufbleiben",
+   "Silvester mit Kindern",
+   "Kind Mitternacht wecken",
+   "Silvester Kleinkind schlafen",
+   "Freitagsfrage",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Und wie war der Morgen danach? 😴 Schreib uns, um wie viel Uhr dein Kind heute wach war. 👇"
+ },
+ "tiktok": "Kinder an Silvester aufbleiben lassen? 🎆 Wie war es bei euch? Schreib 1, 2 oder 3! #freitagsfrage #silvester #kinderschlaf #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Durfte dein Kind bis Mitternacht wach bleiben?",
+   "Unsere Freitagsfrage"
+  ],
+  "bar": [
+   "Kinder an Silvester aufbleiben",
+   "Freitagsfrage Nr. 6"
+  ],
+  "promise": [
+   "Jede Familie<br>macht es anders.",
+   "Zur Auswahl:"
+  ],
+  "items": [
+   [
+    "Ja, es war bis Mitternacht wach.",
+    "Wach"
+   ],
+   [
+    "Nein, es ging normal ins Bett.",
+    "Im Bett"
+   ],
+   [
+    "Wir haben es kurz geweckt.",
+    "Geweckt"
+   ]
+  ],
+  "why": "Richtig ist, was zu eurem Kind passt.",
+  "end": [
+   "Und bei euch?<br>Schreib 1, 2 oder 3.",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Durfte dein Kind an Silvester bis Mitternacht aufbleiben?",
+   "Das ist unsere Freitagsfrage.",
+   "Drei Möglichkeiten zur Auswahl:",
+   "Eins. Ja, es war bis Mitternacht wach.",
+   "Zwei. Nein, es ging normal ins Bett.",
+   "Drei. Wir haben es kurz geweckt.",
+   "Richtig ist, was zu eurem Kind passt.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Freitagsfrage",
+   null,
+   "wach",
+   "normal",
+   "geweckt",
+   "passt",
+   null
+  ],
+  "story": {
+   "frage": "War dein Kind um Mitternacht wach?",
+   "ja": "Ja, war es",
+   "nein": "Nein, es schlief"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

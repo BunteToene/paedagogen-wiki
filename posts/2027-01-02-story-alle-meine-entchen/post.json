@@ -1,0 +1,16 @@
+{
+  "type": "story",
+  "publish_at": "2027-01-02T18:30:00+00:00",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "images": [
+    {
+      "file": "story.jpg"
+    }
+  ],
+  "story_variante": "B",
+  "reel": "2027-01-02-musik-idee-alle-meine-entchen",
+  "approved": false
+}

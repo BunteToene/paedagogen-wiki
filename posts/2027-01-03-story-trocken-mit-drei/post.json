@@ -1,0 +1,16 @@
+{
+  "type": "story",
+  "publish_at": "2027-01-03T18:30:00+00:00",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "images": [
+    {
+      "file": "story.jpg"
+    }
+  ],
+  "story_variante": "C",
+  "reel": "2027-01-03-mythos-trocken-mit-drei",
+  "approved": false
+}

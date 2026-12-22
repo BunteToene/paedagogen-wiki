@@ -5,11 +5,12 @@ W = pathlib.Path(sys.argv[1])
 T = json.load(open(W / "voice/timing.json")); say = json.load(open(W / "say.json"))
 GF = float(os.environ.get("GAPF", "1"))
 # Pausen nach jedem Satz (02.12.: etwas mehr Luft, damit Inhalte ankommen; vor der Schlussfrage am längsten)
-GAP = [g * GF for g in [0.35, 0.45, 0.6, 0.5, 0.5, 0.65, 0.7]]
+# seit 22.12.: dazu kommen 0,15 s Auslauf je Satz aus tts_clone.py, also nach jedem Punkt mindestens 0,5 s Pause
+GAP = [g * GF for g in [0.35, 0.35, 0.45, 0.4, 0.4, 0.5, 0.55]]
 starts, t = [], 0.0
 for i, l in enumerate(T):
     starts.append(round(t, 3)); t += l["len"] + (GAP[i] if i < len(GAP) else 0)
-total = round(max(starts[-1] + T[-1]["len"] + 2.6, starts[-1] + 4.6), 2)
+total = round(max(starts[-1] + T[-1]["len"] + 1.9, starts[-1] + 3.8), 2)
 subs = []
 for i, l in enumerate(T):
     ws = [(w, starts[i] + b, starts[i] + e) for w, b, e in l["words"]]

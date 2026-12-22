@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-28T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#72B52B",
+ "suchwort": "Parallelspiel",
+ "teil2": false,
+ "hook_varianten": [
+  "Spielt dein Kind nur neben anderen?",
+  "Parallelspiel einfach erklärt",
+  "Allein in der Sandkiste? Das ist normal",
+  "Nicht allein, sondern nebeneinander",
+  "Der erste Schritt zum Miteinander"
+ ],
+ "cover_text": "Spielt dein Kind nur NEBEN anderen?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#1E1A1A",
+  "skin": "#D9A274",
+  "skinSh": "#BF8659",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#C94B8F",
+  "top2": "#A83B76"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Spielt dein Kind nur neben anderen?",
+    "Wiki-Wort: Parallelspiel"
+   ],
+   [
+    "Beobachten",
+    "Es schaut sich viel ab."
+   ],
+   [
+    "Üben",
+    "Es übt erst einmal für sich."
+   ],
+   [
+    "Zeit",
+    "Das gemeinsame Spiel kommt später."
+   ],
+   [
+    "Wie alt ist dein Kind?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Parallelspiel: Warum dein Kind nur neben anderen spielt 👇\n\nZwei Kinder sitzen in der Sandkiste, jedes mit seiner Schaufel, und reden kaum miteinander. Das heißt Parallelspiel und ist bei Kleinkindern ganz normal. Dein Kind schaut sich viel ab und übt erst einmal für sich. Das gemeinsame Spiel kommt später.\n\n💬 Wie alt ist dein Kind? Schreib die Zahl in die Kommentare.\n📌 Speichern für den nächsten Spielplatz-Besuch.\n➡️ Schick es an Eltern, die sich Gedanken machen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#parallelspiel #kleinkind #spielentwicklung #elternsein #kita",
+ "first_comment": "Tipp für Spielbesuch: Lege zwei gleiche Schaufeln oder Autos hin. So können beide dasselbe tun, ohne teilen zu müssen. 🚗🚗👇",
+ "youtube": {
+  "title": "Spielt dein Kind nur neben anderen? Parallelspiel erklärt #shorts #eltern #kita",
+  "description": "Parallelspiel: Wenn dein Kind nur neben anderen spielt, ist das ganz normal.\n\nDas steckt meist dahinter: Es schaut sich viel ab, es übt erst einmal für sich, und das gemeinsame Spiel kommt später. Nebeneinander ist der erste Schritt zum Miteinander.\n\nWie alt ist dein Kind? Schreib die Zahl in die Kommentare.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#parallelspiel #kleinkind #spielentwicklung #pädagogik #erzieher #shorts",
+  "tags": [
+   "Parallelspiel",
+   "Kind spielt allein",
+   "Spielentwicklung Kleinkind",
+   "Kind spielt nicht mit anderen",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Tipp für Spielbesuch: Lege zwei gleiche Schaufeln oder Autos hin. So können beide dasselbe tun, ohne teilen zu müssen. 🚗🚗👇"
+ },
+ "tiktok": "Parallelspiel: Dein Kind spielt nur neben anderen? 🧸 Das ist ganz normal. Wie alt ist dein Kind? #parallelspiel #kleinkind #spielentwicklung #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Spielt dein Kind nur neben anderen?",
+   "Wiki-Wort: Parallelspiel"
+  ],
+  "bar": [
+   "Parallelspiel",
+   "Wiki-Wort Nr. 15"
+  ],
+  "promise": [
+   "Nebeneinander<br>ist ganz normal.",
+   "Das steckt dahinter:"
+  ],
+  "items": [
+   [
+    "Es schaut sich viel ab.",
+    "Beobachten"
+   ],
+   [
+    "Es übt erst einmal für sich.",
+    "Üben"
+   ],
+   [
+    "Das gemeinsame Spiel kommt später.",
+    "Zeit"
+   ]
+  ],
+  "why": "Nebeneinander ist der erste Schritt zum Miteinander.",
+  "end": [
+   "Wie alt ist dein Kind?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein Kind nur neben anderen spielt, ist das Parallelspiel.",
+   "Das ist ganz normal.",
+   "Das steckt meist dahinter:",
+   "Eins. Es schaut sich viel ab.",
+   "Zwei. Es übt erst einmal für sich.",
+   "Drei. Das gemeinsame Spiel kommt später.",
+   "Nebeneinander ist der erste Schritt zum Miteinander.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "normal",
+   null,
+   "schaut",
+   "übt",
+   "gemeinsame",
+   "Schritt",
+   null
+  ],
+  "story": {
+   "frage": "Spielt dein Kind lieber neben anderen als mit ihnen?",
+   "ja": "Ja, meistens",
+   "nein": "Nein, gern zusammen"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

@@ -58,6 +58,8 @@ args += ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[a]", "-c:v", 
 subprocess.run(args, check=True)
 # Vorschaubild: Hook voll sichtbar (ca. 1,2 s)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.2", "-i", str(OUT), "-frames:v", "1", "-q:v", "2", str(COVER)], check=True)
+if CLONE:  # geschnittene Sätze und Zeitplan für die Prüfung aufheben (melodie/Satzende)
+    K = pathlib.Path(CLONE).parent / "schnitt"; shutil.rmtree(K, ignore_errors=True); shutil.copytree(W / "voice", K); shutil.copy(W / "timeline.json", K)
 shutil.rmtree(W)
 print("fertig:", d.name, T, "s")
 # Gesprochenes abschreiben lassen (Prüfliste Teil 9): Sinn mit say vergleichen

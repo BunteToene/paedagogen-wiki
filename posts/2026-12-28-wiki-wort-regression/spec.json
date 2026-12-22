@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-28T12:00:00+00:00",
+ "uhrzeit": "13:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#00A3C4",
+ "suchwort": "Regression Kind",
+ "teil2": false,
+ "hook_varianten": [
+  "Will dein großes Kind wieder Baby sein?",
+  "Regression: Rückschritt oder Phase?",
+  "Wenn Große plötzlich wieder klein sind",
+  "Nicht schimpfen, sondern mitspielen",
+  "3 Dinge, die in der Baby-Phase helfen"
+ ],
+ "cover_text": "Will dein Kind wieder BABY sein?",
+ "kid": {
+  "style": "curly",
+  "hair": "#3B2A20",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Wiki-Wort",
+  "scenes": [
+   [
+    "Will dein großes Kind wieder Baby sein?",
+    "Wiki-Wort: Regression"
+   ],
+   [
+    "Gelassen",
+    "Mitspielen, statt zu schimpfen."
+   ],
+   [
+    "Nähe",
+    "Am Abend extra viel Nähe geben."
+   ],
+   [
+    "Stärken",
+    "Das Großsein trotzdem loben."
+   ],
+   [
+    "Kennst du das von deinem Kind?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Regression beim Kind: Wenn Große wieder Baby sein wollen 👇\n\nPlötzlich will dein Kind wieder gefüttert werden, spricht in Babysprache oder möchte getragen werden. Fachleute nennen das Regression. Oft steckt eine Veränderung dahinter, zum Beispiel ein Geschwisterchen oder eine aufregende Zeit. Meist ist es nur eine Phase: mitspielen, am Abend extra Nähe geben und das Großsein trotzdem loben.\n\n💬 Kennst du das von deinem Kind? Schreib Ja oder Nein.\n📌 Speichern für die nächste Baby-Phase.\n➡️ Schick es an Eltern, die sich gerade wundern.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#regression #kleinkind #geschwister #elternsein #kita",
+ "first_comment": "Ein Spiel dafür: Fünf Minuten lang darf dein Kind ganz offiziell Baby sein, mit Decke und Schaukeln. Danach ist es oft von allein wieder groß. 🤍👇",
+ "youtube": {
+  "title": "Kind will wieder Baby sein? Regression einfach erklärt #shorts #eltern #kita",
+  "description": "Regression beim Kind: Wenn dein großes Kind wieder Baby sein will.\n\nDas ist meist nur eine Phase. Drei Dinge helfen dabei: mitspielen, statt zu schimpfen, am Abend extra viel Nähe geben und das Großsein trotzdem loben. So tankt es Sicherheit und wächst weiter.\n\nKennst du das von deinem Kind? Schreib Ja oder Nein.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#regression #kleinkind #geschwister #pädagogik #erzieher #shorts",
+  "tags": [
+   "Regression Kind",
+   "Kind will wieder Baby sein",
+   "Babysprache",
+   "Geschwister Eifersucht",
+   "Wiki-Wort",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Ein Spiel dafür: Fünf Minuten lang darf dein Kind ganz offiziell Baby sein, mit Decke und Schaukeln. Danach ist es oft von allein wieder groß. 🤍👇"
+ },
+ "tiktok": "Regression beim Kind: Dein Großes will wieder Baby sein? 🤍 Meist nur eine Phase. Drei Dinge helfen. Kennst du das? #regression #kleinkind #geschwister #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Will dein großes Kind wieder Baby sein?",
+   "Wiki-Wort: Regression"
+  ],
+  "bar": [
+   "Regression beim Kind",
+   "Wiki-Wort Nr. 14"
+  ],
+  "promise": [
+   "Meist ist es<br>nur eine Phase.",
+   "Das hilft jetzt:"
+  ],
+  "items": [
+   [
+    "Mitspielen, statt zu schimpfen.",
+    "Gelassen"
+   ],
+   [
+    "Am Abend extra viel Nähe geben.",
+    "Nähe"
+   ],
+   [
+    "Das Großsein trotzdem loben.",
+    "Stärken"
+   ]
+  ],
+  "why": "So tankt es Sicherheit und wächst weiter.",
+  "end": [
+   "Kennst du das von deinem Kind?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Wenn dein großes Kind wieder Baby sein will, heißt das Regression.",
+   "Das ist meist nur eine Phase.",
+   "Drei Dinge helfen dabei:",
+   "Eins. Mitspielen, statt zu schimpfen.",
+   "Zwei. Am Abend extra viel Nähe geben.",
+   "Drei. Das Großsein trotzdem loben.",
+   "So tankt es Sicherheit und wächst weiter.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Phase",
+   null,
+   "Mitspielen",
+   "Nähe",
+   "Großsein",
+   "Sicherheit",
+   null
+  ],
+  "story": {
+   "frage": "Will dein großes Kind manchmal wieder Baby sein?",
+   "ja": "Ja, kenn ich",
+   "nein": "Nein, gar nicht"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

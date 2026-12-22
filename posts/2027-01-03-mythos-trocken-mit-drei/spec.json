@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-03T08:00:00+00:00",
+ "uhrzeit": "09:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#00A3C4",
+ "suchwort": "Trocken werden",
+ "teil2": false,
+ "hook_varianten": [
+  "Muss dein Kind mit 3 trocken sein?",
+  "Trocken mit drei: Mythos oder Fakt?",
+  "Warum Druck beim Trockenwerden nicht hilft",
+  "Nicht das Alter zählt, sondern die Reife",
+  "Mythos oder Fakt: Mit drei ohne Windel"
+ ],
+ "cover_text": "Muss dein Kind mit 3 TROCKEN sein?",
+ "kid": {
+  "style": "curly",
+  "hair": "#8A3B1E",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "shy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#F2B84B",
+  "top2": "#E39E2E"
+ },
+ "design": {
+  "series": "Mythos oder Fakt",
+  "scenes": [
+   [
+    "Muss dein Kind mit 3 trocken sein?",
+    "Mythos oder Fakt?"
+   ],
+   [
+    "Mythos",
+    "Ein festes Alter gibt es nicht."
+   ],
+   [
+    "Fakt",
+    "Der Körper muss dafür reif sein."
+   ],
+   [
+    "Fakt",
+    "Druck hilft dabei meist nicht."
+   ],
+   [
+    "Fühlst du dabei Druck von außen?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Trocken werden: Muss dein Kind das mit drei Jahren können? 👇\n\nMythos. Ein festes Alter gibt es nicht. Viele Kinder beginnen im dritten Lebensjahr mit Töpfchen oder Toilette, manche mit zwei, andere erst mit vier. Der Körper muss dafür reif sein, und Druck hilft dabei meist nicht. Jedes Kind hat sein eigenes Tempo.\n\n💬 Fühlst du dabei Druck von außen? Schreib Ja oder Nein.\n📌 Speichern für den nächsten gut gemeinten Rat.\n➡️ Schick es an Eltern, die sich Sorgen machen.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#trockenwerden #windelfrei #kleinkind #mythosoderfakt #elternsein",
+ "first_comment": "Hilft im Alltag: Kleidung, die dein Kind allein herunterziehen kann, und kein Schimpfen, wenn etwas danebengeht. Bei Sorgen ist die Kinderarztpraxis der richtige Ort. 🤍👇",
+ "youtube": {
+  "title": "Trocken werden: Muss dein Kind das mit 3 können? #shorts #eltern #kita",
+  "description": "Trocken werden: Viele denken, mit drei Jahren muss jedes Kind trocken sein. Mythos oder Fakt?\n\nHier kommt der Check: Ein festes Alter gibt es nicht. Der Körper muss dafür reif sein. Druck hilft dabei meist nicht. Jedes Kind hat sein eigenes Tempo.\n\nFühlst du dabei Druck von außen? Schreib Ja oder Nein.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#trockenwerden #windelfrei #kleinkind #pädagogik #erzieher #shorts",
+  "tags": [
+   "Trocken werden",
+   "Kind trocken mit 3",
+   "Töpfchentraining",
+   "Windel abgewöhnen",
+   "Mythos oder Fakt",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Hilft im Alltag: Kleidung, die dein Kind allein herunterziehen kann, und kein Schimpfen, wenn etwas danebengeht. Bei Sorgen ist die Kinderarztpraxis der richtige Ort. 🤍👇"
+ },
+ "tiktok": "Trocken werden: Muss dein Kind das mit 3 können? 🚽 Mythos oder Fakt? Fühlst du dabei Druck? #trockenwerden #windelfrei #kleinkind #mythosoderfakt #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Muss dein Kind mit 3 trocken sein?",
+   "Mythos oder Fakt?"
+  ],
+  "bar": [
+   "Trocken werden",
+   "Mythos oder Fakt · Folge 9"
+  ],
+  "promise": [
+   "Der Druck<br>ist oft groß.",
+   "Der Check:"
+  ],
+  "items": [
+   [
+    "Ein festes Alter gibt es nicht.",
+    "Mythos"
+   ],
+   [
+    "Der Körper muss dafür reif sein.",
+    "Fakt"
+   ],
+   [
+    "Druck hilft dabei meist nicht.",
+    "Fakt"
+   ]
+  ],
+  "why": "Jedes Kind hat sein eigenes Tempo.",
+  "end": [
+   "Fühlst du dabei Druck von außen?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Viele denken, mit drei Jahren muss jedes Kind trocken sein.",
+   "Mythos oder Fakt?",
+   "Hier kommt der Check:",
+   "Eins. Ein festes Alter gibt es nicht.",
+   "Zwei. Der Körper muss dafür reif sein.",
+   "Drei. Druck hilft dabei meist nicht.",
+   "Jedes Kind hat sein eigenes Tempo.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Mythos",
+   null,
+   "Alter",
+   "reif",
+   "Druck",
+   "Tempo",
+   null
+  ],
+  "story": {
+   "frage": "Muss dein Kind mit 3 trocken sein?",
+   "ja": "Fakt",
+   "nein": "Mythos"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "type": "reel",
+ "publish_at": "2027-01-03T19:00:00+00:00",
+ "uhrzeit": "20:00",
+ "slot": 2,
+ "linkedin_zeit": "16:30",
+ "accent": "#D81F4C",
+ "suchwort": "Kita nach den Ferien",
+ "teil2": false,
+ "hook_varianten": [
+  "Weint dein Kind morgen in der Kita?",
+  "Weinen nach den Ferien: Rückschritt?",
+  "Der erste Kitatag nach den Ferien",
+  "Nicht Rückschritt, sondern Umstellung",
+  "Mythos oder Fakt: Kitastart nach den Ferien"
+ ],
+ "cover_text": "Weint dein Kind nach den FERIEN?",
+ "kid": {
+  "style": "short",
+  "hair": "#D9A441",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "worried",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#72B52B",
+  "top2": "#5E9A22"
+ },
+ "design": {
+  "series": "Mythos oder Fakt",
+  "scenes": [
+   [
+    "Weint dein Kind morgen in der Kita?",
+    "Rückschritt? Mythos oder Fakt?"
+   ],
+   [
+    "Fakt",
+    "Nach einer Pause ist das oft normal."
+   ],
+   [
+    "Tipp",
+    "Ein kurzer, klarer Abschied hilft."
+   ],
+   [
+    "Tipp",
+    "Heute Abend schon davon erzählen."
+   ],
+   [
+    "Freut sich dein Kind auf die Kita?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Kita nach den Ferien: Dein Kind weint wieder? Mythos oder Fakt 👇\n\nViele denken, Weinen nach den Ferien ist ein Rückschritt. Meist stimmt das nicht: Nach einer langen Pause muss sich dein Kind erst wieder umstellen. Ein kurzer, klarer Abschied hilft, und heute Abend kannst du schon von morgen erzählen. Meist wird es nach ein paar Tagen leichter.\n\n💬 Freut sich dein Kind auf die Kita? Schreib Ja oder Nein.\n📌 Speichern für morgen früh.\n➡️ Schick es an Eltern aus eurer Kita-Gruppe.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#kitanachdenferien #kitastart #abschied #mythosoderfakt #elternsein",
+ "first_comment": "Für heute Abend: Packt den Rucksack zusammen und überlegt, wen dein Kind morgen als Erstes sehen möchte. 🎒👇",
+ "youtube": {
+  "title": "Kita nach den Ferien: Kind weint wieder? Mythos-Check #shorts #eltern #kita",
+  "description": "Kita nach den Ferien: Viele denken, Weinen ist ein Rückschritt. Mythos oder Fakt?\n\nHier kommt der Check: Nach einer Pause ist das oft normal. Ein kurzer, klarer Abschied hilft. Und heute Abend schon davon erzählen. Meist wird es nach ein paar Tagen leichter.\n\nFreut sich dein Kind auf die Kita? Schreib Ja oder Nein.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#kitanachdenferien #kitastart #abschied #pädagogik #erzieher #shorts",
+  "tags": [
+   "Kita nach den Ferien",
+   "Kind weint in der Kita",
+   "Kitastart Januar",
+   "Abschied Kita",
+   "Mythos oder Fakt",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Für heute Abend: Packt den Rucksack zusammen und überlegt, wen dein Kind morgen als Erstes sehen möchte. 🎒👇"
+ },
+ "tiktok": "Kita nach den Ferien 🎒 Dein Kind weint wieder? Rückschritt: Mythos oder Fakt? Freut sich dein Kind auf morgen? #kitanachdenferien #kitastart #abschied #mythosoderfakt #elternsein",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Weint dein Kind morgen in der Kita?",
+   "Rückschritt? Mythos oder Fakt?"
+  ],
+  "bar": [
+   "Kita nach den Ferien",
+   "Mythos oder Fakt · Folge 10"
+  ],
+  "promise": [
+   "Weinen heißt nicht<br>Rückschritt.",
+   "Der Check:"
+  ],
+  "items": [
+   [
+    "Nach einer Pause ist das oft normal.",
+    "Fakt"
+   ],
+   [
+    "Ein kurzer, klarer Abschied hilft.",
+    "Tipp"
+   ],
+   [
+    "Heute Abend schon davon erzählen.",
+    "Tipp"
+   ]
+  ],
+  "why": "Meist wird es nach ein paar Tagen leichter.",
+  "end": [
+   "Freut sich dein Kind auf die Kita?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Viele denken, Weinen in der Kita nach den Ferien ist ein Rückschritt.",
+   "Mythos oder Fakt?",
+   "Hier kommt der Check:",
+   "Eins. Nach einer Pause ist das oft normal.",
+   "Zwei. Ein kurzer, klarer Abschied hilft.",
+   "Drei. Heute Abend schon davon erzählen.",
+   "Meist wird es nach ein paar Tagen leichter.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Mythos",
+   null,
+   "Pause",
+   "Abschied",
+   "Abend",
+   "leichter",
+   null
+  ],
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

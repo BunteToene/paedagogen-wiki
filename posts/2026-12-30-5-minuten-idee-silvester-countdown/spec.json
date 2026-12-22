@@ -1,0 +1,154 @@
+{
+ "type": "reel",
+ "publish_at": "2026-12-30T12:00:00+00:00",
+ "uhrzeit": "13:00",
+ "slot": 1,
+ "linkedin_zeit": "08:30",
+ "accent": "#F6A620",
+ "suchwort": "Silvester mit Kindern",
+ "teil2": false,
+ "hook_varianten": [
+  "Wie feiern Kinder Silvester?",
+  "Silvester mit Kindern ohne Mitternacht",
+  "Mitternacht ist, wann ihr wollt",
+  "Nicht wach bleiben, sondern früher feiern",
+  "3 Ideen für Silvester mit Kindern"
+ ],
+ "cover_text": "Wie feiert dein Kind SILVESTER?",
+ "kid": {
+  "style": "pigtails",
+  "hair": "#5A3A22",
+  "skin": "#F4C9A8",
+  "skinSh": "#E3AE8C",
+  "mood": "happy",
+  "teddy": true,
+  "pyjama": false,
+  "top": "#00A3C4",
+  "top2": "#008CA8"
+ },
+ "design": {
+  "series": "5-Minuten-Idee",
+  "scenes": [
+   [
+    "Wie feiern Kinder Silvester?",
+    "Ganz ohne Mitternacht."
+   ],
+   [
+    "Countdown",
+    "Gemeinsam von zehn herunterzählen."
+   ],
+   [
+    "Anstoßen",
+    "Mit buntem Saft anstoßen."
+   ],
+   [
+    "Krach",
+    "Mit Töpfen und Löffeln Krach machen."
+   ],
+   [
+    "Um wie viel Uhr feiert ihr?",
+    "Folg uns für mehr Kita-Wissen."
+   ]
+  ]
+ },
+ "caption": "Silvester mit Kindern: 3 Ideen ohne Mitternacht 👇\n\nKinder müssen nicht bis zwölf wach bleiben, um Silvester zu feiern. Legt den Jahreswechsel einfach auf den Abend: gemeinsam von zehn herunterzählen, mit buntem Saft anstoßen und mit Töpfen und Löffeln Krach machen. Das Fest zählt, nicht die Uhrzeit.\n\n💬 Um wie viel Uhr feiert ihr mit den Kindern? Schreib die Uhrzeit.\n📌 Speichern für morgen Abend.\n➡️ Schick es an Familien, mit denen ihr feiert.\n\nℹ️ Mit KI-Unterstützung erstellt.\n\n#silvestermitkindern #silvester #spielideen #elternsein #kita",
+ "first_comment": "Bonus-Idee: Malt vorher gemeinsam eine große Uhr und dreht die Zeiger zusammen auf zwölf. Dann ist bei euch Mitternacht. 🕛👇",
+ "youtube": {
+  "title": "Silvester mit Kindern: 3 Ideen ohne Mitternacht #shorts #eltern #kita",
+  "description": "Silvester mit Kindern klappt auch ohne Mitternacht. Feiert einfach schon am Abend.\n\nDrei Ideen für fünf Minuten: gemeinsam von zehn herunterzählen, mit buntem Saft anstoßen und mit Töpfen und Löffeln Krach machen. Das Fest zählt, nicht die Uhrzeit.\n\nUm wie viel Uhr feiert ihr mit den Kindern? Schreib die Uhrzeit.\n\nHinweis: Allgemeine Infos, ersetzt keine individuelle Beratung.\nDie Stimme in den Videos basiert auf der echten Stimme unserer Kita-Leitung und wird mit KI erzeugt. Die Texte entstehen mit KI-Unterstützung, unser pädagogisches Team prüft und gibt sie frei.\n\n#silvestermitkindern #silvester #spielideen #pädagogik #erzieher #shorts",
+  "tags": [
+   "Silvester mit Kindern",
+   "Silvester mit Kleinkind",
+   "Silvester Ideen Kinder",
+   "Countdown Kinder",
+   "5-Minuten-Idee",
+   "Elternsein",
+   "Pädagogik-Wiki",
+   "Kita",
+   "Kleinkind",
+   "Erziehung",
+   "Elterntipps",
+   "Pädagogik",
+   "Erzieherin",
+   "Kindheitspädagogik",
+   "Shorts"
+  ],
+  "thumbnail": "cover.jpg",
+  "comment": "Bonus-Idee: Malt vorher gemeinsam eine große Uhr und dreht die Zeiger zusammen auf zwölf. Dann ist bei euch Mitternacht. 🕛👇"
+ },
+ "tiktok": "Silvester mit Kindern 🎉 Drei Ideen ganz ohne Mitternacht. Um wie viel Uhr feiert ihr? #silvestermitkindern #silvester #spielideen #elternsein #kita",
+ "v2": {
+  "hookstyle": "punch",
+  "hook": [
+   "Wie feiern Kinder Silvester?",
+   "Ganz ohne Mitternacht."
+  ],
+  "bar": [
+   "Silvester mit Kindern",
+   "5-Minuten-Idee Nr. 8"
+  ],
+  "promise": [
+   "Feiert einfach<br>schon am Abend.",
+   "Drei Ideen:"
+  ],
+  "items": [
+   [
+    "Gemeinsam von zehn herunterzählen.",
+    "Countdown"
+   ],
+   [
+    "Mit buntem Saft anstoßen.",
+    "Anstoßen"
+   ],
+   [
+    "Mit Töpfen und Löffeln Krach machen.",
+    "Krach"
+   ]
+  ],
+  "why": "Das Fest zählt, nicht die Uhrzeit.",
+  "end": [
+   "Um wie viel Uhr feiert ihr?",
+   "Folg uns für mehr Kita-Wissen."
+  ],
+  "say": [
+   "Silvester mit Kindern klappt auch ohne Mitternacht.",
+   "Feiert einfach schon am Abend.",
+   "Drei Ideen für fünf Minuten:",
+   "Eins. Gemeinsam von zehn herunterzählen.",
+   "Zwei. Mit buntem Saft anstoßen.",
+   "Drei. Mit Töpfen und Löffeln Krach machen.",
+   "Das Fest zählt, nicht die Uhrzeit.",
+   "Folg uns für mehr Kitawissen."
+  ],
+  "keys": [
+   null,
+   "Abend",
+   null,
+   "herunterzählen",
+   "Saft",
+   "Töpfen",
+   "Fest",
+   null
+  ],
+  "story": {
+   "frage": "Feiert dein Kind Silvester schon am frühen Abend?",
+   "ja": "Ja, vor acht",
+   "nein": "Nein, später"
+  },
+  "melodie": [
+   "einzeln",
+   "einzeln",
+   "einzeln",
+   "verbunden",
+   "verbunden",
+   "verbunden",
+   "einzeln",
+   "einzeln"
+  ]
+ },
+ "platforms": [
+  "instagram",
+  "facebook",
+  "youtube"
+ ]
+}

@@ -16,7 +16,7 @@ const items = D.items.map((it, i) => [it[0], it[1], IC[0]]);
 const fit = (t, a, b, c) => { const n = t.replace(/<[^>]+>/g, '').length; return n <= 18 ? a : n <= 32 ? b : c; };
 const ACC = D.accent || C.orange;
 // Untertitel-Markierung muss auf dem Navy-Kasten lesbar sein: dunkle Akzentfarbe -> Orange
-const SUBACC = ['#1B2550', '#000000'].includes(ACC.toUpperCase()) ? C.orange : ACC;
+const SUBACC = ['#1B2550', '#000000'].includes(ACC.toUpperCase()) ? C.orange : ACC.toUpperCase() === '#D81F4C' ? '#FF8FA3' : ACC; // Rot auf Navy war im Untertitel schwer lesbar (22.12.)
 const PUNCH = D.hookstyle === 'punch' || process.env.HOOK === 'punch';
 const HW = D.hook[0].split(/\s+/);
 const HOOKTXT = ['#F6A620', '#D99100', '#E07A1F', '#F2A900'].includes(ACC.toUpperCase()) ? C.navy : '#fff';
