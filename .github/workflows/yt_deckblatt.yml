@@ -11,10 +11,7 @@ on:
         description: "Höchstens so viele neue Deckblatt-Videos hochladen (0 = keine)"
         required: false
         default: "0"
-  schedule:
-    # 07:00 UTC, kurz vor dem Neustart des Tageskontingents (08:00 UTC): nutzt nur den Rest des Vortags,
-    # die Posts des Tages haben ihr volles Kontingent. Tut nichts mehr, sobald alle Deckblätter getauscht sind.
-    - cron: "17 7 * * *"  # nicht zur vollen Stunde, da verwirft GitHub geplante Läufe öfter
+  # Kein Zeitplan mehr: alle 7 Deckblätter sind seit 24.12.2026 getauscht.
 
 permissions:
   contents: write
@@ -41,7 +38,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           READD: ${{ inputs.readd }}
-          MAX_UPLOADS: ${{ github.event_name == 'schedule' && '2' || inputs.uploads || '0' }}
+          MAX_UPLOADS: ${{ inputs.uploads || '0' }}
         run: python scripts/yt_deckblatt.py
       - name: Stand speichern
         if: always()
