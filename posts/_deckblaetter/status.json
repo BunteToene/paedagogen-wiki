@@ -48,20 +48,32 @@
     "thumbnail": true,
     "in_playlist": true,
     "marke_paedagogik": true,
-    "v2_thumb": true
+    "v2_thumb": true,
+    "v2_video_id": "lmL7J2MjIPw",
+    "v2_video_thumb": true,
+    "v2_in_playlist": true,
+    "v2_old_removed": true
   },
   "musik-idee": {
     "video_id": "c6YWZS2BOtI",
     "thumbnail": true,
     "in_playlist": true,
     "marke_paedagogik": true,
-    "v2_thumb": true
+    "v2_thumb": true,
+    "v2_video_id": "PEuEYsGRoBQ",
+    "v2_video_thumb": true,
+    "v2_in_playlist": true,
+    "v2_old_removed": true
   },
   "freitagsfrage": {
     "video_id": "49-fi7h7AE8",
     "thumbnail": true,
     "in_playlist": true,
     "marke_paedagogik": true,
-    "v2_thumb": true
+    "v2_thumb": true,
+    "v2_video_id": "fbHzwGBN1VQ",
+    "v2_video_thumb": true,
+    "v2_in_playlist": true,
+    "v2_old_removed": true
   }
 }
